@@ -2,6 +2,7 @@ import { ExternalLink } from 'lucide-react'
 import PageHero from '../components/PageHero'
 
 const LINKS: [string, string, string][] = [
+  ['PGDD 2.0 — Plant Genome Duplication Database', 'https://chibba.agtec.uga.edu', 'Companion resource: synteny, collinear blocks and gene duplication for upland cotton (TM-1 UTX v2.1, same genes as here), G. arboreum, G. raimondii, other cottons and 2,300+ plant genomes. Every gene on this site links to its PGDD locus page.'],
   ['CottonGen', 'https://www.cottongen.org', 'Community database for cotton genomics, genetics and breeding: genomes, maps, markers, QTL, germplasm.'],
   ['CottonMD', 'https://yanglab.hzau.edu.cn/CottonMD', 'Multi-omics database: variation, expression, epigenomics, GWAS, eQTL, TWAS.'],
   ['CottonGVD', 'https://db.cngb.org/cottonGVD/', 'Genomic variation database for cultivated cottons with GWAS visualisation.'],

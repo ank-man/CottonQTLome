@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { PgddGeneBadge } from './Pgdd'
 import { Link } from 'react-router-dom'
 import { Download, X } from 'lucide-react'
 import { downloadCSV } from '../lib/csv'
@@ -183,7 +184,7 @@ function HeatmapDialog({ t, onClose }: { t: HeatmapTarget; onClose: () => void }
                 {shown.slice(0, MAX_ROWS).map((r) => (
                   <tr key={r.g.id}>
                     <td className="sticky left-0 bg-wheat-50 pr-2 font-mono whitespace-nowrap">
-                      <Link className="underline decoration-wheat-300 hover:decoration-accent" to={`/genes?q=${r.g.id}`} onClick={onClose}>{r.g.id.replace('Gohir.', '')}</Link>
+                      <Link className="underline decoration-wheat-300 hover:decoration-accent" to={`/genes?q=${r.g.id}`} onClick={onClose}>{r.g.id.replace('Gohir.', '')}</Link><PgddGeneBadge id={r.g.id} />
                     </td>
                     {r.e.tpm.map((v, i) => (
                       <td key={i} className="h-4 w-7 min-w-7 p-0"

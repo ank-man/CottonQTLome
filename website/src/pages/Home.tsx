@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { PgddPromo } from '../components/Pgdd'
 import { Link, useNavigate } from 'react-router-dom'
 import MiniIdeogram from '../components/MiniIdeogram'
 import { useJSON } from '../lib/useJSON'
@@ -141,6 +142,8 @@ export default function Home() {
           <p className="mt-4 text-sm"><Link className="underline" to="/insights">All findings, with tests and figures</Link></p>
         </div>
       </section>
+
+      <PgddPromo variant="band" />
 
       <section className="panel p-6">
         <div className="flex flex-wrap items-baseline justify-between gap-2">

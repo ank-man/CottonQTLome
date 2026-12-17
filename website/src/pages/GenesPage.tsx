@@ -1,4 +1,5 @@
 import { FormEvent, useEffect, useMemo, useState } from 'react'
+import { PgddGeneBadge, PgddLinks, PgddPromo } from '../components/Pgdd'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ExternalLink, Grid3x3, Search } from 'lucide-react'
 import { openHeatmap } from '../components/ExpressionHeatmap'
@@ -171,11 +172,12 @@ function GeneCard({ g }: { g: Gene }) {
         <span className="text-sm text-wheat-600 tabular-nums">
           {g.chr}:{g.start.toLocaleString()}–{g.end.toLocaleString()} ({g.strand}) · TM-1 UTX v2.1
         </span>
-        <span className="flex flex-wrap gap-3 text-sm">{geneLinks(g).map((l) => <ExtLink key={l.label} href={l.url}>{l.label}</ExtLink>)}</span>
+        <span className="flex flex-wrap gap-3 text-sm">{geneLinks(g).map((l) => <ExtLink key={l.label} href={l.url}>{l.label}</ExtLink>)}<PgddGeneBadge id={g.id} /></span>
         <HeatmapButton label="Heatmap of genes within 250 kb" id={`near-${g.id}`} title={`genes within 250 kb of ${g.id}`}
           chr={g.chr} start={Math.max(0, g.start - 250000)} end={g.end + 250000} />
       </div>
       {g.description && <p className="text-sm text-wheat-800">{g.description}</p>}
+      <PgddLinks gene={g.id} />
       <dl className="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-1 text-sm">
         {g.locus_tag && <><dt className="text-wheat-600">GenBank locus tag</dt><dd className="font-mono"><ExtLink href={idLink(g.locus_tag)}>{g.locus_tag}</ExtLink></dd></>}
         {g.refseq && <><dt className="text-wheat-600">RefSeq gene</dt><dd className="font-mono"><ExtLink href={g.ncbi_gene_id ? `https://www.ncbi.nlm.nih.gov/gene/${g.ncbi_gene_id}` : idLink(g.refseq)}>{g.refseq}</ExtLink>{g.ncbi_gene_id && <span className="ml-2 text-wheat-500">GeneID {g.ncbi_gene_id}</span>}</dd></>}
@@ -319,7 +321,7 @@ function RegionView({ chr, start, end, initialFilter }: { chr: string; start: nu
               <tbody>
                 {shown.slice(0, 3000).map((g) => (
                   <tr key={g.id} className="border-t border-wheat-100 align-top">
-                    <td className="py-1 pr-3 font-mono"><Link className="underline" to={`/genes?q=${g.id}`}>{g.id}</Link></td>
+                    <td className="py-1 pr-3 font-mono"><Link className="underline" to={`/genes?q=${g.id}`}>{g.id}</Link><PgddGeneBadge id={g.id} /></td>
                     <td className="pr-3 tabular-nums">{g.start.toLocaleString()}</td>
                     <td className="pr-3 tabular-nums">{g.end.toLocaleString()}</td>
                     {meta && (() => {

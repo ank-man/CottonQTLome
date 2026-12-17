@@ -157,6 +157,9 @@ export default function Layout({ children }: { children: ReactNode }) {
               <Link className="hover:underline" to="/credits">How to cite</Link>
               <Link className="hover:underline" to="/contact">Contact</Link>
               <a className="hover:underline" href="mailto:Ankush.Sharma@uga.edu">Webmaster: Ankush Sharma</a>
+              <a className="inline-flex items-center gap-1.5 hover:underline" href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer" title="Plant Genome Duplication Database 2.0: synteny and gene duplication">
+                <img src={`${import.meta.env.BASE_URL}images/logos/pgdd.png`} alt="" className="h-4 w-auto" />Companion: PGDD 2.0
+              </a>
             </span>
           </div>
         </footer>

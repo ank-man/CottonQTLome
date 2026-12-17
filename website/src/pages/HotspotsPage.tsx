@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { PgddPromo } from '../components/Pgdd'
 import { ColumnDef } from '@tanstack/react-table'
 import { Bar, BarChart, CartesianGrid, Cell, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import PageHero from '../components/PageHero'
@@ -154,6 +155,7 @@ export default function HotspotsPage() {
           </div>
         </div>
       </AsyncBoundary>
+      <div className="mt-6"><PgddPromo context="Is a hotspot conserved in the diploid progenitors?" /></div>
     </div>
   )
 }
