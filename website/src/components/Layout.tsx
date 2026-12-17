@@ -74,6 +74,13 @@ function SideNav() {
           ))}
         </div>
       ))}
+      <a href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer"
+        className="-mx-2 mt-2 block rounded-xl border border-green-200 bg-gradient-to-br from-green-50 to-white p-3 text-xs text-wheat-700 transition hover:border-green-400"
+        title="Plant Genome Duplication Database 2.0">
+        <span className="text-[10px] font-semibold uppercase tracking-wider text-green-700">Companion resource</span>
+        <img src={`${import.meta.env.BASE_URL}images/logos/pgdd.png`} alt="PGDD 2.0" className="my-1.5 h-9 w-auto" />
+        Synteny and gene duplication for cotton and 2,300+ plant genomes. Every gene here links to it.
+      </a>
     </nav>
   )
 }
@@ -134,6 +141,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <Link to="/search" className="text-sm underline-offset-4 hover:underline">Search</Link>
         <Link to="/data" className="hidden text-sm underline-offset-4 hover:underline sm:inline">Data</Link>
         <Link to="/about" className="hidden text-sm underline-offset-4 hover:underline sm:inline">About</Link>
+        <a href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer" className="hidden items-center gap-1 rounded-full border border-green-300 bg-green-50 px-2.5 py-0.5 text-xs font-semibold text-green-800 hover:bg-green-100 md:inline-flex" title="Plant Genome Duplication Database 2.0: synteny and gene duplication">PGDD 2.0 ↗</a>
       </header>
 
       {/* sidebar: beside the content from 768 px, an overlay below that */}

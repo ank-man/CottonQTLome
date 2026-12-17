@@ -1,4 +1,6 @@
 import { ColumnDef } from '@tanstack/react-table'
+import { PgddGeneBadge } from '../components/Pgdd'
+import { PgddPromo } from '../components/Pgdd'
 import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
@@ -21,6 +23,10 @@ const columns: ColumnDef<ClonedGeneRecord, any>[] = [
   { accessorKey: 'species', header: 'Species' },
   { accessorKey: 'chromosome', header: 'Chr' },
   { accessorKey: 'utx_v2_1_mb', header: 'UTX v2.1 (Mb)' },
+  {
+    accessorKey: 'utx_v2_1_gene', header: 'UTX v2.1 gene',
+    cell: ({ getValue }) => { const g = String(getValue() ?? ''); return g ? <span className="whitespace-nowrap font-mono text-xs"><Link className="underline" to={`/genes?q=${g}`}>{g}</Link><PgddGeneBadge id={g} /></span> : '—' },
+  },
   { accessorKey: 'gene_type', header: 'Name type' },
   {
     id: 'paper', header: 'Paper', accessorFn: (r) => `${r.study_label} ${r.title}`,
@@ -51,6 +57,7 @@ export default function ClonedGenesPage() {
         </p>
         <DataTable data={data} columns={columns} filename="cottonqtlome_cloned_genes.csv" />
       </AsyncBoundary>
+      <div className="mt-8"><PgddPromo context="Find the homoeologs and paralogs of a cloned gene:" /></div>
     </div>
   )
 }

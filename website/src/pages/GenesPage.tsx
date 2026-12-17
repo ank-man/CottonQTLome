@@ -453,6 +453,7 @@ export default function GenesPage() {
           )}
         </AsyncBoundary>
       )}
+      <div className="mt-8"><PgddPromo context="Every gene above has a PGDD badge: open it for the gene's duplication type and its syntenic copies." /></div>
     </div>
   )
 }

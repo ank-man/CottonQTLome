@@ -1,4 +1,5 @@
 import PageHero from '../components/PageHero'
+import { PgddPromo } from '../components/Pgdd'
 import AsyncBoundary from '../components/AsyncBoundary'
 import { useJSON } from '../lib/useJSON'
 
@@ -70,6 +71,7 @@ export default function DownloadsPage() {
           </div>
         )}
       </AsyncBoundary>
+      <div className="mt-8"><PgddPromo context="Need synteny or duplicated-gene tables? PGDD 2.0 offers collinearity downloads for the same genome." /></div>
     </div>
   )
 }

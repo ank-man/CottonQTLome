@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { PgddPromo } from '../components/Pgdd'
 import { useSearchParams } from 'react-router-dom'
 import { ColumnDef } from '@tanstack/react-table'
 import PageHero from '../components/PageHero'
@@ -256,6 +257,7 @@ export default function MetaQTLPage() {
           </div>
         )}
       </AsyncBoundary>
+      <div className="mt-8"><PgddPromo context="Check whether an At meta-QTL has a homoeologous Dt locus:" /></div>
     </div>
   )
 }

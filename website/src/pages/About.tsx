@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { PgddPromo } from '../components/Pgdd'
 import PageHero from '../components/PageHero'
 import { useJSON } from '../lib/useJSON'
 import { Summary } from '../lib/types'
@@ -91,6 +92,7 @@ export default function About() {
           </p>
         </div>
       </div>
+      <div className="mt-8"><PgddPromo context="CottonQTLome is a companion to PGDD 2.0, which holds the same TM-1 UTX v2.1 genes." /></div>
     </div>
   )
 }
