@@ -1,3 +1,4 @@
+import PanGenePanel from '../components/PanGenePanel'
 import { FormEvent, useEffect, useMemo, useState } from 'react'
 import { PgddGeneBadge, PgddLinks, PgddPromo } from '../components/Pgdd'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -178,6 +179,7 @@ function GeneCard({ g }: { g: Gene }) {
       </div>
       {g.description && <p className="text-sm text-wheat-800">{g.description}</p>}
       <PgddLinks gene={g.id} />
+      <PanGenePanel gene={g.id.replace(/\.\d+$/, '')} />
       <dl className="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-1 text-sm">
         {g.locus_tag && <><dt className="text-wheat-600">GenBank locus tag</dt><dd className="font-mono"><ExtLink href={idLink(g.locus_tag)}>{g.locus_tag}</ExtLink></dd></>}
         {g.refseq && <><dt className="text-wheat-600">RefSeq gene</dt><dd className="font-mono"><ExtLink href={g.ncbi_gene_id ? `https://www.ncbi.nlm.nih.gov/gene/${g.ncbi_gene_id}` : idLink(g.refseq)}>{g.refseq}</ExtLink>{g.ncbi_gene_id && <span className="ml-2 text-wheat-500">GeneID {g.ncbi_gene_id}</span>}</dd></>}

@@ -3,8 +3,7 @@ import { NavLink, Link, useLocation } from 'react-router-dom'
 import { ExpressionHeatmapHost } from './ExpressionHeatmap'
 import { Activity,
   BarChart3, BookOpen, Crosshair, Database, Dna, Flame, Flower2, GitBranch, GraduationCap, HelpCircle, Home, Info,
-  Layers, Lightbulb, Link2, Download, Mail, Map as MapIcon, Network, PanelLeftClose, PanelLeftOpen, Quote, Radar, Route, Search, Upload, Spline,
-} from 'lucide-react'
+  Layers, Lightbulb, Link2, Download, Mail, Map as MapIcon, Network, PanelLeftClose, PanelLeftOpen, Quote, Radar, Route, Search, Upload, Spline, Boxes } from 'lucide-react'
 
 type Item = { to: string; label: string; icon: typeof Home; end?: boolean }
 
@@ -38,6 +37,7 @@ const SECTIONS: { title: string; items: Item[] }[] = [
   ] },
   { title: 'Analysis', items: [
     { to: '/hotspots', label: 'Hotspots', icon: Flame },
+    { to: '/pangenome', label: 'Pangenome', icon: Boxes },
     { to: '/insights', label: 'Insights', icon: Lightbulb },
     { to: '/statistics', label: 'Statistics', icon: BarChart3 },
     { to: '/literature', label: 'Literature', icon: BookOpen },

@@ -19,6 +19,7 @@ import LinkagePlot from './pages/LinkagePlot'
 import EpistaticPage from './pages/EpistaticPage'
 import MTLPage from './pages/MTLPage'
 import HotspotsPage from './pages/HotspotsPage'
+import PangenomePage from './pages/PangenomePage'
 import ManhattanPage from './pages/ManhattanPage'
 import InsightsPage from './pages/InsightsPage'
 import LiteraturePage from './pages/LiteraturePage'
@@ -49,6 +50,7 @@ export default function App() {
         <Route path="/data/qualitative" element={<MTLPage />} />
         <Route path="/manhattan" element={<ManhattanPage />} />
         <Route path="/hotspots" element={<HotspotsPage />} />
+        <Route path="/pangenome" element={<PangenomePage />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/literature" element={<LiteraturePage />} />
         <Route path="/linkage-maps" element={<LinkageMapsPage />} />
