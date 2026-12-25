@@ -1,7 +1,7 @@
 import { ReactNode, useEffect, useState } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
 import { ExpressionHeatmapHost } from './ExpressionHeatmap'
-import {
+import { Activity,
   BarChart3, BookOpen, Crosshair, Database, Dna, Flame, Flower2, GitBranch, GraduationCap, HelpCircle, Home, Info,
   Layers, Lightbulb, Link2, Download, Mail, Map as MapIcon, Network, PanelLeftClose, PanelLeftOpen, Quote, Radar, Route, Search, Upload, Spline,
 } from 'lucide-react'
@@ -20,6 +20,7 @@ const SECTIONS: { title: string; items: Item[] }[] = [
   { title: 'QTLome', items: [
     { to: '/data/qtl', label: 'QTL', icon: Database },
     { to: '/data/gwas', label: 'GWAS loci', icon: Radar },
+    { to: '/manhattan', label: 'Manhattan plot', icon: Activity },
     { to: '/data/metaqtl', label: 'Meta-QTL', icon: GitBranch },
     { to: '/data/epistatic', label: 'Epistatic QTL', icon: Network },
     { to: '/data/multi-trait', label: 'Multi-trait QTL', icon: Layers },
