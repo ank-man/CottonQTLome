@@ -296,6 +296,60 @@
    "rows": 567,
    "columns": 6,
    "bytes": 3486
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree: lines",
+   "path": "pedigree_lines.csv",
+   "description": "Every cultivar and breeding line with its parents, how the parents are known, year, species, originator, depth, descendants and top founder.",
+   "rows": 1531,
+   "columns": 18,
+   "bytes": 210809
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree: parent links",
+   "path": "pedigree_edges.csv",
+   "description": "One row per line-to-parent link, with the role (parent1 or parent2) and how it was established.",
+   "rows": 1117,
+   "columns": 4,
+   "bytes": 62869
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree: founders",
+   "path": "pedigree_founders.csv",
+   "description": "Lines with no recorded parent, with how many lines carry them and their summed and mean ancestry share.",
+   "rows": 920,
+   "columns": 6,
+   "bytes": 34196
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree: founder composition",
+   "path": "pedigree_contrib.csv",
+   "description": "Each line's ancestry split among its founders by the halving rule (shares of 1% and above).",
+   "rows": 1782,
+   "columns": 3,
+   "bytes": 61266
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree: founders by decade",
+   "path": "pedigree_decades.csv",
+   "description": "Mean share of the ten largest founders among the cultivars released in each decade.",
+   "rows": 30,
+   "columns": 4,
+   "bytes": 804
+  },
+  {
+   "group": "Pedigree",
+   "title": "Pedigree: graph",
+   "path": "pedigree_graph.json",
+   "description": "The compact graph the pedigree viewer reads: names, parent indices, generations, descendants and aliases.",
+   "rows": 0,
+   "columns": 0,
+   "bytes": 65176
   }
  ],
  "release": "https://github.com/ank-man/CottonQTLome/releases/latest",

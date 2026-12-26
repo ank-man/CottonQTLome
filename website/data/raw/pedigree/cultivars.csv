@@ -1,0 +1,654 @@
+ref,section,cultivar,pedigree,notes,year,originator,parent1,parent2,species
+1,Pima,Buffalo,Pima S-5/ancestor of Coyote,,,,Pima S-5,ancestor of Coyote,Gossypium barbadense
+2,Pima,CH252,Se1.,P79-103 P79-103=6503/6612,1989,"Chaney Ranch, CA PVP Exhibit A",,,Gossypium barbadense
+3,Pima,CH253,Sel. Pima S-6,,1989,"Chaney Ranch, CA PVP Exhibit A",Pima S-6,,Gossypium barbadense
+4,Pima,Cobalt Pima,OA 304/W402,,,,OA 304,W402,Gossypium barbadense
+5,Pima,Conquistador,Sel. Pima 79-106 Pima 79-106,in Table 3,2005,"CPCSD, Shafter, CA S.R. Oakley/PC",Pima 79-106,,Gossypium barbadense
+6,Pima,DP 340 Pima,67205/65482,,2002,"O & A Enterprise, Inc. PVP Exhibit A",67205,65482,Gossypium barbadense
+7,Pima,DP White Pima,G-8572/7802,,1998,"O & A Enterprise, Inc. PVP Exhibit A",G-8572,7802,Gossypium barbadense
+8,Pima,Dp,HTO Pima G-8566/7202-2,,1998,"O & A Enterprise, Inc. PVP Exhibit A",HTO Pima G-8566,7202-2,Gossypium barbadense
+9,Pima,Dp,744 86-293/P74,See parents in Table 3,2001,"O & A Enterprise, Inc. PVP Exhibit A",744 86-293,P74,Gossypium barbadense
+10,Pima,Deltapine 9911 Pima,,No information available at this printing,,,,,Gossypium barbadense
+11,Pima,OA-304,Sel. Pima 79-106 Pima 79-106,in Table 3,,,Pima 79-106,,Gossypium barbadense
+12,Pima,Oro Blanco Pima,Sel. Pima S-6,,,,Pima S-6,,Gossypium barbadense
+13,Pima,Palo Verde,Pima S-5/Brown linted plant//A 3 PT/3/195,"Selected for green lint, no additional info. available",,,Pima S-5/Brown linted plant//A 3 PT,195,Gossypium barbadense
+14,Pima,Pima S-5,Pima 3-79/Pima S-1//Pima S-1/3/Pima S4,See parents in Table 3,1975,"USDA-ARS & AZ, NM & TX AFS CS16:604",Pima 3-79/Pima S-1//Pima S-1,Pima S4,Gossypium barbadense
+15,Pima,Pima S-6,5934-23-2-6/5903-98-4-4,,1984,"USDA-ARS & AZ, NM & TX AES CS24:382",5934-23-2-6,5903-98-4-4,Gossypium barbadense
+16,Pima,Pima S-7,6614-91-93/6907-513-509-501,6614=Sib. Pima S-6; 6907=P28/Pima S-4,1991,USDA-ARS & AZ AES CS32:1291,6614-91-93,6907-513-509-501,Gossypium barbadense
+17,Pima,Platnium,Pima P82/P94,,2003,"CPCSD, Shafter, CA S.R. Oakley/PC",Pima P82,P94,Gossypium barbadense
+18,Pima,PSC,"S-7 Pima H 439/H 424 H 439,",H 424 = reselections from Pima S-6,1998,"Phytogen Seed Company, LLC J.F. Mahill/PC",S-7 Pima H 439,H 424 H 439,Gossypium barbadense
+19,Pima,PHY 76 Pima P,625/H,417 P 635 = reselection of USDA P53,2001,"Phytogen Seed Company, LLC J.F. Mahill/PC",625,H,Gossypium barbadense
+20,Pima,PHY 800 Pima,"Pima S-7//H 430/H 435 H 430,",H 435 = reselections of Pima S-6,2004,"Phytogen Seed Company, LLC J.F. Mahill/PC",Pima S-7,H 430/H 435 H 430,Gossypium barbadense
+1,Upland,173-90,,No information available at this printing,,,,,Gossypium hirsutum
+2,Upland,7563,PM 266-69/Lockett,99-1 Lockett 99-1=Lockett 4789-A/Lubbock 4; See parents in Table 3,1983,"Paymaster Technologies, Inc., Aikin, TX R.H. Sheetz/PC",PM 266-69,Lockett,Gossypium hirsutum
+3,Upland,9023,Southland 400/CA3026 CA3026,(Table 3),,,Southland 400,CA3026,Gossypium hirsutum
+4,Upland,Acala 1517-02,Prema//Acala 1517-95/GC-362,,2004,NM AES Zhang et al. 2005,Prema,Acala 1517-95/GC-362,Gossypium hirsutum
+5,Upland,Acala 1517-03,B4222/H1014,,2004,NM AES Zhang et al. 2005,B4222,H1014,Gossypium hirsutum
+6,Upland,Acala 1517-04,Acala 1517-95/87D3-24,,2004,NM AES Zhang et al. 2005,Acala 1517-95,87D3-24,Gossypium hirsutum
+7,Upland,Acala 1517-70,B1413/Hopicala,B1413=250/49W//250/9136 (See parents in Table 3); Hopicala (Table 3),1970,NM AES & ARS-USDA CS 18:164,B1413,Hopicala,Gossypium hirsutum
+8,Upland,Acala 1517-75 Acala,688/Acala,9608 688=Sib. Acala 1517V; 9608=DP14/K3131; K3131 From Africa; DP 14 (Table 3),1975,NM AES CS18:164,688,Acala,Gossypium hirsutum
+9,Upland,Acala 1517-77,Acala 1517-70/Unknown Storm Resistant,,1977,NM AES CS20:113,Acala 1517-70,Unknown Storm Resistant,Gossypium hirsutum
+10,Upland,Acala,1517-77BR Sel. Acala 1517-77,,1982,NM AES CS24:382,,,Gossypium hirsutum
+11,Upland,Acala 1517-88,Acala 1517-77BR/DP 70,,1987,NM AES CS28:190-191,Acala 1517-77BR,DP 70,Gossypium hirsutum
+12,Upland,Acala 1517-91,Acala 8130/Acala,8874 8130=Sel. Acala 1517-70; Acala 8874 (Table 3),1990,NM AES CS32:831-832,Acala 8130,Acala,Gossypium hirsutum
+13,Upland,Acala 1517-95,Acala 3080/PD2165,Acala 3080=NMB3080 (Table 3); PD2165 (Table 3),1994,NM AFS CS35:1227-1228,Acala 3080,PD2165,Gossypium hirsutum
+14,Upland,Acala 1517-99,B742/E1141,B742=Acala 9136/250,1999,NM AES CS 40:1200,B742,E1141,Gossypium hirsutum
+15,Upland,Acala,1517-SR1 Acala 1517-E1/Unknown Storm Resistant,,1983,NM AES CS24:382-383,1517-SR1 Acala 1517-E1,Unknown Storm Resistant,Gossypium hirsutum
+16,Upland,Acala 1517-SR2,Acala 1517-E1/Unknown Storm Resistant Sib. Acala 1517-SR1,,1986,NM AES CS27:149,Acala 1517-E1,Unknown Storm Resistant Sib. Acala 1517-SR1,Gossypium hirsutum
+17,Upland,Acala 1517-SR3,"Acala 1517-E1/Unknown Storm Resistant Same pedigree as Acala 1516-SR2, with additional selection for verticillium wilt tolerance",,1990,NM AES CS32:1295,,,Gossypium hirsutum
+18,Upland,Acala 1517C,1544/1557 Pedigree of 1544 and 1557 lost in fire; Possible sib of original Acala 1517,,1971,,,,Gossypium hirsutum
+19,Upland,Acala 1517E-1,Acala 3080/PD2165,Acala 3080=NMB3080 (Table 3); PD2165 (Table 3),1971,NM AES CS18:164,Acala 3080,PD2165,Gossypium hirsutum
+20,Upland,Acala 1517E-2,Sel. Acala 1517E-1,,1978,NM AES CS20:113,Acala 1517E-1,,Gossypium hirsutum
+21,Upland,Acala 15,17V Acala 2503/Coquette,See parents in Table 3,1964,); 9450 (1969) CV-65 1964 NM AES & ARS-USDA CS 18:163; Staten 1971,17V Acala 2503,Coquette,Gossypium hirsutum
+22,Upland,Acala BXN Nova,Maxxa *5/Stv. BXN 57,,,,Maxxa,Stv. BXN 57,Gossypium hirsutum
+23,Upland,Acala Diva,B4164/A1618,A1618=Acala Prema,1997,"CPCSD, Shafter, CA S.R. Oakley/PC",B4164,A1618,Gossypium hirsutum
+24,Upland,Acala Fiesta RR,Acala Maxxa*6/1445,See parents in Table 3,2005,"CPCSD, Shafter, CA S.R. Oakley/PC",Acala Maxxa,1445,Gossypium hirsutum
+25,Upland,Acala GLS,L2950/B5663,See parents in Table 3,2000,"CPCSD, Shafter, CA S.R. Oakley/PC",L2950,B5663,Gossypium hirsutum
+26,Upland,Acala GTO Maxxa,B4164/B2724,See parents in Table 3,1997,"CPCSD, Shafter, CA S.R. Oakley/PC",B4164,B2724,Gossypium hirsutum
+27,Upland,Acala Maxxa,T7538/S4959,T7538=S196/NMI900-1; S4959=12302-4//C6TE/NMB7378; See parents in,1990,"CPCSD, Shafter, CA H.B. Cooper/PC",T7538,S4959,Gossypium hirsutum
+28,Upland,Acala Nem-X,B1662/N-3,B1662=T6754/T7044; N-3=Sel. N6072; N6072=12302/Tanguis; See parents in,,,B1662,N-3,Gossypium hirsutum
+29,Upland,Acala Nem-X,HY N656/Acala,Prema N656=B1662/N6074; See parents in Table 3,2005,"CPCSD, Shafter, CA S.R. Oakley/PC",HY N656,Acala,Gossypium hirsutum
+30,Upland,Acala Prema,T4584/T5692,T4584=AXTE-1 I/NM49-2; T5692=C6TE/NMB3080; See parents in Table 3,1988,"CPCSD, Shafter, CA H.B. Cooper/PC",T4584,T5692,Gossypium hirsutum
+31,Upland,Acala Riata RR,Acala Maxxa *6/1445,1445=Monsanto line carry RR gene,2001,"CPCSD, Shafter, CA S.R. Oakley/PC",Acala Maxxa,1445,Gossypium hirsutum
+32,Upland,Acala Royale,T6754/T7044,T6754=C6TE/NMB3080; T7044=AXTE1 -57/Tex E364; See parents in Table 3,1990,"CPCSD, Shafter, CA H.B. Cooper/PC",T6754,T7044,Gossypium hirsutum
+33,Upland,Acala Sierra RR,Acala Maxxa *6/1445,,2003,"CPCSD, Shafter, CA S.R. Oakley/PC",Acala Maxxa,1445,Gossypium hirsutum
+34,Upland,Acala SJ-2,AXTE-I/NM 2302 (Multiline of 5918 & 5845);,See parents in Table 3,1973,"USDA-ARS, Shafter, CA S.R. Oakley/PC",AXTE-I,NM 2302,Gossypium hirsutum
+35,Upland,Acala SJ-3,C6TE/NMB7378,See parents in Table 3,1975,"USDA-ARS, Shafter, CA S.R. Oakley/PC",C6TE,NMB7378,Gossypium hirsutum
+36,Upland,Acala,"SJ-4 C6TE/NMB3080 From F4 Bulk,",See parents in Table 3,1976,"USDA-ARS, Shafter, CA S.R. Oakley/PC",SJ-4 C6TE,NMB3080,Gossypium hirsutum
+37,Upland,Acala SJ-5,C6TE/NMB3080 From F5 Bulk;,See parents in Table 3,1977,"USDA-ARS, Shafter, CA S.R. Oakley/PC",C6TE,NMB3080,Gossypium hirsutum
+38,Upland,Acala,SJC-1 C6TE/NMB3080//NM7403/Acala 4-42-77 Sib of Acala GC-5 10;,See parents in Table 3,1983,"CPCSD, Shafter, CA S.R. Oakley/PC",SJC-1 C6TE/NMB3080,NM7403/Acala 4-42-77 Sib of Acala GC-5 10,Gossypium hirsutum
+39,Upland,Acala Summit,B4164/B5663,B4164=Acala Maxxa,2003,"CPCSD, Shafter, CA S.R. Oakley/PC",B4164,B5663,Gossypium hirsutum
+40,Upland,Acala Ultima,B4164/B2724,,1997,"CPCSD, Shafter, CA S.R. Oakley/PC",B4164,B2724,Gossypium hirsutum
+41,Upland,Acala Ultima EF,B9621/D842,B9621=sib of Acala Ultima; D842=B3302/B1644; See parents in Table 3,2004,"CPCSD, Shafter, CA S.R. Oakley/PC",B9621,D842,Gossypium hirsutum
+42,Upland,AgriPro AP,4103 Dp 5461/Dp 5690,,,,4103 Dp 5461,Dp 5690,Gossypium hirsutum
+43,Upland,AgriPro AP 6101,Dp 41/Dp 5415,,,,Dp 41,Dp 5415,Gossypium hirsutum
+44,Upland,AgriPro,AP6102 81-66/Dp,5415 81-66=sel. Dp. 41,,,AP6102 81-66,Dp,Gossypium hirsutum
+45,Upland,AgriPro,AP7114,,,,,,Gossypium hirsutum
+46,Upland,AgriPro AP 7115,La. 887/Dp 5415,,,,La. 887,Dp 5415,Gossypium hirsutum
+47,Upland,All-Tex 857,Sel. Lankart 57,Table 3,1990,,Lankart 57,,Gossypium hirsutum
+48,Upland,All-Tex Atlas,CA 3006/Sel. PM HS 26 CA 3006,in Table 3,1993,"All-Tex Seed Co., Leveland, TX PVP Exhibit A",CA 3006,Sel. PM HS 26 CA 3006,Gossypium hirsutum
+49,Upland,All-Tex E-2,Tamcot CAMD-E/PM 792,,1990,,Tamcot CAMD-E,PM 792,Gossypium hirsutum
+50,Upland,All-Tex Excess,CA 3004/PM 145 CA 3004,in Table 3,1993,"All-Tex Seed Co., Leveland, TX PVP Exhibit A",CA 3004,PM 145 CA 3004,Gossypium hirsutum
+51,Upland,All-Tex Max-9,CA 3006/DP Acala 90 CA 3006,in Table 3,1992,"All-Tex Seed Co., Leveland, TX PVP Exhibit A",CA 3006,DP Acala 90 CA 3006,Gossypium hirsutum
+52,Upland,All-Tex Quickie,ORHU-1-78/Tamcot CAMD-E ORHU-1-78,(Table 3),1986,"All-Tex Seed Co., Leveland, TX Metzer & Supak, 1990",ORHU-1-78,Tamcot CAMD-E ORHU-1-78,Gossypium hirsutum
+53,Upland,All-Tex Top Pick,Dess 333-50,,1995,"All-Tex Seed Co., Leveland, TX Scott Brown/PC",,,Gossypium hirsutum
+54,Upland,All-Tex Wiltmaster 571,CA 803/AZ 6024,See parents in Table 3,1990,,CA 803,AZ 6024,Gossypium hirsutum
+55,Upland,All-Tex Xpress,Sel. All-Tex Quickie,,1995,"All-Tex Seed Co., Leveland TX Mike Nelson/PC",All-Tex Quickie,,Gossypium hirsutum
+56,Upland,Americot 951,Dp. 51//TXLEBO278/Aubne 213///TAM3R3116,,1995,"American Cotton Breeding Inc., Little Rock, AR D. Bush/PC",Dp. 51,TXLEBO278/Aubne 213///TAM3R3116,Gossypium hirsutum
+57,Upland,Americot 1621,All-Tex Quickie/Stv. 453//Arkot 8506-23,,2000,"American Cotton Breeding Inc., Little Rock, AR D. Bush/PC",All-Tex Quickie/Stv. 453,Arkot 8506-23,Gossypium hirsutum
+58,Upland,Americot 4207,MD51ne/DES 333//MAR 411BF88 China,,2001,"American Cotton Breeding Inc., Little Rock, AR D. Bush/PC",MD51ne/DES 333,MAR 411BF88 China,Gossypium hirsutum
+59,Upland,Americot 8120,MD25/Stv. 112//Arkot 8001-12,,2001,"American Cotton Breeding Inc., Little Rock, AR D. Bush/PC",MD25/Stv. 112,Arkot 8001-12,Gossypium hirsutum
+60,Upland,Apache,PM 145/DP SR383,,1995,"Brownfield Seed & Delinting Co., B’fld, TX Bob Dumas/PC",PM 145,DP SR383,Gossypium hirsutum
+61,Upland,Arkot 518,Rex 713/CKR 304,,1987,AR AES CS 28:190,Rex 713,CKR 304,Gossypium hirsutum
+62,Upland,AZ 64,AC239/AZ6010,AC239 = presumed sel. Pee Dee line AC (Table 3); AZ6010 (Table 3),1972,AZ AES AZ AES release memo,AC239,AZ6010,Gossypium hirsutum
+64,Upland,BCG,25R,,,,,,Gossypium hirsutum
+65,Upland,BCG 28R,,,,,,,Gossypium hirsutum
+66,Upland,BCG 30R,,,,,,,Gossypium hirsutum
+67,Upland,BCG 245,,,,,,,Gossypium hirsutum
+68,Upland,BCG 295,,,,,,,Gossypium hirsutum
+69,Upland,Blanco 3363,CA398/Lankart 611,See parents in Table 3,,,CA398,Lankart 611,Gossypium hirsutum
+70,Upland,Blightmaster A-5,Stormmaster/Stoneville 20/Acala 5675/3/Stormmaster,See parents in Table 3; Same pedigree as Blightmaster and CA291A (Table 3),1990,,Stormmaster/Stoneville 20/Acala 5675,Stormmaster,Gossypium hirsutum
+71,Upland,BR-636,DP 70/DP Acala 90,,1990,"Ron Thorp, Stanfield, AZ R.G. Ward/PC",DP 70,DP Acala 90,Gossypium hirsutum
+72,Upland,Bronco 360,Lankart G-3/Lankart,6024 Lankart 6024=Lankart/Acala; Lankart 6024=Lankart/AZ6024?,1990,,Lankart G-3,Lankart,Gossypium hirsutum
+73,Upland,Bronco 414,Sel. Lankart KC-G3-14124,,1990,,Lankart KC-G3-14124,,Gossypium hirsutum
+74,Upland,Bronco 625,Sel. Lankart 57,Table 3,1990,,Lankart 57,,Gossypium hirsutum
+75,Upland,Bronco 693,PM 303-T//6lM283/PM145,61M283=Empire/Acala; Empire (Table 3),,,PM 303-T,6lM283/PM145,Gossypium hirsutum
+76,Upland,BXN 57,Sel. CKR 315 with BXN gene via tissue culture transformation BXN gene confers resistance to herbicide Bromoxinyl,,,,,,Gossypium hirsutum
+77,Upland,BXN 58,Sel. CKR 315 with BXN gene via tissue culture transformation BXN gene confers resistance to herbicide Bromoxinyl,,,,,,Gossypium hirsutum
+78,Upland,Carolina,ES 300 Composite of Coker lines,,,,,,Gossypium hirsutum
+79,Upland,Cascot 2910,Sel. Cascot,BR-1C Cascot BR-1C=Sel. Bonham; Bonham (Table 3),1990,,Cascot,,Gossypium hirsutum
+80,Upland,Cascot 392,LE68-73/DES 56,,,,LE68-73,DES 56,Gossypium hirsutum
+81,Upland,Cascot B-2,Sel. TX-Bonham Bonham,(Table 3),1984,,TX-Bonham Bonham,,Gossypium hirsutum
+82,Upland,Cascot BR-1,Sel. TX-Bonham Bonham,(Table 3),1984,,TX-Bonham Bonham,,Gossypium hirsutum
+83,Upland,Cascot C-13,Sel. TX-Bonham Bonham,(Table 3),1990,,TX-Bonham Bonham,,Gossypium hirsutum
+84,Upland,Cascot L-7,Sel. TX-Lewis Lewis,(Table 3),1990,,TX-Lewis Lewis,,Gossypium hirsutum
+85,Upland,CENCOT,Sel. Westburn M,,1986,OK AES L.M. Verhalen/PC,Westburn M,,Gossypium hirsutum
+86,Upland,Chembred,CB219 F2 hybrid,,,,,,Gossypium hirsutum
+87,Upland,Chembred,CB232 F2 hybrid,,,,,,Gossypium hirsutum
+88,Upland,Chembred,CB333 F2 hybrid,,,,,,Gossypium hirsutum
+89,Upland,Chembred,CB407 F2 hybrid,,,,,,Gossypium hirsutum
+90,Upland,Chembred,CB1135 F2 hybrid,,,,,,Gossypium hirsutum
+91,Upland,Chembred,CB1233 F2 hybrid,,,,,,Gossypium hirsutum
+92,Upland,Coker 130,CKR 315/McNair 220,,1990,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald & H.W. Webb/PC",CKR 315,McNair 220,Gossypium hirsutum
+93,Upland,Coker 139,DES 56/CKR 310,,1987,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald/PC",DES 56,CKR 310,Gossypium hirsutum
+94,Upland,Coker 208,CKR 8103/CKR,201 CKR 8103=Sib. CKR 3 10; CKR 201 (Table 3),1983,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald/PC",CKR 8103,CKR,Gossypium hirsutum
+95,Upland,Coker 304,Sel. CKR 310,,1978,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald & H.W. Webb/PC",CKR 310,,Gossypium hirsutum
+96,Upland,Coker 310,CKR 100 Staple/DP 15,See parents in Table 3,1971,"Coker Pedigreed Seed Co., Hartsville, SC Metzer et al., 1984",CKR 100 Staple,DP 15,Gossypium hirsutum
+97,Upland,Coker 312,Sel. CKR 310,,1972,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald & H.W. Webb/PC",CKR 310,,Gossypium hirsutum
+98,Upland,Coker 3131,CKR 310/CKR 5114 L. McDonald/PC has CKR 310/CKR 67-109,,1983,"Coker Pedigreed Seed Co., Hartsville, SC Metzer et al., 1984",CKR 310,CKR 5114 L. McDonald/PC has CKR 310/CKR 67-109,Gossypium hirsutum
+99,Upland,Coker 315,CKR310/CKR,8103 CKR 8103=Sib. CKR 310,1979,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald & H.W. Webb/PC",CKR310,CKR,Gossypium hirsutum
+100,Upland,Coker 320,CKR 315/McNair 220,,1989,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald/PC",CKR 315,McNair 220,Gossypium hirsutum
+101,Upland,Coker 4101,Coker 100 Staple/DP 15,See parents in Table 3,1971,"Coker Pedigreed Seed Co., Hartsville, SC L. McDonald/PC",Coker 100 Staple,DP 15,Gossypium hirsutum
+102,Upland,Coker 417,Sel. CKR 413 Coker 413,(Table 3),1970,"Coker Pedigreed Seed Co., Hartsville, SC H.W. Webb/PC",CKR 413 Coker 413,,Gossypium hirsutum
+103,Upland,Coker 420,CKR310/CKR413 Coker 413,(Table 3),,,CKR310,CKR413 Coker 413,Gossypium hirsutum
+104,Upland,Coker,4360 CKR 310/PM 111A,,1982,"Coker Pedigreed Seed Co., Lubbock, TX L. McDonald/PC",4360 CKR 310,PM 111A,Gossypium hirsutum
+105,Upland,Coker 500,CKR 310/Tamcot 788A Tamcot 788A,(Table 3),1984,"Coker Pedigreed Seed Co., Lubbock, TX Metzer & Supak, 1990",CKR 310,Tamcot 788A,Gossypium hirsutum
+106,Upland,Coker 5110,CKR 100 Staple/DP 15,See parents in Table 3,1971,"Coker Pedigreed Seed Co., Lubbock, TX Metzer& Supak, 1990",CKR 100 Staple,DP 15,Gossypium hirsutum
+107,Upland,Condor,Sel. of McNair 235,,,,of McNair 235,,Gossypium hirsutum
+108,Upland,Coyote,"Sel. Colored-lint Cotton, USDA, Shafter",No additional info. available,,,"Colored-lint Cotton, USDA, Shafter",,Gossypium hirsutum
+109,Upland,Crooked,Row-1 CA1073//CA491/AZ6024,See parents in Table 3,1990,,Row-1 CA1073,CA491/AZ6024,Gossypium hirsutum
+110,Upland,CS7S,75007-3/DP 90,,,,75007-3,DP 90,Gossypium hirsutum
+111,Upland,CT1,Sel. SS 9901,,,,SS 9901,,Gossypium hirsutum
+112,Upland,CT10,Sel. SS 9901,,,,SS 9901,,Gossypium hirsutum
+113,Upland,CT11,DP 5415/KC 311,,,,DP 5415,KC 311,Gossypium hirsutum
+114,Upland,CT12,SS 511/SS,195 SS 511=sel. Of McNair 235; SS 195=Sel. DES 119,,,SS 511,SS,Gossypium hirsutum
+115,Upland,Dawson V-14,Sel. CA 614 CA614,(Table 3),1984,,CA 614 CA614,,Gossypium hirsutum
+116,Upland,DC 81,Sel. CA1073 CA1073,(Table 3),1990,,CA1073,,Gossypium hirsutum
+117,Upland,DC 827,Sel. Delcott 277,,1989,"Dawson Seed Co. Lamesa, TX Metzer & Supak, 1990",Delcott 277,,Gossypium hirsutum
+118,Upland,DC,886 Sel. CA491-714 CA491,(Table 3),1989,"Dawson Seed Co. Lamesa, TX Metzer & Supak, 1990",,,Gossypium hirsutum
+119,Upland,Delcot 277,Rex//TJ/EF 310 Rex,(Table 3); TJ/EF3 10 (Table 3 in PD germplasm section); Diagram in Fig. 15,1972,MO AES & PSRD-ARS-USDA CS12:126-127,Rex,TJ/EF 310 Rex,Gossypium hirsutum
+120,Upland,Delcot 277J,"Sel. Delcot 277 i.e. Sel. of S65-396, a component of Delcot 277",,1978,MO AES CS19:294,"Delcot 277 i.e. Sel. of S65-396, a component of Delcot 277",,Gossypium hirsutum
+121,Upland,Delcot 311,"Complex (Sel. Delcot 277, Auburn 56, MO-Del, 101-102B) Details not given",,1980,MO AES CS20:669,,,Gossypium hirsutum
+122,Upland,Delcot 344,CKR 310*4/MDR (i.e. Multiple Disease Resistant),"Delcot Lines MDR=Complex (Delcot 277, MO-DEL, Aub.56, Oklahoma 20,101-102B)",1986,MO AES CS27:150,CKR 310,MDR,Gossypium hirsutum
+123,Upland,Delcot 390,M063-277BR2A/HYC74-283//MO63-277BR2A,See parents in Table 3,1985,MO AES CS25:198,M063-277BR2A/HYC74-283,MO63-277BR2A,Gossypium hirsutum
+124,Upland,Deltapine 120,DP 66/DP 55,,1981,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 66,DP 55,Gossypium hirsutum
+125,Upland,Deltapine 137,DP 5540-611-73-84/DP Smoothleaf DP5540,(Table 3); DP Smoothleaf (Table 3),1974,"Delta & Pine Land Co., Scott, MS D. Keirn/PC",DP 5540-611-73-84,DP Smoothleaf DP5540,Gossypium hirsutum
+126,Upland,Deltapine 20,"DP l6//DP Smoothleaf/DP 45/3/DES 56 (or DP 16/DES 56) DP 16, DP Smoothleaf, and DP 45",in Table 3; DP 16=DP Smoothleaf/DP 45,1985,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP l6//DP Smoothleaf/DP 45,DES 56,Gossypium hirsutum
+127,Upland,Deltapine 20B,DP 20*4/Donor BG,,,,DP 20,Donor BG,Gossypium hirsutum
+128,Upland,Deltapine,215 B DP 2156*4/Donor BG,,,,215 B DP 2156,Donor BG,Gossypium hirsutum
+129,Upland,Deltapine 2156,Unknown,,,,,,Gossypium hirsutum
+130,Upland,Deltapine 25,DP 45/STV 7A,See parents in Table 3,1974,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 45,STV 7A,Gossypium hirsutum
+131,Upland,Deltapine 26,DP 45/STV 7A,See parents in Table 3,1975,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 45,STV 7A,Gossypium hirsutum
+132,Upland,Deltapine,237 B DP 2379*4/Donor BG,,,,237 B DP 2379,Donor BG,Gossypium hirsutum
+133,Upland,Deltapine 2379,DC 81/DP 90,,1997,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",DC 81,DP 90,Gossypium hirsutum
+134,Upland,Deltapine 30,Sel. DP 66,,1981,"Delta & Pine Land Co., Scott MS K.R. Jones/PC",DP 66,,Gossypium hirsutum
+135,Upland,Deltapine 32B,DP 5415*4/Donor BG,,,,DP 5415,Donor BG,Gossypium hirsutum
+136,Upland,Deltapine 388,DP 5409/DES 119,,,,DP 5409,DES 119,Gossypium hirsutum
+137,Upland,Deltapine 393,SG 125/SG 501,,2005,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",SG 125,SG 501,Gossypium hirsutum
+138,Upland,Deltapine 41,DP 55/STV 603,,1979,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 55,STV 603,Gossypium hirsutum
+139,Upland,Deltapine,409 B/RR DP 5409 *3/DONOR BG//DP 5409 *3/DONOR RR///DP 5409,,,,409 B/RR DP 5409 *3/DONOR BG,DP 5409 *3/DONOR RR///DP 5409,Gossypium hirsutum
+140,Upland,Deltapine,410 B DP 5409*4/Donor BG,,,,410 B DP 5409,Donor BG,Gossypium hirsutum
+141,Upland,Deltapine,420 RR DP 20*3/Donor RR,,2000,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",420 RR DP 20,Donor RR,Gossypium hirsutum
+142,Upland,Deltapine 422 B/RR,DP 20*3/Donor BG//DP 20*3/Donor RR///DP20,,1999,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",DP 20*3/Donor BG,DP 20*3/Donor RR///DP20,Gossypium hirsutum
+143,Upland,Deltapine,424 BIIRR Recurrent Parent SG 215 BG/RR,,,,424 BIIRR Recurrent Parent SG 215 BG,RR,Gossypium hirsutum
+144,Upland,Deltapine 425,RR DP 51*4/Donor RR,,,,RR DP 51,Donor RR,Gossypium hirsutum
+145,Upland,Deltapine,428 B DP 51*3/Donor BG,,,,428 B DP 51,Donor BG,Gossypium hirsutum
+146,Upland,Deltapine,429 RR DP 5409*4/Donor RR,,,,429 RR DP 5409,Donor RR,Gossypium hirsutum
+147,Upland,Deltapine 432 RR,DP 5415 RR///Coker 312 RR/DP 5415//ST 474,,2004,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",DP 5415 RR,/Coker 312 RR/DP 5415//ST 474,Gossypium hirsutum
+148,Upland,Deltapine 434 RR,Recurrent Parent SG 890,,2004,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",,,Gossypium hirsutum
+149,Upland,Deltapine 436 RR,DP 50*4/Donor RR,,,,DP 50,Donor RR,Gossypium hirsutum
+150,Upland,Deltapine 444,BG/RR SG 501*2/ST 132//H 1330/Coker 312 BG///DP 51*2/H1440*2//DP 5415 RR,,2003,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",BG/RR SG 501*2/ST 132,H 1330/Coker 312 BG///DP 51*2/H1440*2//DP 5415 RR,Gossypium hirsutum
+151,Upland,Deltapine,448 B DP 5415*4/Donor BG,,,,448 B DP 5415,Donor BG,Gossypium hirsutum
+152,Upland,Deltapine 449 BG/RR,DP 5415/DP 5690//BGRR parent,,2002,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",DP 5415/DP 5690,BGRR parent,Gossypium hirsutum
+153,Upland,Deltapine 450 B/RR,DP 50*3/Donor BG//DP 50*3/Donor RR///DP 50,,,,DP 50*3/Donor BG,DP 50*3/Donor RR///DP 50,Gossypium hirsutum
+154,Upland,Deltapine 451 B/RR,DP 51*3/Donor BG//DP 51*3/Donor RR///DP 51,,,,DP 51*3/Donor BG,DP 51*3/Donor RR///DP 51,Gossypium hirsutum
+155,Upland,Deltapine 458,B/RR DP 5415*3/Donor BG/DP 5415*3/Donor RR///DP 5415,,,,B/RR DP 5415*3/Donor BG/DP 5415*3/Donor RR,/DP 5415,Gossypium hirsutum
+156,Upland,Deltapine 468 BGII/RR,Recurrent Parent NuCotn 33B,,2003,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",,,Gossypium hirsutum
+157,Upland,Deltapine 488 BG/RR,Recurrent Parent DP 491,,,,,,Gossypium hirsutum
+158,Upland,Deltapine 491,DP 5415/DP 2156,,,,DP 5415,DP 2156,Gossypium hirsutum
+159,Upland,Deltapine 493 Delta,Pearl/CS 50,,,,Pearl,CS 50,Gossypium hirsutum
+160,Upland,Deltapine 494 RR,Recurrent Parent DP 491,,,,,,Gossypium hirsutum
+161,Upland,Deltapine 4025,CS7S x Chaco 520,,,,,,Gossypium hirsutum
+162,Upland,Deltapine 4049,Chaco 520 x Georgia King,,,,,,Gossypium hirsutum
+163,Upland,Deltapine 50,"DP 16//DP Smoothleaf/DP 45/3/DES 56 (or DP 16/DES 56) DP 16, DP Smoothleaf and DP 45",in Table 3; DP 16=DP Smoothleaf/DP 45,1984,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 16//DP Smoothleaf/DP 45,DES 56,Gossypium hirsutum
+164,Upland,Deltapine 50B,DP 50*4/Donor BG,,,,DP 50,Donor BG,Gossypium hirsutum
+165,Upland,Deltapine 51,Sel. DP 50,,1990,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 50,,Gossypium hirsutum
+166,Upland,Deltapine 543,99Q47 [531][15985][1445]-04.20B/20-20B,,,,99Q47 [531][15985][1445]-04.20B,20-20B,Gossypium hirsutum
+167,Upland,Deltapine 555 BG/RR,Recurrent Parent Delta Pearl,,2002,"Delta & Pine Land Co., Scott, MS W. Hugie/PC",,,Gossypium hirsutum
+168,Upland,Deltapine 565,DP 6100 Acala/Georgia King,,,,DP 6100 Acala,Georgia King,Gossypium hirsutum
+169,Upland,Deltapine 5111,DP 50/Pee Dee 3,,,,DP 50,Pee Dee 3,Gossypium hirsutum
+170,Upland,Deltapine 5305,PD 3/Ering 92,,,,PD 3,Ering 92,Gossypium hirsutum
+171,Upland,Deltapine 5409,DP50/DP Acala 90,,,,DP50,DP Acala 90,Gossypium hirsutum
+172,Upland,Deltapine 5415,DP 50/DP Acala 90,,1990,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 50,DP Acala 90,Gossypium hirsutum
+173,Upland,Deltapine 5415 RR,DP 5415*5/Donor RR,,,,DP 5415,Donor RR,Gossypium hirsutum
+174,Upland,Deltapine 5432,DP 5461/DP 77,,,,DP 5461,DP 77,Gossypium hirsutum
+175,Upland,Deltapine 5461,DP 4l/DP experimental 737-451-79-B,,,,DP 4l,DP experimental 737-451-79-B,Gossypium hirsutum
+176,Upland,Deltapine 55,DP 16/STV 7A,See parents in Table 3,1974,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 16,STV 7A,Gossypium hirsutum
+177,Upland,Deltapine 5557,28119-334-51/DP 5415,,,,28119-334-51,DP 5415,Gossypium hirsutum
+178,Upland,Deltapine 5611,DP Acala 90/SJ80B4F1,No additional info. available for SJ80B4F1,,,DP Acala 90,SJ80B4F1,Gossypium hirsutum
+179,Upland,Deltapine 5614,DES 56/McNair 235,,,,DES 56,McNair 235,Gossypium hirsutum
+180,Upland,Deltapine 5681,DP Acala 90/DP 80,,,,DP Acala 90,DP 80,Gossypium hirsutum
+181,Upland,Deltapine 5690,DP Acala 90/DP 80,,1990,"Delta & Pine Land Co., Scott MS K.R. Jones/PC",DP Acala 90,DP 80,Gossypium hirsutum
+182,Upland,Deltapine,5690RR DP 5690*5/Donor RR,,,,5690RR DP 5690,Donor RR,Gossypium hirsutum
+183,Upland,Deltapine 5816,DP Acala 90/ DP 69,,,,DP Acala 90,DP 69,Gossypium hirsutum
+184,Upland,Deltapine 61,Sel. DP 16 1 of 4 Component lines in DP 16 (DP 16,in Table 3),1973,"Delta & Pine Land Co., Scott MS K.R. Jones/PC",DP 16 1 of 4 Component lines in DP 16,,Gossypium hirsutum
+185,Upland,Deltapine 6100 Acala,DP exp. strain 90-31Y/CPCSD exp. strain C-7,No additional info. on 90-3 IY; C-7 = S-6538 = S195/NM1986-3,,,DP exp. strain 90-31Y,CPCSD exp. strain C-7,Gossypium hirsutum
+186,Upland,Deltapine 6100 RR,ACALA DP 6100*4/Donor RR,,,,ACALA DP 6100,Donor RR,Gossypium hirsutum
+187,Upland,Deltapine 6166 Acala,Acala T6310/Acala T6892 Parents USDA experimental releases,,,,Acala T6310,Acala T6892 Parents USDA experimental releases,Gossypium hirsutum
+188,Upland,Deltapine 62,Sel. DP 61,,1976,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 61,,Gossypium hirsutum
+189,Upland,Deltapine 6204 Acala,USDA Shafter Germplasm,0207-1 sel. 0207-1=9275-1,1996,O & A Enterprise PVP Exhibit A,,,Gossypium hirsutum
+190,Upland,Deltapine 6207 Acala,USDA Shafter Germplasm,0207-1 sel. 0207-1=9275-1,1998,O & A Enterprise PVP Exhibit A,,,Gossypium hirsutum
+191,Upland,Deltapine 6211 Acala,USDA Shafter Germplasm,0207-1 sel. 0207-1=9275-1,1999,O & A Enterprise PVP Exhibit A,,,Gossypium hirsutum
+192,Upland,Deltapine 66,DP 16/DP 5540,See parents in Table 3,1974,"Delta & Pine Land Co., Scott MS K.R. Jones/PC",DP 16,DP 5540,Gossypium hirsutum
+193,Upland,Deltapine 69,Sel. DP61?,,1984,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP61?,,Gossypium hirsutum
+194,Upland,Deltapine 655 B/RR,DP 5690*3/Donor BG//DP 5690*3/Donor RR///DP 5690,,,,DP 5690*3/Donor BG,DP 5690*3/Donor RR///DP 5690,Gossypium hirsutum
+195,Upland,Deltapine 675,DP 5415/AC1517-77BR,,,,DP 5415,AC1517-77BR,Gossypium hirsutum
+196,Upland,Deltapine 688 B/RR,DP 90*3/Donor BG//DP 90*3/Donor RR///DP 90,,,,DP 90*3/Donor BG,DP 90*3/Donor RR///DP 90,Gossypium hirsutum
+197,Upland,Deltapine 70,STV 7A/DP 66 STV 7A,(Table 3),1979,"Delta & Pine Land Co., Scott MS K.R. Jones/PC",STV 7A,DP 66 STV 7A,Gossypium hirsutum
+198,Upland,Deltapine 77,DP 66/DP 120,,1986,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 66,DP 120,Gossypium hirsutum
+199,Upland,Deltapine 80,DP16//DP 5540/DP Smoothleaf,See parents in Table 3,1977,"Delta & Pine Land Co., Scott MS K.R. Jones/PC",DP16,DP 5540/DP Smoothleaf,Gossypium hirsutum
+200,Upland,Deltapine 826,Exp. Strain 523M-327-43-51/ Exp. Strain 527-312-46-53,No additional info. available,1974,"Delta & Pine Land Co., Scott, MS D. Keim/PC",Exp. Strain 523M-327-43-51,Exp. Strain 527-312-46-53,Gossypium hirsutum
+201,Upland,Deltapine 891,DP 41/DP 120,,,,DP 41,DP 120,Gossypium hirsutum
+202,Upland,Deltapine Acala 90,DP 6516/DP,6582 6516=DP 16/John Cotton Polycross; 6582=DP 16/AZ 5909; See parents in,1981,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",DP 6516,DP,Gossypium hirsutum
+203,Upland,Deltapine 90B,DP 90*4/Donor BG,,,,DP 90,Donor BG,Gossypium hirsutum
+204,Upland,Deltapine,90 RR DP 90*5/Donor RR,,,,90 RR DP 90,Donor RR,Gossypium hirsutum
+205,Upland,Deltapine DES 607,DES 920/DP 20,,,,DES 920,DP 20,Gossypium hirsutum
+206,Upland,Delta Emerald,DPX 8116-3113-41-53/Sicala VI,,,,DPX 8116-3113-41-53,Sicala VI,Gossypium hirsutum
+207,Upland,Delta Gem,DP 5690/Siokra 14,,,,DP 5690,Siokra 14,Gossypium hirsutum
+208,Upland,Deltapine,Jewel DPX 79214-100-503-601/Siokra 1-4,,,,Jewel DPX 79214-100-503-601,Siokra 1-4,Gossypium hirsutum
+209,Upland,Deltapine NSL,DP 16 (Nectariless) Nectariless trait backcrossed into DP 16,,1983,"Delta & Pine Land Co., Scott, MS Metzer et al., 1984",,,Gossypium hirsutum
+210,Upland,Delta,OPAL DP 5816 x Sicala 33,,,,,,Gossypium hirsutum
+211,Upland,Delta,PEARL DP 5816/Sicala 34,,,,PEARL DP 5816,Sicala 34,Gossypium hirsutum
+212,Upland,Delta Sapphire,DP 5415/Sicala V1,,,,DP 5415,Sicala V1,Gossypium hirsutum
+213,Upland,Deltapine SR-1,DP Smoothleaf/Rex//Lankart 57,See parents in Table 3,,,DP Smoothleaf/Rex,Lankart 57,Gossypium hirsutum
+214,Upland,Deltapine SR-2,DP Smoothleaf/Rex//Gregg 35/Rex,See parents in Table 3,1980,,DP Smoothleaf/Rex,Gregg 35/Rex,Gossypium hirsutum
+215,Upland,Deltapine SR-383,DP SR-5/ CA 1073 CA1073,(Table 3),1990,,DP SR-5,CA 1073 CA1073,Gossypium hirsutum
+216,Upland,Deltapine,SR-4 DP Smoothleaf/Rex//Gregg 35/Rex,See parents in Table 3,1976,"Delta & Pine Land Co., Scott, MS K.R. Jones/PC",SR-4 DP Smoothleaf/Rex,Gregg 35/Rex,Gossypium hirsutum
+217,Upland,Deltapine SR-482,Sel. DP SR-4,,1990,,DP SR-4,,Gossypium hirsutum
+218,Upland,Deltapine SR-5,Acala 1517-BR2//DP Smoothleaf/Rex,See parents in Table 3,,,Acala 1517-BR2,DP Smoothleaf/Rex,Gossypium hirsutum
+219,Upland,Deltapine SR-980,CA 788/DP SR-2 CA 788,(Table 3),1981,"Delta & Pine Land Co., Scott MS Metzer et al., 1984",CA 788,DP SR-2 CA 788,Gossypium hirsutum
+220,Upland,Delta Topaz,DP 5415/Siokra L22//DP 5415,,,,DP 5415/Siokra L22,DP 5415,Gossypium hirsutum
+221,Upland,DES 119,DES 24/DES,2134-047 DES 2134-047=Sib. DES 56,1985,"MS Agric. Forestry Exp. Stn., Stoneville, MS CS26:646-647",DES 24,DES,Gossypium hirsutum
+222,Upland,DES 24,STV 603/Delcot 277,,1978,"MS Agric. Forestry Exp. Stn., Stoneville, MS CS18:523",STV 603,Delcot 277,Gossypium hirsutum
+223,Upland,DES 422,DP 55/DES,2134-018 DES 2134-018=Sib. DES 56,1982,"MS Agric. Forestry Exp. Stn., Stoneville, MS CS22:1085",DP 55,DES,Gossypium hirsutum
+224,Upland,DES 56,ST 213/PD 2164,See parents in Table 3,1978,"MS Agric. Forestry Exp. Stn., Stoneville, MS CS18:524",ST 213,PD 2164,Gossypium hirsutum
+225,Upland,Dixie King III,Sel. Dixie King Dixie King,in Table 3,1973,"MS Agric. Forestry Exp. Stn., Stoneville, MS PVP Exhibit A",Dixie King,,Gossypium hirsutum
+226,Upland,Dunn 1002,Dunn 219/Dunn 224,,1986,"Dunn Seed Farms, Seminole, TX Metzer & Supak, 1990",Dunn 219,Dunn 224,Gossypium hirsutum
+227,Upland,Dunn 1047,Tamcot SP-21/Dunn 219,,1986,"Dunn Seed Farms, Seminole, TX Metzer & Supak, 1990",Tamcot SP-21,Dunn 219,Gossypium hirsutum
+228,Upland,Dunn 109,"Sel. of material from Lavon Ray (TAES, Lubbock)",No additional info. given,1986,"Dunn Seed Farms, Seminole, TX J.L. Dunn/PC",of material from Lavon Ray,,Gossypium hirsutum
+229,Upland,Dunn 118,Sel.,Dunn 56C Dunn 56C=Rex/CA 398; See parents in Table 3,1974,"Dunn Seed Farms, Seminole, TX J.L. Dunn/PC",,,Gossypium hirsutum
+230,Upland,Dunn 119,Sel.,Dunn 56C Dunn 56C=Rex/CA 398; See parents in Table 3,1974,"Dunn Seed Farms, Seminole, TX J.L. Dunn/PC",,,Gossypium hirsutum
+231,Upland,Dunn 120,"Sel. Tamcot SP23 Metzer et al., 1984 has: Tamcot/Dunn 118",,1975,"Dunn Seed Farms, Seminole, TX J.L. Dunn/PC","Tamcot SP23 Metzer et al., 1984 has: Tamcot/Dunn 118",,Gossypium hirsutum
+232,Upland,Dunn 1325 Dunn,325/Dunn 1850,,1990,,325,Dunn 1850,Gossypium hirsutum
+233,Upland,Dunn 1850,DP Acala 90/ PM 145,,,,DP Acala 90,PM 145,Gossypium hirsutum
+234,Upland,Dunn 219,Sel. Dunn 119,,1980,"Dunn Seed Farms, Seminole, TX J.L. Dunn/PC",Dunn 119,,Gossypium hirsutum
+235,Upland,Dunn 224,"Sel. MO-Del line Metzer et al., 1984: “Composite of Delta and Stripper types”; MO-Del",(Table 3),1981,"Dunn Seed Farms, Seminole, TX J.L. Dunn/PC",,,Gossypium hirsutum
+236,Upland,Dunn 325,AZ 6401/DP 16,See parents in Table 3,1986,"Dunn Seed Farms, Seminole, TX Metzer & Supak, 1990",AZ 6401,DP 16,Gossypium hirsutum
+237,Upland,Dunn 400,Acala line/PM 303,,1990,,Acala line,PM 303,Gossypium hirsutum
+238,Upland,Dunn HS 120,Dunn 219/Dunn 120,,1988,"Dunn Seed Farms, Seminole, TX Metzer & Supak, 1990",Dunn 219,Dunn 120,Gossypium hirsutum
+239,Upland,D2429,C215781-2//C120/Reba B50,,2004,Syngenta Seed Charlie Cook/PC,C215781-2,C120/Reba B50,Gossypium hirsutum
+240,Upland,DynaGro DG 201,C32/Deltapine,20 C32=G&P3774/McNair 220,1997,L.N. Namken Charlie Cook/PC,C32,Deltapine,Gossypium hirsutum
+241,Upland,DynaGro DG 203,,,,,,,Gossypium hirsutum
+242,Upland,DynaGro DG 205,C110/Deltapine,20 C110=Tamcot SP 37/PD 9363,1997,Charlie Cook/PC,C110,Deltapine,Gossypium hirsutum
+243,Upland,DynaGro DG 206,C120/Deltapine 20,,1998,L.N. Namken Charlie Cook/PC,C120,Deltapine 20,Gossypium hirsutum
+244,Upland,DynaGro DG 206,RR,,,,,,Gossypium hirsutum
+245,Upland,DynaGro DG 256,Paymaster HS 26/Tamcot CAB-CS,,2000,Charlie Cook/PC,Paymaster HS 26,Tamcot CAB-CS,Gossypium hirsutum
+246,Upland,Earlycot 31,Sel. CA491,Table 3,,,CA491,,Gossypium hirsutum
+247,Upland,Earlycot 32A,Sel.,Earlycot 32 Earlycot 32=Rex Smooth Leaf/NMB 3080//Stripper 31; See parents in Table 3,1984,"Agronomics Inc., Lubbock, TX Metzer et al., 1984",,,Gossypium hirsutum
+248,Upland,Earlycot 48,Earlycot 31/Bonham 73 Bonham,(Table 3),1984,"Agronomics Inc., Lubbock, TX Metzer et al., 1984",Earlycot 31,Bonham 73 Bonham,Gossypium hirsutum
+249,Upland,Earlycot WR,CA614/PM266 CA614,(Table 3),1984,,CA614,PM266 CA614,Gossypium hirsutum
+250,Upland,El Dorado Acala,C6TE/NMB 3080//ATE 1-57/Tex E364,See parents in Table 3,,,C6TE/NMB 3080,ATE 1-57/Tex E364,Gossypium hirsutum
+251,Upland,FM 800 B2R,FM 832*4//FM 966B2/FM 800 RR,,2004,Bayer CropScience J. Dever/PC,FM 832,FM 966B2/FM 800 RR,Gossypium hirsutum
+252,Upland,FM 819,Siokra S324/Sicala V-1,,,,Siokra S324,Sicala V-1,Gossypium hirsutum
+253,Upland,FM 819 RR,,,,,,,Gossypium hirsutum
+254,Upland,FM 832,Sicala V-1/Siokra 1-4,,,,Sicala V-1,Siokra 1-4,Gossypium hirsutum
+255,Upland,FM 832 B,,,,,,,Gossypium hirsutum
+256,Upland,FM 832 LL,,,,,,,Gossypium hirsutum
+257,Upland,FM 958,88001/83055-33,,,,88001,83055-33,Gossypium hirsutum
+258,Upland,FM 958 B,,,,,,,Gossypium hirsutum
+259,Upland,FM 958 LL,,,,,,,Gossypium hirsutum
+260,Upland,FM 960 R,Recurrent Parent Sicot 41,,,,,,Gossypium hirsutum
+261,Upland,FM 960 BR,,,,,,,Gossypium hirsutum
+262,Upland,FM 960 B2R,,,,,,,Gossypium hirsutum
+263,Upland,FM 963,DP 90/75007-3//DP 90/Tamcot SP 37H,,,,DP 90/75007-3,DP 90/Tamcot SP 37H,Gossypium hirsutum
+264,Upland,FM 966,88001/83055-33,,,,88001,83055-33,Gossypium hirsutum
+265,Upland,FM 966 LL,,,,,,,Gossypium hirsutum
+266,Upland,FM 975,CS50,,,,,,Gossypium hirsutum
+267,Upland,FM 981 LL,C312LL25/4*FM 989,,2004,Bayer CropScience J. Dever/PC,C312LL25,4*FM 989,Gossypium hirsutum
+268,Upland,FM 989,DP 90/75007-3//DP 90/Tamcot SP 37 H,,,,DP 90/75007-3,DP 90/Tamcot SP 37 H,Gossypium hirsutum
+269,Upland,FM 989 B2R,,,,,,,Gossypium hirsutum
+270,Upland,FM 991 B2R,Recurrent Parent Sicala V2,,,,,,Gossypium hirsutum
+271,Upland,FM 5013,PMHS26-30,,,,,,Gossypium hirsutum
+272,Upland,FM 5015,PM HS 26/PM HS 200-B-33,,,,PM HS 26,PM HS 200-B-33,Gossypium hirsutum
+273,Upland,FM 5017,PM HS 26/2*Southland M1,,,,PM HS 26,2*Southland M1,Gossypium hirsutum
+274,Upland,FM 5024 BXN,Stv. BXN 47/4*SC 9219,,,,Stv. BXN 47,4*SC 9219,Gossypium hirsutum
+275,Upland,FM,5035 LL Coker 312 CC/3*SC 9023,,,,5035 LL Coker 312 CC,3*SC 9023,Gossypium hirsutum
+276,Upland,FM 5045 BR,Coker 312 BR/4* SC 9023,,,,Coker 312 BR,4* SC 9023,Gossypium hirsutum
+277,Upland,FM 5045 BR,Coker 312 BR/4* SC 9023 See,Table 3 for parents,,,Coker 312 BR,4* SC 9023 See,Gossypium hirsutum
+278,Upland,G&P 1005,Sel. CAMD S75C CAMD S75C has same pedigree as Tamcot SP21S,,1990,,CAMD S75C CAMD S75C has same pedigree as Tamcot SP21S,,Gossypium hirsutum
+279,Upland,G&P 1068,GPX 105-81/Tamcot CD3H//G&P 3774/CA3029 No info. available for GPX 105-81; CA3029,(Table 3),,,GPX 105-81/Tamcot CD3H,G&P 3774/CA3029 No info. available for GPX 105-81; CA3029,Gossypium hirsutum
+280,Upland,G&P 3755,Sel. Tamcot SP-37,,1990,,Tamcot SP-37,,Gossypium hirsutum
+281,Upland,G&P 3774,Sel. Tamcot SP-37,,1990,,Tamcot SP-37,,Gossypium hirsutum
+282,Upland,G&P 5479,Sel. Tamcot SP-37,,1990,,Tamcot SP-37,,Gossypium hirsutum
+283,Upland,G&P 74+,Sel. G&P 3774,,,,G&P 3774,,Gossypium hirsutum
+284,Upland,G&P 785,Tamcot CAB-CS/CA3016 CA3016,(Table 3),,,Tamcot CAB-CS,CA3016,Gossypium hirsutum
+285,Upland,GaCot,79 DP Smoothleaf (frego bract)/3*DP 16 DP Smoothleaf (frego bract)—Frego bract strain of DP Smoothleaf; DP Smoothleaf,(Table 3),1979,GA AES CS20:112,79 DP Smoothleaf,3*DP 16 DP Smoothleaf,Gossypium hirsutum
+286,Upland,Garst/AgriPro 4600 RR,,,,,,,Gossypium hirsutum
+287,Upland,Garst/AgriPro AP 7126,636-24/Dp. 5415 No info. on 636-24,,2000,Stoneville Pedigreed Seed Co. PVP Exhibit A,636-24,Dp. 5415 No info. on 636-24,Gossypium hirsutum
+288,Upland,Garst/AgriPro AP 9257,841/Dp. 20 No info. on 841,,2000,"Emergent Genetics, Inc. PVP Exhibit A",841,Dp. 20 No info. on 841,Gossypium hirsutum
+289,Upland,Gavilan,Sel.,MO 78-344 MO 78-344=Coker 310/MDR Delcot lines=exp. design. Delcot 344,,,,,Gossypium hirsutum
+290,Upland,GC 120,GC-210/Dp. 50//GC-9033,See parents in Table 3,,,GC-210/Dp. 50,GC-9033,Gossypium hirsutum
+291,Upland,GC 251,GC-303/GC-9033,See parents in Table 3,,,GC-303,GC-9033,Gossypium hirsutum
+292,Upland,GC 260,,,,,,,Gossypium hirsutum
+293,Upland,GC 271,GC-100/GC-9033,See parents in Table 3,,,GC-100,GC-9033,Gossypium hirsutum
+294,Upland,GC 500,GC-555/88-2305 88-2305 see,Table 3,,,GC-555,88-2305 88-2305 see,Gossypium hirsutum
+296,Upland,GC 546 RR,GC-500*2//8902/MR2-4-2,8902=sel. GC-510. MR2-4-2 Breeding line with RR gene,,,GC-500,8902/MR2-4-2,Gossypium hirsutum
+297,Upland,GC 703,,,,,,,Gossypium hirsutum
+298,Upland,GC 707,,,,,,,Gossypium hirsutum
+299,Upland,Georgia King,Tifcot 56/McNair 235,,1990,GA AES CS32:493,Tifcot 56,McNair 235,Gossypium hirsutum
+300,Upland,Germain’s Acala GC-352,Sel.,S-6689 S6689=AXTE 1-57/Tex E364//C6TE/NM3080 (See parents in Table 3),1984,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",,,Gossypium hirsutum
+301,Upland,Germain’s Acala GC-356,Sel.,T-8687 T8687=C6TE/NMB3080 (See parents in Table 3),1985,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",,,Gossypium hirsutum
+302,Upland,Germain’s Acala GC-362,Tex E364/12302-89//C6TE/NM7378,See parents in Table 3,1983,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",Tex E364/12302-89,C6TE/NM7378,Gossypium hirsutum
+303,Upland,Germain’s Acala GC-363,S1603/T4845,T4845=C6TE/NMB3080 (See parents in Table 3); S1603=Sib. Acala SJ-2,1981,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",S1603,T4845,Gossypium hirsutum
+304,Upland,Germain’s Acala GC-410,T4852/SI391,T4852=C6TE/NMB3080; S1391=C6TE/NMB3080//12302; See parents in Table 3,1983,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",T4852,SI391,Gossypium hirsutum
+305,Upland,Germain’s Acala,GC-445 S2694/S3468,S2694=12302-4/Tanguis/Acala 4-42; S3468=C6-5/DeI Cerro 503; See parents in Table 3,1981,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",GC-445 S2694,S3468,Gossypium hirsutum
+306,Upland,Germain’s Acala GC-510,C6TE/NMB3080//NM7403/AcaIa 4-42-77 Sib of Acala SJC-1;,See parents in Table 3,1984,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",C6TE/NMB3080,NM7403/AcaIa 4-42-77 Sib of Acala SJC-1,Gossypium hirsutum
+307,Upland,Germains Acala GC-555,Sel.,T8687 T8687=C6TE/NMB3080; See parents in Table 3,1980,"Germain’s Cotton Seeds, Inc., Bakersfield, CA J.F. Mahill/PC",,,Gossypium hirsutum
+308,Upland,Germain’s Acala GC-610,Germain’s Acala GC 510/S5565,"S5565=T4852/S1291 (from USDA Shafter Res. Stn.), no additional info. Available",,,Germain’s Acala GC 510,S5565,Gossypium hirsutum
+309,Upland,Germain’s Acala GC-702,Sel. Germain’s Acala GC-352,Selected for resistance to Verticillium Wilt,,,Germain’s Acala GC-352,,Gossypium hirsutum
+310,Upland,Germain’s,GC-210,Sel. SB 3-3 SB 3-3 = Acala Cluster/PM Dwarf,,,,,Gossypium hirsutum
+311,Upland,Green,"Sel. Colored-lint Cotton, USDA, Shafter",No additional info. available,,,"Colored-lint Cotton, USDA, Shafter",,Gossypium hirsutum
+312,Upland,GSA 71,See,Fig. 17 See Fig. 17,,,,,Gossypium hirsutum
+313,Upland,GSA 74,"Sel., HYC MDR-2 HYC MDR-2 Incl.: Stripper 31, Aub. M, AXTE, Breeding lines",,,,,,Gossypium hirsutum
+314,Upland,GSA 75,Sel. GSA 71,,,,GSA 71,,Gossypium hirsutum
+315,Upland,GSA 78,Sel. CA 614 CA 614,(Table 3),,,CA 614,,Gossypium hirsutum
+316,Upland,GSC 1093,PM 404/GSA 75,,,,PM 404,GSA 75,Gossypium hirsutum
+317,Upland,GSC 20,Sel. CA 614,Table 3,,,CA 614,,Gossypium hirsutum
+318,Upland,GSC 25,Sel. Gro-Agri 177,,1990,,Gro-Agri 177,,Gossypium hirsutum
+319,Upland,GSC 27,Sel. Gro-Agri 71033,,1990,,Gro-Agri 71033,,Gossypium hirsutum
+320,Upland,GSC 30,Stripper 31A/Gro-Agri,"12644 12644=Vert. wilt resistant line from Steve Wilheim, Univ. So. CA",1990,,Stripper 31A,Gro-Agri,Gossypium hirsutum
+321,Upland,GSC 71+,GSA 71/Gro-Agri,"12644 12644=Vert. wilt resistant line from Steve Wilheim, Univ. So. CA",1990,,GSA 71,Gro-Agri,Gossypium hirsutum
+322,Upland,Gumbo,Composite of [Acala Okra/6* STV 7A] + [Acala Okra/3*STV 7A/4*STV 213] STV 7A and STV 213,(Table 3),1976,LA AES LA LAES Circular No. 103,,,Gossypium hirsutum
+323,Upland,Gumbo 500,"DP 25/ La. Okra 3; Composite of 3 lines (La. Okra 541, 546, and 551)",La. Okra 3 = Acala Okra (SAI 71)/6*DP Smoothleaf,1981,LA AES LA LAES Circular No. 114,DP 25,La. Okra 3; Composite of 3 lines,Gossypium hirsutum
+324,Upland,H 1215,MC-T8-27-8C/La HG063,See parents in Table 3,,,MC-T8-27-8C,La HG063,Gossypium hirsutum
+325,Upland,H 1220,MC-T8-27-8C/La HG063,See parents in Table 3,,,MC-T8-27-8C,La HG063,Gossypium hirsutum
+326,Upland,H 1244,MC-T8-27-8C/La HG063,See parents in Table 3,,,MC-T8-27-8C,La HG063,Gossypium hirsutum
+327,Upland,H1330,DES 119/Miscot 7803-52 Miscot 7803-52,(Table 3),,,DES 119,Miscot 7803-52,Gossypium hirsutum
+328,Upland,H 1380,DES 237-7/Miscot 7824,,,,DES 237-7,Miscot 7824,Gossypium hirsutum
+329,Upland,H 1560,DES 119/LA,434-RKR LA 434-RKR=DP 15/Clevewilt-6//DP 16. See parents in Table 3.,2002,LA AES PVP Exhibit A,DES 119,LA,Gossypium hirsutum
+330,Upland,Hancock,M8/Empire Wilt M8,(Table 3); Empire Wilt-Empire WR? (Table 3),1972,TN AES CS 12:714,M8,Empire Wilt M8,Gossypium hirsutum
+331,Upland,Highland 34,Acala 1517-70/Stripper 31 Stripper 31,(Table 3),1990,,Acala 1517-70,Stripper 31,Gossypium hirsutum
+332,Upland,Highland 52,Sel. Rex Smoothleaf,66 Rex Smoothleaf 66=Sel. Rex Smoothleaf (Table 3),1990,,Rex Smoothleaf,,Gossypium hirsutum
+333,Upland,Holland 1379,Sel. TX-Bonham Bonham,(Table 3),1990,,TX-Bonham Bonham,,Gossypium hirsutum
+334,Upland,Holland 186 HX,2411/HBN,"402 HX 2411=Cascot C-l3/TX-H6-2-72; HBN 401=high strength line, TAES Lubbock",1994,"Holland Cottonseed Co., Big Spring, TX R. Holland/PC",2411,HBN,Gossypium hirsutum
+335,Upland,Holland 1919,Demeter III/CMS//Cascot 2277/3/DP 16/G. h.,"race marie-galante CMS=cytoplasmic male sterile, Demeter, DP 16 in Table 3;",,,Demeter III/CMS//Cascot 2277,DP 16/G. h,Gossypium hirsutum
+336,Upland,Holland 4002,Sel. Holland,5677 Holland 5677=Sel. Bonham (Table 3),1990,,Holland,,Gossypium hirsutum
+337,Upland,Holland 850,Cascot C-13//Tx-Le6873/Mo,63-277J Tx-Le6873 = Lewis (Table 3); MO 63-277J=Delcot 277J,1993,"Holland Cottonseed Co., Big Spring, TX D. Bush/PC",Cascot C-13,Tx-Le6873/Mo,Gossypium hirsutum
+338,Upland,HQ 120 CT,,,,,,,Gossypium hirsutum
+339,Upland,HQ 210 CT,,,,,,,Gossypium hirsutum
+340,Upland,HS 12,HS 10/DP 90,,,,HS 10,DP 90,Gossypium hirsutum
+341,Upland,HS 22,,,,,,,Gossypium hirsutum
+342,Upland,HS 23,Sel. McNair 235,,1990,"Hyperformer Seed Co., Memphis, TN Al Hoggard/PC",McNair 235,,Gossypium hirsutum
+343,Upland,HS 44,No pedigree information given in PVP Exhibit A,,,,,,Gossypium hirsutum
+344,Upland,HS 46,AZ 7209/DP Acala 90 AZ 7209,(Table 3),1989,"Hyperformer Seed Co., Memphis, TN Al Hoggard/PC",AZ 7209,DP Acala 90 AZ 7209,Gossypium hirsutum
+345,Upland,HS Salcot 10,DES 422/DP Acala 90,,1990,"J&S Research Co., Tempe, AZ Al Hoggard/PC",DES 422,DP Acala 90,Gossypium hirsutum
+346,Upland,Hurdt 570,Sel. CA614 CA614,(Table 3),1984,,CA614,,Gossypium hirsutum
+347,Upland,Hurdt 580,Selection in Hurdt breeding material,No additional info. given,1984,,,,Gossypium hirsutum
+348,Upland,Hurdt 590,Hurdt 570/PM101-A,PM101-A=Sel. PM 101 (Fig. 9),1984,,Hurdt 570,PM101-A,Gossypium hirsutum
+349,Upland,Hurdt 700,Sel. Tamcot SP-21,,1984,,Tamcot SP-21,,Gossypium hirsutum
+350,Upland,Hurdt 750,CA614/GSA 71 CA614,(Table 3),1984,,CA614,GSA 71 CA614,Gossypium hirsutum
+351,Upland,Hurdt 850,Sel. in breeding materials including Southeastern strains and,Acala 3080 Acala 3080=NMB 3080 (Table 3); no additional info. given,1984,,in breeding materials including Southeastern strains and,,Gossypium hirsutum
+352,Upland,Hurdt 900,Sel. in Hurdt’s breeding material and Lankart 611 Lankart 611,(Table 3); no additional info. given,1984,,in Hurdt’s breeding material and Lankart 611 Lankart 611,,Gossypium hirsutum
+353,Upland,HY 007,Cascot C-13//Tx-Le6873/Mo63-277J,Tx-Le6873 = Lewis (Table 3); Mo63-277J = Delcot 277J,,,Cascot C-13,Tx-Le6873/Mo63-277J,Gossypium hirsutum
+354,Upland,HY 39,KC 311/Acala SJ-5,,,,KC 311,Acala SJ-5,Gossypium hirsutum
+355,Upland,JAJO 8098,LA 887/LA 850082FN//MD51ne/LA 887,,2004,"JAJO Genetics, Baton Rouge, LA J. Jones/PC",LA 887/LA 850082FN,MD51ne/LA 887,Gossypium hirsutum
+356,Upland,JAJO 8185,LA 887/SG 125,,2004,"JAJO Genetics, Baton Rouge, LA J. Jones/PC",LA 887,SG 125,Gossypium hirsutum
+357,Upland,JAJO 8190,LA 887/SG 125,,2004,"JAJO Genetics, Baton Rouge, LA J. Jones/PC",LA 887,SG 125,Gossypium hirsutum
+358,Upland,KC 311,"DP Acala 90/McNair 235 Metzer & Supak, 1990 has: McNair 3151/DP90",,,,DP Acala 90,"McNair 235 Metzer & Supak, 1990 has: McNair 3151/DP90",Gossypium hirsutum
+359,Upland,KC 380,McNair 220/McNair 3150 McNair 3150,(Table 3),,,McNair 220,McNair 3150,Gossypium hirsutum
+360,Upland,Kings Acala M5,T6310/T6133//Pima S-4/3/DP61,T6310=Tex E364/SJ-2; T6133=C6TE/NMB3080; Pima S-4 (Table 3),,,T6310/T6133//Pima S-4,DP61,Gossypium hirsutum
+361,Upland,Kings Acala Plus,Sel. Kings Acala M5,,,,Kings Acala M5,,Gossypium hirsutum
+362,Upland,KSA81M,Sel. UKA59/240 Parents from Tanzania,,1999,"Nat’l Fibre Res. Ctr., Kenya CS33:212",UKA59/240 Parents from Tanzania,,Gossypium hirsutum
+363,Upland,LA 887,DES 119/LA,434-RKR LA434-RKR=DP 15/Clevewilt-6//DP 16 (LA 434 in CS18:199); See parents in,1990,LA AES CS31:1701,DES 119,LA,Gossypium hirsutum
+364,Upland,Lambright 2020,Sel. Lambright GL-4 Glanded plant selection from glandless cultivar,,,,,,Gossypium hirsutum
+365,Upland,Lambright 2020 A,Sel. Lambright 2020,,,,Lambright 2020,,Gossypium hirsutum
+366,Upland,Lambright 2020B,,,,,,,Gossypium hirsutum
+367,Upland,Lambright,GL4 Lambright X-15-4/CA 852 CA852,(Table 3),,,GL4 Lambright X-15-4,CA 852 CA852,Gossypium hirsutum
+368,Upland,Lambright GL-5,Lambright X-15-4/CA 852 CA852,(Table 3),,,Lambright X-15-4,CA 852 CA852,Gossypium hirsutum
+369,Upland,Lambright GL-F,Sel. Lambright GL-5 Frego plant selection from normal bract cultivar,,,,,,Gossypium hirsutum
+370,Upland,Lambright GL-N,Lambright GL-5/CA1786 CA1786,(Table 3),,,Lambright GL-5,CA1786,Gossypium hirsutum
+371,Upland,Lambright L-X-28,Sel. Lambright X-15-3(= Lambright 123BR-1/Del Cerro) No info. available on Lambright 123BR-1 at this printing; Del Cerro,(Table 3),,,,,Gossypium hirsutum
+372,Upland,Lambright X-15-3-A,Sel. Lambright X-15-3 (= Lambright 123BR-1/Del Cerro) No info. available on Lambright 123BR-1 at this printing; Del Cerro,(Table 3),,,Lambright X-15-3,,Gossypium hirsutum
+373,Upland,Lambright X-15-4,Lambright 123 BR-1/DeI Cerro No info. available on Lambright 123BR-1 at this printing; Del Cerro,(Table 3),,,,,Gossypium hirsutum
+374,Upland,Lamesa 5,Blightmaster A-5/Lankart 3940 No info. available on Lankart 3940 at this printing,,1984,,,,Gossypium hirsutum
+375,Upland,Lamesa 8,Blightmaster A-5/Lankart 3840 Lankart 3840,(Table 3),1984,,Blightmaster A-5,Lankart 3840,Gossypium hirsutum
+376,Upland,Lankart 142,Westburn M/Lockett 77,,1987,"Lankart Seed Farms, Waco, TX R.H. Sheetz/PC",Westburn M,Lockett 77,Gossypium hirsutum
+377,Upland,Lankart 175,Sel. Lines Related to Lankart LX571,No additional info. given,1976,"Lankart Seed Farms, Waco, TX Metzer & Supak, 1990",Lines Related to Lankart LX571,,Gossypium hirsutum
+378,Upland,Lankart 311,Lankart 175/Lankart 3840 Lankart 3840,(Table 3),1986,"Lankart Seed Farms, Waco, TX Metzer & Supak, 1990",Lankart 175,Lankart 3840,Gossypium hirsutum
+379,Upland,Lankart 511,Lockett 4789/3/Lockett 4789-A//SP52-67/79N.BV65,See parents in Table 3,1984,"Lankart Seed Farms, Waco, TX Metzer & Supak, 1990",Lockett 4789,Lockett 4789-A//SP52-67/79N.BV65,Gossypium hirsutum
+380,Upland,Lankart LX 571,Lankart 57/Lankart 3840,See parents in Table 3,1990,,Lankart 57,Lankart 3840,Gossypium hirsutum
+381,Upland,Lankart PR 75,Lockett 4789-A/SP11-671179N.BV65/HI-67,,1980,"Pioneer Hybrid Seed Co., Plainview, TX Metzer & Supak, 1990",Lockett 4789-A,SP11-671179N.BV65/HI-67,Gossypium hirsutum
+382,Upland,Linwood,,KNX-111/Acala SJ5 No information on HI-67 at this printing; Other – see parents in Table 3,,,,,Gossypium hirsutum
+383,Upland,Ligur,KH 390/McNair,235-366 McNair 235-366=sel. of McNair 235,,,KH 390,McNair,Gossypium hirsutum
+384,Upland,Ligur CT,sel. Ligur,,,,Ligur,,Gossypium hirsutum
+385,Upland,Lockett 77,"Lockett 4789-A/SP12-67//Lockett 4789A/CAS63 Lockett 4789, SP 12, and CA563",(Table 3),1975,"Lockett Seed Co., Lockett, TX Metzer et al., 1984",Lockett 4789-A/SP12-67,"Lockett 4789A/CAS63 Lockett 4789, SP 12, and CA563",Gossypium hirsutum
+386,Upland,Lockett BXL,Lockett 4789 (31)/SP19//SP20,See parents in Table 3,1970,"Lockett Seed Co., Lockett, TX R.H. Sheetz/PC",Lockett 4789,SP20,Gossypium hirsutum
+387,Upland,McDonald 3,Sel. Lamesa 8,,1990,,Lamesa 8,,Gossypium hirsutum
+388,Upland,McNair,210 Rex/Atlas 182,See parents in Table 3,1970,"McNair Seed Co., Laurinburg, NC D.L. Burns/PC",210 Rex,Atlas 182,Gossypium hirsutum
+389,Upland,McNair 220,CKR 201/PD2165,See parents in Table 3,1976,"McNair Seed Co., Laurinburg, NC Metzer & Supak, 1990",CKR 201,PD2165,Gossypium hirsutum
+390,Upland,McNair 235,CKR 201/PD2165,See parents in Table 3,1990,,CKR 201,PD2165,Gossypium hirsutum
+391,Upland,McNair 511,Sel. McNair 1032 McNair 1032,(Table 3),1971,"McNair Seed Co., Laurinburg, NC D.L. Burns/PC",McNair 1032,,Gossypium hirsutum
+392,Upland,McNair 612,McNair 1032/CKR 201-16-B McNair 1032 and Coker 201,(Table 3),1975,"McNair Seed Co., Laurinburg, NC D.L. Burns/PC",McNair 1032,CKR 201-16-B McNair 1032 and Coker 201,Gossypium hirsutum
+393,Upland,Miscot 8806,DES 119/Tamcot CDP 37 HP1H-1-186,,2002,"T. Wallace, MSU CS:42:2216",DES 119,Tamcot CDP 37 HP1H-1-186,Gossypium hirsutum
+394,Upland,Miscot 8839,DES 119/DP 90,,,,DES 119,DP 90,Gossypium hirsutum
+395,Upland,MD51ne,DP90*3/MD65-11ne MD65-11ne,(Table 3),1991,"USDA-ARS, Stoneville, MS CS33:1415",DP90,MD65-11ne,Gossypium hirsutum
+396,Upland,Mocha,,,,,,,Gossypium hirsutum
+397,Upland,N 2108 SS,C21578-2/Tamcot Sphinx,,2001,Charlie Cook/PC,C21578-2,Tamcot Sphinx,Gossypium hirsutum
+398,Upland,New Mexico Acala #20,Sel. Watson’s Acala via NM 1-19 via 1450 via 707 1450 (Fig. 10),,,,Watson’s Acala via NM 1-19 via 1450 via 707 1450,,Gossypium hirsutum
+399,Upland,NG 1553 R,,,,,,,Gossypium hirsutum
+400,Upland,NG 2448 R,,,,,,,Gossypium hirsutum
+401,Upland,NG 3969 R,,,,,,,Gossypium hirsutum
+402,Upland,Northern Star 5,Stormproof/Northern Star 11//Stormmaster Stormmaster,"(Table 3); Northern Star=Sel. Lankart (Ramey, 1966)",1984,,Stormproof/Northern Star 11,Stormmaster,Gossypium hirsutum
+403,Upland,Northern Star 998,"Selection in commercial field near Littlefield, TX",No additional info. given,1984,,,,Gossypium hirsutum
+404,Upland,Northern Star R-4A,Sib. Stripper 31,Table 3,1984,,Stripper 31,,Gossypium hirsutum
+405,Upland,NuCotn 33,Bt transgenic Coker 312/4*DP 5415,,,,Bt transgenic Coker 312,4*DP 5415,Gossypium hirsutum
+406,Upland,NuCotn 35,Bt transgenic Coker 312/4*DP 5690,,,,Bt transgenic Coker 312,4*DP 5690,Gossypium hirsutum
+407,Upland,NuCotn 64,DP 51 and SU Donor,,,,,,Gossypium hirsutum
+408,Upland,NuCotn 66,DP 5415 and SU Donor,,,,,,Gossypium hirsutum
+409,Upland,NuCotn 68,DP 5690 and SU Donor,,,,,,Gossypium hirsutum
+410,Upland,OA-262R,Nu 33B//04201/Dp. 5415 R sel.,,2004,"O & A Enterprise, Inc. PVP Exhibit A",Nu 33B,04201/Dp. 5415 R sel,Gossypium hirsutum
+411,Upland,OA-265BR,Nu 33B//04201/Dp. 5415 R sel.,,2004,"O & A Enterprise, Inc. PVP Exhibit A",Nu 33B,04201/Dp. 5415 R sel,Gossypium hirsutum
+412,Upland,OA-304,sel.,Pima 79-105 Pima 79-105=6503-33-3-1/6614-91-1-1,,,,,Gossypium hirsutum
+413,Upland,Paymaster 101-B,Sel. PM 101 PM 101,(Table 3),,,PM 101,,Gossypium hirsutum
+414,Upland,Paymaster,111-A Sel. PM 111 PM 111,(Table 3),,,,,Gossypium hirsutum
+415,Upland,Paymaster 145,Sel. Tamcot SP-21,,1976,"Paymaster Technologies, Inc., Aiken, TX Metzer et al., 1984",Tamcot SP-21,,Gossypium hirsutum
+416,Upland,Paymaster 147,347-355/PM,"404 347-355=PM 111A-B4/A6-634 (from R.H. Sheetz, PC)",1984,"Paymaster Technologies, Inc., Aiken, TX Metzer & Supak, 1990",347-355,PM,Gossypium hirsutum
+417,Upland,Paymaster 266,"AZ 6024-11-1-2/DP5540//PM 101A/TAES B4 AZ 6024, PM 101, and DP5540",(Table 3); TAES B4=B4LK (Table 3),1971,"Paymaster Technologies, Inc., Aiken, TX Metzer & Supak, 1990",AZ 6024-11-1-2/DP5540,"PM 101A/TAES B4 AZ 6024, PM 101, and DP5540",Gossypium hirsutum
+418,Upland,Paymaster 303,PM 18/PM I 11,See parents in Table 3,1974,"Paymaster Technologies, Inc., Aiken, TX Metzer & Supak, 1990",PM 18,PM I 11,Gossypium hirsutum
+419,Upland,Paymaster 404,Sel. PM 303,,1979,"Paymaster Technologies, Inc., Aiken, TX Metzer & Supak, 1990",PM 303,,Gossypium hirsutum
+420,Upland,Paymaster 505,PM18/PM111,See parents in Table 3,1987,"Paymaster Technologies, Inc., Aiken, TX Metzer & Supak, 1990",PM18,PM111,Gossypium hirsutum
+421,Upland,Paymaster 784,"PM 202/5/Blightmaster/Empire KK/3/Shafter 011/4/PM202/Empire GL Blightmaster, Empire, PM 202, and Shafter 011",(Table 3),1975,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",,,Gossypium hirsutum
+422,Upland,Paymaster 785,Sel. PM 909 Possible outcross; PM 909,(Table 3),1972,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",PM 909 Possible outcross; PM 909,,Gossypium hirsutum
+423,Upland,Paymaster 792,PM Dwarf/Tenn. 59-538,No additional info. available,1973,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",PM Dwarf,Tenn. 59-538,Gossypium hirsutum
+424,Upland,Paymaster 892,PM266/New Mexico Acala//Westburn M/PM303 Order of crosses assumed,,1984,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",PM266/New Mexico Acala,Westburn M/PM303 Order of crosses assumed,Gossypium hirsutum
+425,Upland,Paymaster Dwarf,PM 105/146-21VF62 PM105,(Table 3); no additional info. available,1968,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",PM 105,146-21VF62 PM105,Gossypium hirsutum
+426,Upland,Paymaster HS 26,Acala SJ-4/5B9-184,5B9-184=Sel. PM266,1983,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",Acala SJ-4,5B9-184,Gossypium hirsutum
+427,Upland,Paymaster HS200,107X329 123171-74/160X145,145521 107X.. =Tamcot 788/NMB4364; 160X...=NMB3080/B6-1380; most in Table 3,1986,"Paymaster Technologies, Inc., Aiken, TX R.H. Sheetz/PC",107X329 123171-74,160X145,Gossypium hirsutum
+428,Upland,Paymaster PM 183,PM 785/146055,146055 = PM 266/Northern Star R4,,,PM 785,146055,Gossypium hirsutum
+429,Upland,Paymaster PM 280,107x329 123271-74/160xI45,125521 107...=Tamcot 788/NMB4364; 160...=NMB3080/B6-1380; Most – see parents in,,,107x329 123271-74,160xI45,Gossypium hirsutum
+430,Upland,Paymaster PM 330,Sel. CA3068 See,Table 3,,,CA3068 See,,Gossypium hirsutum
+431,Upland,Paymaster,1199 RR DES 119/H1330,,,,1199 RR DES 119,H1330,Gossypium hirsutum
+432,Upland,Paymaster,1210 Stv. 132/Stv. 453,,,,1210 Stv. 132,Stv. 453,Gossypium hirsutum
+433,Upland,Paymaster,1215 BG H1215*4/Donor BG,,2002,LA AES J. Jones/PC,1215 BG H1215,Donor BG,Gossypium hirsutum
+434,Upland,Paymaster,1215 RR H1215*4/Donor RR,,2002,LA AES J. Jones/PC,1215 RR H1215,Donor RR,Gossypium hirsutum
+435,Upland,Paymaxster,1218 BG/RR H1220*2//H1215/DONOR BG///H1220*4//LA 887/DONOR RR,,2003,LA AES J. Jones/PC,1218 BG/RR H1220,H1215/DONOR BG///H1220*4//LA 887/DONOR RR,Gossypium hirsutum
+436,Upland,Paymaster,1220 BG H1220*4/Donor BG,,2002,LA AES J. Jones/PC,1220 BG H1220,Donor BG,Gossypium hirsutum
+437,Upland,Paymaster,1220 BG/RR H1220*2//H1215/Donor BG///H1220*4//LA887/Donor RR,,2002,LA AES J. Jones/PC,1220 BG/RR H1220,H1215/Donor BG///H1220*4//LA887/Donor RR,Gossypium hirsutum
+438,Upland,Paymaster,1220 RR H1220*5/Donor RR,,2002,LA AES J. Jones/PC,1220 RR H1220,Donor RR,Gossypium hirsutum
+439,Upland,Paymaster,1244 BG H1244*3/Donor BG,,2002,LA AES J. Jones/PC,1244 BG H1244,Donor BG,Gossypium hirsutum
+440,Upland,Paymaster,1244 BG/RR H1244*3/Donor BG/H1244*3/Donor RR///H1244,,2002,LA AES J. Jones/PC,1244 BG/RR H1244*3/Donor BG/H1244*3/Donor RR,/H1244,Gossypium hirsutum
+441,Upland,Paymaster,1244 RR H1244*3/Donor BG/H1244*3/Donor RR///H1244,,,,1244 RR H1244*3/Donor BG/H1244*3/Donor RR,/H1244,Gossypium hirsutum
+442,Upland,Paymaster,1266 H1244*3/Donor BG/H1244*3/Donor RR///H1244,,,,1266 H1244*3/Donor BG/H1244*3/Donor RR,/H1244,Gossypium hirsutum
+443,Upland,Paymaster,1277 Hx 92112/Terra C40,,,,1277 Hx 92112,Terra C40,Gossypium hirsutum
+444,Upland,Paymaster,1330 BG H1330*/Donor BG,,,,1330 BG H1330*,Donor BG,Gossypium hirsutum
+445,Upland,Paymaster,1330 BG/RR H1330*/Donor BG//H1330*/Donor RR///H1330,,,,1330 BG/RR H1330*/Donor BG,H1330*/Donor RR///H1330,Gossypium hirsutum
+446,Upland,Paymaster,1330 RR H1330*/Donor RR,,,,1330 RR H1330*,Donor RR,Gossypium hirsutum
+447,Upland,Paymaster,1440 HS 23/DP 5415,,,,1440 HS 23,DP 5415,Gossypium hirsutum
+448,Upland,Paymaster,1560 BG H1560*3/Donor BG,,,,1560 BG H1560,Donor BG,Gossypium hirsutum
+449,Upland,Paymaster,1560 BG/RR H1560*5/Donor BG//H1560*5/Donor RR///H1560,,,,1560 BG/RR H1560*5/Donor BG,H1560*5/Donor RR///H1560,Gossypium hirsutum
+450,Upland,Paymaster,1560 RR H1560*4/Donor RR,,1999,LA AES J. Jones/PC,1560 RR H1560,Donor RR,Gossypium hirsutum
+451,Upland,Paymaster,2145 RR Paymaster 145*5/Donor RR,,,,2145 RR Paymaster 145,Donor RR,Gossypium hirsutum
+452,Upland,Paymaster,2156 RR Recurrent Parent DP 2156,,,,,,Gossypium hirsutum
+453,Upland,Paymaster,2192 BG PM 183*4/Donor BG,,2000,,2192 BG PM 183,Donor BG,Gossypium hirsutum
+454,Upland,Paymaster,2200 RR Paymaster HS200*5/Donor RR,,,,2200 RR Paymaster HS200,Donor RR,Gossypium hirsutum
+455,Upland,Paymaster,2280 BG/RR Paymaster HS200*4/DonorBG.Paymaster HS200*4/Donor RR///Paymaster HS200,,,,,,Gossypium hirsutum
+456,Upland,Paymaster,2320 RR TEJAS*4/Donor RR,,,,2320 RR TEJAS,Donor RR,Gossypium hirsutum
+457,Upland,Paymaster,2326 BG/RR Paymaster HS26*4/Donor BG//Paymaster HS26*4/Donor RR///Paymaster HS26,,,,2326 BG/RR Paymaster HS26*4/Donor BG,Paymaster HS26*4/Donor RR///Paymaster HS26,Gossypium hirsutum
+458,Upland,Paymaster,2326 RR Paymaster HS26*5/Donor RR,,,,2326 RR Paymaster HS26,Donor RR,Gossypium hirsutum
+459,Upland,Paymaster,2330 RR PM 330*4/Donor RR,,,,2330 RR PM 330,Donor RR,Gossypium hirsutum
+460,Upland,Paymaster,2379 RR Recurrent Parent DP 2379 also seen as PM 2379,,,,,,Gossypium hirsutum
+461,Upland,PD-1,PD4381/PD8623,See parents in Table 3,1985,USDA-ARS & SC AES CS25:198,PD4381,PD8623,Gossypium hirsutum
+462,Upland,PD-2,"FTA 266/Atlas//AC235/Dixie King FTA, Atlas, AC, Dixie King (Fable 3)",,1985,USDA-ARS & SC AES CS25:198-190,FTA 266/Atlas,"AC235/Dixie King FTA, Atlas, AC, Dixie King",Gossypium hirsutum
+463,Upland,PD-3,PD9363/PD9240,See parents in Table 3,1988,USDA-ARS & SC AES CS28:190,PD9363,PD9240,Gossypium hirsutum
+464,Upland,Phytogen 33 Acala,Sel. Acala Prema,,,,Acala Prema,,Gossypium hirsutum
+465,Upland,Phytogen GA 161,91-29/ Coker 315//GA 78-17/DP 90///Auburn 244////M725/PD 6208,,2001,CS41:1995,91-29/ Coker 315,GA 78-17/DP 90///Auburn 244////M725/PD 6208,Gossypium hirsutum
+466,Upland,Phytogen PSC 355,DES 949/Acala 1517-88,,,,DES 949,Acala 1517-88,Gossypium hirsutum
+467,Upland,Phytogen PSC 413,DES 119/B18-10,B18-10=USDA Acala breeding line,1999,Phytogen Seed Co. PVP Exhibit A,DES 119,B18-10,Gossypium hirsutum
+468,Upland,Phytogen 410 R,,,,,,,Gossypium hirsutum
+469,Upland,Phytogen 440 W,,,,,,,Gossypium hirsutum
+470,Upland,Phytogen 470 WR,,,,,,,Gossypium hirsutum
+471,Upland,Phytogen 480 WR,,,,,,,Gossypium hirsutum
+472,Upland,Phytogen 485,WR,,,,,,Gossypium hirsutum
+473,Upland,Phytogen,590 R,,,,,,Gossypium hirsutum
+474,Upland,Phytogen PSC 556,LA 887/LA 8500 82 FN//MD51ne/LA 887,,,,LA 887/LA 8500 82 FN,MD51ne/LA 887,Gossypium hirsutum
+475,Upland,Phytogen PSC 569,LA 887/MD51ne,,,,LA 887,MD51ne,Gossypium hirsutum
+476,Upland,Phytogen PSC 636,,,,,,,Gossypium hirsutum
+477,Upland,Phytogen 710 R,,,,,,,Gossypium hirsutum
+478,Upland,Phytogen GA 894,sel. Ga. 161,,,,Ga. 161,,Gossypium hirsutum
+479,Upland,Phytogen PSC 952,Tex Quickie/Stv. 453//Ark. 8506,,,,Tex Quickie/Stv. 453,Ark. 8506,Gossypium hirsutum
+480,Upland,Pioneer Brand PR 68,"Lockett 4789/SP-52-67//Lockett 4789-A/79N, BV65",See parents in Table 3,1978,"Pioneer Hybrid Seed Co., Plainview, TX Metzer et al., 1984",Lockett 4789/SP-52-67,"Lockett 4789-A/79N, BV65",Gossypium hirsutum
+481,Upland,PR 80,"Tamcot SP-23/52o, BV65 52o, BV65",(Table 3),1990,,Tamcot SP-23,"52o, BV65",Gossypium hirsutum
+482,Upland,Prolific Stormproof,Western Stormproof/Acala 1517BR2,See parents in Table 3,1984,,Western Stormproof,Acala 1517BR2,Gossypium hirsutum
+483,Upland,Pronto,"Sel. La. Super Okra 2, Composite of 4","lines La. Super Okra 2 = M8 Super Okra Leaf, BC4/6*STV 7A; M8 and STV 7A (Table 3)",1976,LA AES LA LAES Circular No. 103,"La. Super Okra 2, Composite of 4",,Gossypium hirsutum
+484,Upland,Quapaw,"Complex cross of Nucala, AHA, Rowden, Hopi, Stormproof, Empire WR. Metzer et al., 1984 has: “Pedigree similar to Stripper 31”; See",Fig. 17,,,,,Gossypium hirsutum
+485,Upland,Quapaw D,Sel. Quapaw,,,,Quapaw,,Gossypium hirsutum
+486,Upland,Raider 202,Sel. M3 of PMHS200,,2000,"Dick Auld, Texas Tech D. Auld/PC",M3 of PMHS200,,Gossypium hirsutum
+487,Upland,Raider 271,Sel. M3 of PM HS 200,,2000,"Dick Auld, Texas Tech D. Auld/PC",M3 of PM HS 200,,Gossypium hirsutum
+488,Upland,Ranger 55,Sel. Little’s Special Little’s,Special=Sel. Macha; Macha (Fig. 9),1984,,Little’s Special Little’s,,Gossypium hirsutum
+489,Upland,Ranger 64-2,Sel. Ranger RV-64,,1990,,Ranger RV-64,,Gossypium hirsutum
+490,Upland,Ranger BB-53,Stripper 31/PM111-A Stripper 31,(Table 3),1984,,Stripper 31,PM111-A Stripper 31,Gossypium hirsutum
+491,Upland,Ranger RV-12,Sel. CA1072 CA1072,(Table 3),1984,,CA1072,,Gossypium hirsutum
+492,Upland,Ranger RV-64,Sel. CA614 CA614,(Table 3),1984,,CA614,,Gossypium hirsutum
+493,Upland,Ranger TM-62,Lewis/Tamcot CAMD-E Lewis,(Table 3),1984,,Lewis,Tamcot CAMD-E Lewis,Gossypium hirsutum
+494,Upland,Rex 713,Sel. Rex Smoothleaf-66 Rex Smoothleaf-66—Sel. Rex Smoothleaf,(Table 3),,,Rex Smoothleaf-66 Rex Smoothleaf-66—Sel. Rex Smoothleaf,,Gossypium hirsutum
+495,Upland,Rilcot 90,Sel. Macha Macha (Fig. 9),,1984,,Macha,,Gossypium hirsutum
+496,Upland,Rilcot 90-A,Sel. Rilcot 90,,1990,,Rilcot 90,,Gossypium hirsutum
+497,Upland,Rilcot 95,Selection in the Rilcot breeding program,No additional info. given,1984,,,,Gossypium hirsutum
+498,Upland,Rilcot,Balebuster-1 CA49l/RiIcot Stripper N CA491,(Table 3),1984,,Balebuster-1 CA49l,RiIcot Stripper N CA491,Gossypium hirsutum
+499,Upland,Rilcot Drylander 289,Selection in the Rilcot breeding program,No additional info. given,1984,,,,Gossypium hirsutum
+500,Upland,Rilcot RK-6,CA1786/Rilcot breeding material CA1786,(Table 3); no additional info. available,1984,,CA1786,Rilcot breeding material CA1786,Gossypium hirsutum
+501,Upland,Rilcot Stripper N,Sel. CA 398 CA398,(Table 3),1984,,CA 398 CA398,,Gossypium hirsutum
+502,Upland,Rogers 7590,Quapaw/Lyman G11//2*RDC,10N RDC 10N=Sel. Rogers LG 10; Lyman G11=TAES glandless line,1986,"Rogers Cotton Seed Co., Waco, TX PVP Exhibit A",Quapaw/Lyman G11,2*RDC,Gossypium hirsutum
+503,Upland,Rogers GL-6,W6/4*M8//Del Cerro/3/W6/4*M8948//Lankart,57 W6=Watson Stormproof B-29; Other – see parents in Table 3,,,W6/4*M8//Del Cerro,W6/4*M8948//Lankart,Gossypium hirsutum
+504,Upland,Rogers LG 86,EC 8/Rogers,"LG-102 EC 8=Line from E. Cook of Lubbock Christian College, Lubbock, TX",1986,"Rogers Cotton Seed Co., Waco, TX PVP Exhibit A",EC 8,Rogers,Gossypium hirsutum
+505,Upland,Rogers LG-10,TX AES Lines/Glandless From Ferris Watson Seed Co.,No additional info. at this printing,1984,,TX AES Lines,Glandless,Gossypium hirsutum
+506,Upland,Rogers LG-102,"Rogers LG-10/Glandless, Nectariless From TX AES",No additional info. at this printing,1984,,Rogers LG-10,"Glandless, Nectariless",Gossypium hirsutum
+507,Upland,S-35,Sel. McNair 235,,,,McNair 235,,Gossypium hirsutum
+508,Upland,S-55,Sel. MD82ne MD82ne,(Table 3),,,MD82ne,,Gossypium hirsutum
+509,Upland,San Simon Del Cerro,Sel. Del Cerro Blend of 6 plant selections; Del Cerro,(Table 3),,,Del Cerro Blend of 6 plant selections; Del Cerro,,Gossypium hirsutum
+510,Upland,SC-1,CKR 421/PD4398,See parents in Table 3,1979,AR-SEA-USDA & SC AES CS19:410,CKR 421,PD4398,Gossypium hirsutum
+511,Upland,Sicot 53,183/CS 50,,,,183,CS 50,Gossypium hirsutum
+512,Upland,Sicot 70,Sicala V-1/94009-47,,,,Sicala V-1,94009-47,Gossypium hirsutum
+513,Upland,Sicot 72,83055-33-1111/CS 50,,,,83055-33-1111,CS 50,Gossypium hirsutum
+514,Upland,Sicot 80,9003-118/Sicot 189,,,,9003-118,Sicot 189,Gossypium hirsutum
+515,Upland,Sicot 189,DP 90/Tamcot SP37H//DP 90,,,,DP 90/Tamcot SP37H,DP 90,Gossypium hirsutum
+516,Upland,Siokra,L23 Siokra 1-1/DP 90,,,,L23 Siokra 1-1,DP 90,Gossypium hirsutum
+517,Upland,Siokra,S-102 Sicala V-1/Siokra S 324,,,,S-102 Sicala V-1,Siokra S 324,Gossypium hirsutum
+519,Upland,Siokra,V-17 Siokra V-15/Sicala V-2,,,,V-17 Siokra V-15,Sicala V-2,Gossypium hirsutum
+520,Upland,Sisco 772,,,,,,,Gossypium hirsutum
+521,Upland,Si Samrong 60,ACQ 1217-3-2/SI,Samrong 2 ACQ...=A 200/Carolina Queen; Sl Samrong 2=Complex interspecific,1988,"Field Crops Res. Inst., Thailand CS29:236",ACQ 1217-3-2,SI,Gossypium hirsutum
+522,Upland,Simwalt 82,Tamcot 24/3306,"Tamcot 24 = SP24 (Table 3), 3306=-Im2/OK 13-2; Im2 (Table 3)",1982,OK AES L.M. Verhalen/PC,Tamcot 24,3306,Gossypium hirsutum
+523,Upland,SNI-15,,No information available at this printing,,,,,Gossypium hirsutum
+524,Upland,Southland 400,DP 6434-58-61/PM 266-B9-24-2 DP6434,(Table 3),1986,"Southland Seed Co., Slaton, TX PVP Exhibit A",DP 6434-58-61,PM 266-B9-24-2 DP6434,Gossypium hirsutum
+525,Upland,Southland,M1 DP 6434-58-61/PM 266-B9-24-2 DP6434,(Table 3),1986,"Southland Seed Co., Slaton, TX PVP Exhibit A",M1 DP 6434-58-61,PM 266-B9-24-2 DP6434,Gossypium hirsutum
+526,Upland,Southwest 222,TAES MAR strain/Auburn M Auburn M,(Table 3); no additional info. available,1990,,TAES MAR strain,Auburn M,Gossypium hirsutum
+527,Upland,Southwest 227,Sel.,Southwest 2 Southwest 2= crosses between MAR and nematode resistant strains,1990,,,,Gossypium hirsutum
+528,Upland,Southwest 584,"Sel. TAES, Lubbock breeding line",No additional info. available,1990,,"TAES, Lubbock breeding line",,Gossypium hirsutum
+529,Upland,SS 9501,Sel. DES 119,,,,DES 119,,Gossypium hirsutum
+530,Upland,SS 9815,KNH 390/McNair,235-366 McNair 235-366=sel. of McNair 235,,,KNH 390,McNair,Gossypium hirsutum
+531,Upland,SS 9907,DES 422/Dp. 90,,,,DES 422,Dp. 90,Gossypium hirsutum
+532,Upland,SS 9901,KNX 111/Acala SJ5,,,,KNX 111,Acala SJ5,Gossypium hirsutum
+533,Upland,Stoneville 112,Sel. STV 213 STV 213,(Table 3),1985,"Stoneville Pedigreed Seed Co., Stoneville, MS L. McDonald/PC",STV 213,,Gossypium hirsutum
+534,Upland,Stoneville 132,Sel. MC-T8-27-8C MC-T8-27-8C,(Table 3),1992,"Stoneville Pedigreed Seed Co., Stoneville, MS PVP Exhibit A",MC-T8-27-8C,,Gossypium hirsutum
+535,Upland,Stoneville 239,Sel. STV 132,,1998,"Emergent Genetics, Inc. PVP Exhibit A",STV 132,,Gossypium hirsutum
+536,Upland,Stoneville 256,Sel. STV 7 STV 7,(Table 3),1977,"Stoneville Pedigreed Seed Co., Stoneville, MS L. McDonald/PC",STV 7,,Gossypium hirsutum
+537,Upland,Stoneville 302,PM 266-69/STV 213 STV 213,(Table 3),1981,"Stoneville Pedigreed Seed Co., Stoneville, MS L. McDonald/PC",PM 266-69,STV 213,Gossypium hirsutum
+538,Upland,Stoneville 324,,Stoneville 42-41688/Stoneville 804-41055 Parents were Stoneville Pedigreed Seed experimental lines of unknown parentage,,,,,Gossypium hirsutum
+539,Upland,Stoneville 373,Stv. 132/Stv. 6413,,,,Stv. 132,Stv. 6413,Gossypium hirsutum
+540,Upland,Stoneville 453,STV 603/STV 213 STV 213,(Table 3),1988,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",STV 603,STV 213,Gossypium hirsutum
+541,Upland,Stoneville 457,Stv. 468/La. 887,,,,Stv. 468,La. 887,Gossypium hirsutum
+542,Upland,Stoneville 468,,,2000,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+543,Upland,Stoneville 474,STV 453/DES 119,,,,STV 453,DES 119,Gossypium hirsutum
+544,Upland,Stoneville 495,STV 453/DP 50,,1996,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",STV 453,DP 50,Gossypium hirsutum
+545,Upland,Stoneville 506,STV 7/STVX1834 STV 7,(Table 3); No info. available on STVX1834,1982,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",STV 7,STVX1834 STV 7,Gossypium hirsutum
+546,Upland,Stoneville 580,Stv. 468/DP 5415,,,,Stv. 468,DP 5415,Gossypium hirsutum
+547,Upland,Stoneville 603,STV 7/AUB 257-202 STV 7,(Table 3); AUB 257-202 = sib. Auburn 56 (Table 3),1975,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",STV 7,AUB 257-202 STV 7,Gossypium hirsutum
+548,Upland,Stoneville 731N,STV 7A/Meyer 76-4 STV 7A,(Table 3); Meyer 76-8=BC2 STV 7A to nectariless source (Meredith/PC),1977,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",STV 7A,Meyer 76-4 STV 7A,Gossypium hirsutum
+549,Upland,Stoneville 825,Sel. STV 731N,,1981,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",STV 731N,,Gossypium hirsutum
+550,Upland,Stoneville 907,DES 06-20-24/STV 18777N or DES 24/STV825,DES 06-20-24=DES24; STV 1877N=STV825,1991,"Stoneville Pedigreed Seed Co., Stoneville, MS D.M. Panter/PC",DES 06-20-24,STV 18777N or DES 24/STV825,Gossypium hirsutum
+551,Upland,Stoneville 1553 R,,,2004,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+552,Upland,Stoneville 2448 R,,,2004,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+553,Upland,Stoneville 3539,R Recurrent Parent Stv. 132,,,,,,Gossypium hirsutum
+554,Upland,Stoneville 3664 R,,,2005,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+555,Upland,Stoneville 4563 B2,STV 474 *4/Donor Parent Events 531 and 15985,,2003,"Emergent Genetics, Inc. PVP Exhibit A",STV 474,Donor Parent Events 531 and 15985,Gossypium hirsutum
+556,Upland,Stoneville 4575 BR,,,2005,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+557,Upland,Stoneville 4646 B2R,Recurrent Parent Stv. 474,,,,,,Gossypium hirsutum
+558,Upland,Stoneville 4686 R,,,2005,"Emergent Genetics, Inc. Unknown",,,Gossypium hirsutum
+559,Upland,Stoneville 4691 B,STV 474 *4/HX,1422 Event 531 HX 1422=donor parent,2000,"Emergent Genetics, Inc. PVP Exhibit A",STV 474,HX,Gossypium hirsutum
+560,Upland,Stoneville 4740 BG,,,1999,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+561,Upland,Stoneville 4793 R,STV 474 *4/HX 1422 Event 531 and 1445,,2000,"Emergent Genetics, Inc. PVP Exhibit A",STV 474,HX 1422 Event 531 and 1445,Gossypium hirsutum
+562,Upland,Stoneville 4892 BR,STV 474 *4/HX 1422 Events 531 and 1445,,2000,"Emergent Genetics, Inc. PVP Exhibit A",STV 474,HX 1422 Events 531 and 1445,Gossypium hirsutum
+563,Upland,Stoneville 5222 B2,,,2003,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+564,Upland,Stoneville 5242 BR,,,2004,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+565,Upland,Stoneville 5303 R,6MO21 *5/Donor Parent Event 1445,,2003,"Emergent Genetics, Inc. PVP Exhibit A",6MO21,Donor Parent Event 1445,Gossypium hirsutum
+566,Upland,Stoneville 5599 BR,Recurrent Parent LA 887,,2003,"Emergent Genetics, Inc. Unknown",,,Gossypium hirsutum
+567,Upland,Stoneville 6636 BR,,,2005,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+568,Upland,Stoneville 6848 R,,,2005,"Emergent Genetics, Inc.",,,Gossypium hirsutum
+569,Upland,Stoneville BR-110,DP Acala 90/DP 120,,1985,"Ron Thorp, Stanfield, AZ Metzer & Supak, 1990",DP Acala 90,DP 120,Gossypium hirsutum
+570,Upland,Stoneville BR-115,DP Acala 90/DP 70,,1987,"Ron Thorp, Stanfield, AZ Metzer & Supak, 1990",DP Acala 90,DP 70,Gossypium hirsutum
+571,Upland,Stoneville BXN 16,ST 132 *6/Coker 130 BXN,,1999,"Emergent Genetics, Inc. PVP Exhibit A",ST 132,Coker 130 BXN,Gossypium hirsutum
+572,Upland,Stoneville BXN 49B,ST 474 *4/HX,1422 Event 531 HX 1422=donor parent,2002,"Emergent Genetics, Inc. PVP Exhibit A",ST 474,HX,Gossypium hirsutum
+573,Upland,Stripper 31A,"Complex cross of: Roldo Rowden #5 & #27, Empire WR, BBR 4-1-36 B2 Presumed pedigree in",Fig. 17,1984,,,,Gossypium hirsutum
+574,Upland,Stroman 254,"Formerly, “GSA-254”; “Sel. out of Acala-type cotton”",No additional info. available,1990,,,,Gossypium hirsutum
+575,Upland,Sure-Grow,1001 McNair 235/DP Acala 90,No additional info. available,,,1001 McNair 235,DP Acala 90,Gossypium hirsutum
+576,Upland,Sure-Grow,96 Delcot 344/Deltapine 5415,,,,96 Delcot 344,Deltapine 5415,Gossypium hirsutum
+577,Upland,Sure-Grow,105 D6-70/B3-33,,,,105 D6-70,B3-33,Gossypium hirsutum
+578,Upland,Sure-Grow,125 DP 50/3*DES 119,,,,125 DP 50,3*DES 119,Gossypium hirsutum
+579,Upland,Sure-Grow,125B/R Sure-Grow 125*3/Donor BG//Sure-Grow 125*3/Donor RR///Sure-Grow 125,,,,125B/R Sure-Grow 125*3/Donor BG,Sure-Grow 125*3/Donor RR///Sure-Grow 125,Gossypium hirsutum
+581,Upland,Sure Grow 150 BR,Recurrent Parent SG 501,,2000,PVP Exhibit A,,,Gossypium hirsutum
+582,Upland,Sure Grow 150 R,Recurrent Parent SG 501,,2000,J. Creech/PC,,,Gossypium hirsutum
+583,Upland,Sure-Grow,180 Delcot 344/Deltapine 5415,,,,180 Delcot 344,Deltapine 5415,Gossypium hirsutum
+584,Upland,Sure-Grow,209 Delcot 344/Deltapine 5415,,,,209 Delcot 344,Deltapine 5415,Gossypium hirsutum
+585,Upland,Sure-Grow,215 BG/RR Recurrent Parent SG 125,,2001,J. Creech/PC,215 BG,RR Recurrent Parent SG 125,Gossypium hirsutum
+586,Upland,Sure-Grow,248 Mo89-117/Deltapine 5415,,,,248 Mo89-117,Deltapine 5415,Gossypium hirsutum
+587,Upland,Sure-Grow,348 Mo89-117/Deltapine 5415,,,,348 Mo89-117,Deltapine 5415,Gossypium hirsutum
+588,Upland,Sure-Grow,404 DP 50/DES 119,,,,404 DP 50,DES 119,Gossypium hirsutum
+589,Upland,Sure-Grow,501 DES 119/DES 237-7 DES,119 exp. designation = S11-9-27; DES237-7 (Table 3),,,501 DES 119,DES 237-7 DES,Gossypium hirsutum
+594,Upland,Sure-Grow,622 Quickie/D3*28,,,,622 Quickie,D3,Gossypium hirsutum
+596,Upland,Sure-Grow,821 D6-73/C2-9,,,,821 D6-73,C2-9,Gossypium hirsutum
+597,Upland,SV 13,Sel. DP 16 DP 16,(Table 3),1986,"J&S Research Co., Tempe, AZ PVP Exhibit A",DP 16,,Gossypium hirsutum
+598,Upland,SV 93,Sel. DP 16 DP 16,(Table 3),1985,"J&S Research Co., Tempe, AZ PVP Exhibit A",DP 16,,Gossypium hirsutum
+599,Upland,Tamcot 22,TAM 87G3-27/TAM 88 G-104,,2005,TX AES P. Thaxton/PC,TAM 87G3-27,TAM 88 G-104,Gossypium hirsutum
+600,Upland,Tamcot 2111,PD 6142/unknown Unknown identified as “high strength line of unknown origin from John Gannaway”,,,,,,Gossypium hirsutum
+601,Upland,Tamcot 788,CA398/P1874,See parents in Table 3,1984,,CA398,P1874,Gossypium hirsutum
+602,Upland,Tamcot CAB-CS,CAMD-21-S-78/BCUS-8-76,See parents in Table 3,1985,TX AES CS 26:384-385,CAMD-21-S-78,BCUS-8-76,Gossypium hirsutum
+603,Upland,Tamcot,"CAMD-E MDR.SP7-67/17M2//SP46-67/17M2 Parents are strains of Tamcot SP21 and SP37,",all with pedigree=92K/62K (Table 3),1977,"TX AES CSI 9:411412, TAES Bull. L-1720",CAMD-E MDR.SP7-67/17M2,SP46-67/17M2 Parents are strains of Tamcot SP21 and SP37,Gossypium hirsutum
+604,Upland,Tamcot CD3H,Tamcot SP37H/CDPS-1-77 CDPS-1-77,(Table 3),1986,TX AES CS28:574-578,Tamcot SP37H,CDPS-1-77,Gossypium hirsutum
+605,Upland,Tamcot GCNH,CAMD-21S-5-80/GN-8-76,See parents in Table 3,1988,TX AES TAES BUL. L-2266,CAMD-21S-5-80,GN-8-76,Gossypium hirsutum
+606,Upland,Tamcot HQ95,Tamcot CD3H/MAR-CABU’CS-2-1-83 MAR-CABU’CS-2-1-83=Sib Tamcot CAB-CS,,1990,TX AES CS30:1359-1360,Tamcot CD3H,MAR-CABU’CS-2-1-83 MAR-CABU’CS-2-1-83=Sib Tamcot CAB-CS,Gossypium hirsutum
+607,Upland,Tamcot Luxor,CA BUCAHuGS-1-88/CABUCAG8US-1-88,,2004,TX AES CS43:2299,CA BUCAHuGS-1-88,CABUCAG8US-1-88,Gossypium hirsutum
+608,Upland,Tamcot Pyramid,Tamcot Sphinx/CD3HGCBU8S-1-91,CD3HGCBU85=CD3HCAHUGH-2-88/CABUCAG8US-1-88,2004,TX AES CS44:343,Tamcot Sphinx,CD3HGCBU8S-1-91,Gossypium hirsutum
+609,Upland,Tamcot SP21,K4808-5 (1&2)D//B’master/39-11-20/3/K4808-5 (1&2)A/,Bmaster=Blightmaster; See parents in Table 3; Bulk of similar strains,1971,TX AES CS16:884,K4808-5,K4808-5,Gossypium hirsutum
+610,Upland,Tamcot SP21S,SP21F/SP33F//SP21V/SP37V Parents are strains of Tamcot SP21 & SP37; Composite of H4-14-71 & H4-18-72,,1977,TX AES CS19:410,,,Gossypium hirsutum
+611,Upland,Tamcot SP23,K4808-5 (1&2)D//B’master/39-11-20/3/K4808-5 (1&2A/,Bmaster=Blightmaster; See parents in Table 3; Bulk of similar strains,1971,TX AES CS16:884,K4808-5,K4808-5,Gossypium hirsutum
+612,Upland,Tamcot SP37,K4808-5 (1&2)D//B’master/39-11-20/3/K4808-5 (1&2)A/,Bmaster=-Blightmaster; See parents in Table 3; Bulk of similar strains,1971,TX AES CS16:884,K4808-5,K4808-5,Gossypium hirsutum
+613,Upland,Tamcot SP37H,"66N, B.V.65/52o, B.V.65","See parents in Table 3; Composite of strains, H2-45-74, H2-46-74, and H2-47-74",1977,"TX AES CS19:412, TAES Bull. L-1672","66N, B.V.65","52o, B.V.65",Gossypium hirsutum
+614,Upland,Tamcot Sphinx,MAR-CDP37HPIH-1-1-86/Sel.,PM 145 MAR-CDP...= MAR breeding line,1995,TX AES CS 36:1074,MAR-CDP37HPIH-1-1-86,Sel,Gossypium hirsutum
+615,Upland,Tejas,Sel. CA3064 CA3064,(Table 3),,,CA3064,,Gossypium hirsutum
+616,Upland,Terra 207,DES24/DES56,,,,DES24,DES56,Gossypium hirsutum
+617,Upland,Terra 292,CKR 420-511/DES 24 CKR 420-511 was a smooth-leaf strain from Coker Pedigreed Seed Co.,,,,,,Gossypium hirsutum
+618,Upland,Terra,302 STV 731N/PD 875,See parents in Table 3,,,302 STV 731N,PD 875,Gossypium hirsutum
+619,Upland,Terra 366,STV 825/DP 16,See parents in Table 3,,,STV 825,DP 16,Gossypium hirsutum
+620,Upland,Terra C-30,6942-051/DES,56 6942-051=DP 16 Background; See DP 50,1990,,6942-051,DES,Gossypium hirsutum
+621,Upland,Terra C-40,6942-051/DES,56 6942-051=DP 16 Background; See DP 50,1990,,6942-051,DES,Gossypium hirsutum
+622,Upland,Terra SR-10,DP 6434/CA 1073,See parents in Table 3,1990,,DP 6434,CA 1073,Gossypium hirsutum
+623,Upland,Texas 121,Sel. C21S781-2,,,,C21S781-2,,Gossypium hirsutum
+624,Upland,Texas 224,HQ 95/DP 20,,,,HQ 95,DP 20,Gossypium hirsutum
+625,Upland,Texas 244,,,,,,,Gossypium hirsutum
+626,Upland,Texas 300,Sel.,C300-91 C300-91=S295/2*Tamcot HQ 95,,,,,Gossypium hirsutum
+627,Upland,Thorpe,"Lankart 611/Fox 42-5//Fox 42-5 Lankart 611, Fox 42",in Table 3,1973,OK AES & USDA-ARS L.M. Verhalen/PC,Lankart 611/Fox 42-5,"Fox 42-5 Lankart 611, Fox 42",Gossypium hirsutum
+628,Upland,Tifcot 56,PD4381/CKR 310 PD4381,(Table 3),,,PD4381,CKR 310 PD4381,Gossypium hirsutum
+629,Upland,TPSA 1633,Sel. breeding line 62-0-10,No additional info. given,1972,Texas Planting Seed Assn. PVP Exhibit A,breeding line 62-0-10,,Gossypium hirsutum
+630,Upland,TSP 333-HS,“...selection process from hybrid germplasm”,No additional info. available,1990,,,,Gossypium hirsutum
+631,Upland,UAPX-001,C32/DP20,C32=G&P 3774/McNair 220,,,C32,DP20,Gossypium hirsutum
+632,Upland,UAPX-003,C110/DES119,C110=PM 4298/CAMD-E/3/40W-10/sel. SP 37//PD 9363; 40W-10=Lockett breeding  line,,,C110,DES119,Gossypium hirsutum
+633,Upland,UAPX-006,C120/DP20,C120=PM 4298/PD 9233//sel. SP 37,,,C120,DP20,Gossypium hirsutum
+634,Upland,Ultra,Blend of unknown materials,,,,,,Gossypium hirsutum
+635,Upland,UTE,DP 90/Tamcot CAB-CS,,,,DP 90,Tamcot CAB-CS,Gossypium hirsutum
+636,Upland,Westburn 70,Sel. Westburn Westburn,(Table 3),1971,OK AES & CRD-ARS-USDA PVP Exhibit A,Westburn,,Gossypium hirsutum
+637,Upland,Westburn M,"(Im2/22-3)F3 4-1//Westburn BC4 Im2, Westburn","(Table 3), 4-1=STV 20/Acala 5675 (Ramey, 1966)?",1976,"OK AES & CRD-ARS-USDA Metzer et al., 1984",(Im2/22-3)F3 4-1,"Westburn BC4 Im2, Westburn",Gossypium hirsutum
+638,Upland,Western 44,Acala 44/Western Stormproof,See parents in Table 3,1984,,Acala 44,Western Stormproof,Gossypium hirsutum
+639,Upland,WG 4207,,,,,,,Gossypium hirsutum
+640,Upland,WG 8120,,,,,,,Gossypium hirsutum
+641,Upland,Wiltmaster 569,CA1056-69-10//AZ6024/DP5540,See parents in Table 3,1984,,CA1056-69-10,AZ6024/DP5540,Gossypium hirsutum
+642,Upland,Wiltmaster 571,CA803/AZ6024,See parents in Table 3,1984,,CA803,AZ6024,Gossypium hirsutum

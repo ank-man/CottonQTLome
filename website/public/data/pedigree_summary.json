@@ -1,0 +1,237 @@
+{
+ "n_lines": 1531,
+ "n_edges": 1117,
+ "n_released": 581,
+ "n_breeding_lines": 950,
+ "n_reported_both": 506,
+ "n_selections": 105,
+ "n_unresolved": 920,
+ "max_generations": 7,
+ "mean_generations": 0.78,
+ "n_with_year": 346,
+ "species": [
+  [
+   "Gossypium hirsutum",
+   564
+  ],
+  [
+   "Gossypium barbadense",
+   17
+  ]
+ ],
+ "decades": [
+  [
+   "1960s",
+   2
+  ],
+  [
+   "1970s",
+   71
+  ],
+  [
+   "1980s",
+   118
+  ],
+  [
+   "1990s",
+   90
+  ],
+  [
+   "2000s",
+   65
+  ]
+ ],
+ "top_founders": [
+  {
+   "founder": "K4808-5",
+   "species": "",
+   "summed": 12.2,
+   "lines": 15,
+   "mean": 0.8167
+  },
+  {
+   "founder": "DP16",
+   "species": "",
+   "summed": 11.8,
+   "lines": 35,
+   "mean": 0.3357
+  },
+  {
+   "founder": "STV 7A",
+   "species": "",
+   "summed": 7.1,
+   "lines": 23,
+   "mean": 0.3071
+  },
+  {
+   "founder": "DP 6516",
+   "species": "",
+   "summed": 6.9,
+   "lines": 32,
+   "mean": 0.2168
+  },
+  {
+   "founder": "ST 213",
+   "species": "",
+   "summed": 6.9,
+   "lines": 42,
+   "mean": 0.1644
+  },
+  {
+   "founder": "DP90",
+   "species": "",
+   "summed": 6.5,
+   "lines": 13,
+   "mean": 0.5
+  },
+  {
+   "founder": "CA398-56-4 D.F. Owen/PC",
+   "species": "",
+   "summed": 6.5,
+   "lines": 17,
+   "mean": 0.3824
+  },
+  {
+   "founder": "PC",
+   "species": "",
+   "summed": 6.2,
+   "lines": 12,
+   "mean": 0.5208
+  },
+  {
+   "founder": "TX-Bonham Bonham",
+   "species": "",
+   "summed": 6.0,
+   "lines": 7,
+   "mean": 0.8571
+  },
+  {
+   "founder": "CKR310",
+   "species": "",
+   "summed": 6.0,
+   "lines": 9,
+   "mean": 0.6667
+  },
+  {
+   "founder": "STV 7",
+   "species": "",
+   "summed": 5.8,
+   "lines": 33,
+   "mean": 0.1747
+  },
+  {
+   "founder": "DP 16//DP Smoothleaf/DP 45",
+   "species": "",
+   "summed": 5.3,
+   "lines": 23,
+   "mean": 0.231
+  },
+  {
+   "founder": "HTO Pima G-8566",
+   "species": "",
+   "summed": 5.2,
+   "lines": 36,
+   "mean": 0.145
+  },
+  {
+   "founder": "7202-2",
+   "species": "",
+   "summed": 5.2,
+   "lines": 36,
+   "mean": 0.145
+  },
+  {
+   "founder": "AC239",
+   "species": "",
+   "summed": 5.0,
+   "lines": 44,
+   "mean": 0.1126
+  },
+  {
+   "founder": "237-7 DES2134-018",
+   "species": "",
+   "summed": 4.8,
+   "lines": 29,
+   "mean": 0.1649
+  },
+  {
+   "founder": "DP 5916-65; DES2134-018",
+   "species": "",
+   "summed": 4.8,
+   "lines": 29,
+   "mean": 0.1649
+  },
+  {
+   "founder": "Macha",
+   "species": "",
+   "summed": 4.8,
+   "lines": 9,
+   "mean": 0.5278
+  },
+  {
+   "founder": "FJA348",
+   "species": "",
+   "summed": 4.5,
+   "lines": 43,
+   "mean": 0.1036
+  },
+  {
+   "founder": "CKR 201",
+   "species": "",
+   "summed": 4.4,
+   "lines": 11,
+   "mean": 0.3977
+  },
+  {
+   "founder": "AUB 257-202 STV 7",
+   "species": "",
+   "summed": 4.3,
+   "lines": 31,
+   "mean": 0.1376
+  },
+  {
+   "founder": "C6-5",
+   "species": "",
+   "summed": 4.1,
+   "lines": 16,
+   "mean": 0.2578
+  },
+  {
+   "founder": "Lankart 57",
+   "species": "",
+   "summed": 4.0,
+   "lines": 5,
+   "mean": 0.8
+  },
+  {
+   "founder": "Acala 49//Express/Egyptian",
+   "species": "",
+   "summed": 4.0,
+   "lines": 17,
+   "mean": 0.2353
+  },
+  {
+   "founder": "KP",
+   "species": "",
+   "summed": 4.0,
+   "lines": 17,
+   "mean": 0.2353
+  }
+ ],
+ "river_founders": [
+  "K4808-5",
+  "DP16",
+  "STV 7A",
+  "DP 6516",
+  "ST 213",
+  "DP90",
+  "CA398-56-4 D.F. Owen/PC",
+  "PC",
+  "TX-Bonham Bonham",
+  "CKR310"
+ ],
+ "n_conflicting_rows": 7,
+ "n_cycles_dropped": 0,
+ "n_aliases": 98,
+ "source": "Bowman, Gutierrez, Percy, Calhoun and May (2006), Pedigrees of Upland and Pima Cotton Cultivars Released Between 1970 and 2005, Bulletin 1155, Mississippi Agricultural and Forestry Experiment Station"
+}

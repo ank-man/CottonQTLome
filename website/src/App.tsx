@@ -21,6 +21,7 @@ import MTLPage from './pages/MTLPage'
 import HotspotsPage from './pages/HotspotsPage'
 import PangenomePage from './pages/PangenomePage'
 import SyntenySearch from './pages/SyntenySearch'
+import PedigreePage from './pages/PedigreePage'
 import ManhattanPage from './pages/ManhattanPage'
 import InsightsPage from './pages/InsightsPage'
 import LiteraturePage from './pages/LiteraturePage'
@@ -53,6 +54,7 @@ export default function App() {
         <Route path="/hotspots" element={<HotspotsPage />} />
         <Route path="/pangenome" element={<PangenomePage />} />
         <Route path="/synteny" element={<SyntenySearch />} />
+        <Route path="/pedigree" element={<PedigreePage />} />
         <Route path="/insights" element={<InsightsPage />} />
         <Route path="/literature" element={<LiteraturePage />} />
         <Route path="/linkage-maps" element={<LinkageMapsPage />} />
