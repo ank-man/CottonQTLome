@@ -39,6 +39,7 @@ const SECTIONS: { title: string; items: Item[] }[] = [
   { title: 'Analysis', items: [
     { to: '/hotspots', label: 'Hotspots', icon: Flame },
     { to: '/pangenome', label: 'Pangenome', icon: Boxes },
+    { to: '/synteny', label: 'Synteny', icon: Boxes },
     { to: '/insights', label: 'Insights', icon: Lightbulb },
     { to: '/statistics', label: 'Statistics', icon: BarChart3 },
     { to: '/literature', label: 'Literature', icon: BookOpen },
