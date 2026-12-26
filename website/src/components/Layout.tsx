@@ -1,6 +1,7 @@
 import { ReactNode, useEffect, useState } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
 import { ExpressionHeatmapHost } from './ExpressionHeatmap'
+import { LocusDialogHost } from './LocusCard'
 import { Activity,
   BarChart3, BookOpen, Crosshair, Database, Dna, Flame, Flower2, GitBranch, GraduationCap, HelpCircle, Home, Info,
   Layers, Lightbulb, Link2, Download, Mail, Map as MapIcon, Network, PanelLeftClose, PanelLeftOpen, Quote, Radar, Route, Search, Upload, Spline, Boxes } from 'lucide-react'
@@ -173,6 +174,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           </div>
         </footer>
       </div>
+      <LocusDialogHost />
     </div>
   )
 }

@@ -1,6 +1,7 @@
 import { ColumnDef } from '@tanstack/react-table'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
+import { LocusLink } from '../components/LocusCard'
 import AsyncBoundary from '../components/AsyncBoundary'
 import GlossaryHeader from '../components/GlossaryHeader'
 import { clip, evidenceColumn, referenceColumn } from '../components/cells'
@@ -8,7 +9,7 @@ import { useCSV } from '../lib/useCSV'
 import { QTLRecord } from '../lib/types'
 
 const columns: ColumnDef<QTLRecord, any>[] = [
-  { accessorKey: 'id', header: 'ID' },
+  { accessorKey: 'id', header: 'ID', cell: ({ getValue }) => <LocusLink id={String(getValue())} /> },
   { accessorKey: 'species', header: 'Species' },
   { accessorKey: 'trait', header: () => <GlossaryHeader label="Category" term="trait" /> },
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Trait" term="parameter" />, cell: clip(200) },
