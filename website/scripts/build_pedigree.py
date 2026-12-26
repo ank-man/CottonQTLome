@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CULT = ROOT / 'data/raw/pedigree/cultivars.csv'
 ANC = ROOT / 'data/raw/pedigree/ancestors.csv'
 EDGES = ROOT / 'data/raw/pedigree/edges.csv'
+CG = ROOT / 'data/raw/pedigree/cottongen_lines.csv'      # CottonGen germplasm export (worldwide)
 OUT = ROOT / 'public/data'
 
 BLANK = {'', 'na', 'none', 'nan', 'unknown', '-', '?', 'null', 'missing', 'no information available'}
@@ -73,13 +74,17 @@ def read_csv(path):
 
 
 cult_rows = read_csv(CULT)
+cg_rows = read_csv(CG) if CG.exists() else []
 anc_rows = read_csv(ANC)
 edge_rows = read_csv(EDGES)
 print(f'{len(cult_rows):,} released cultivars, {len(anc_rows):,} earlier lines, '
       f'{len(edge_rows):,} parent links from Bulletin 1155')
+if cg_rows:
+    print(f'{len(cg_rows):,} accessions with parents from the CottonGen germplasm export')
 
 names, parents, origin, spellings = {}, {}, {}, defaultdict(set)
 conflict, released, species_of, meta_src = {}, set(), {}, {}
+country_of, type_of, source_of = {}, {}, {}
 
 
 def add(name: str) -> str:
@@ -126,6 +131,26 @@ for r in anc_rows:
 
 for r in edge_rows:            # parents with no row of their own still become nodes
     add(r['line']); add(r['parent'])
+for k in list(names):
+    source_of[k] = 'MAFES Bulletin 1155'
+
+for r in cg_rows:
+    k = add(r['line'])
+    if not k:
+        continue
+    source_of.setdefault(k, 'CottonGen germplasm')
+    if r.get('country'):
+        country_of.setdefault(k, r['country'])
+    if r.get('type'):
+        type_of.setdefault(k, r['type'])
+    if r.get('species') and k not in species_of:
+        species_of[k] = r['species']
+    meta_src.setdefault(k, {'year': '', 'originator': '', 'pedigree': r.get('pedigree', ''), 'notes': ''})
+    if k not in parents:                       # the bulletin's reading of a cross wins
+        set_parents(k, [add(r.get('parent1', '')), add(r.get('parent2', ''))])
+    for pcol in ('parent1', 'parent2'):
+        if r.get(pcol):
+            add(r[pcol])
 
 print(f'  {len(names):,} distinct lines after folding spellings')
 
@@ -269,6 +294,7 @@ def group_of(k):
 with open(OUT / 'pedigree_lines.csv', 'w', newline='') as fh:
     w = csv.writer(fh)
     w.writerow(['line', 'parent1', 'parent2', 'parent_source', 'group', 'year', 'decade', 'species',
+                'country', 'germplasm_type', 'record_source',
                 'originator', 'generations', 'n_descendants', 'n_children', 'top_founder',
                 'top_founder_share', 'pedigree_as_published', 'notes', 'other_parents_reported', 'spellings'])
     for k in sorted(names, key=lambda x: names[x].lower()):
@@ -277,7 +303,9 @@ with open(OUT / 'pedigree_lines.csv', 'w', newline='') as fh:
         top = max(mix.get(k, {}).items(), key=lambda kv: kv[1], default=(None, 0))
         w.writerow([
             names[k], names.get(ps[0], '') if ps else '', names.get(ps[1], '') if len(ps) > 1 else '',
-            origin.get(k, 'none reported'), group_of(k), m['year'], m['decade'], m['species'],
+            origin.get(k, 'none reported'), group_of(k), m['year'], m['decade'],
+            m['species'] or species_of.get(k, ''), country_of.get(k, ''), type_of.get(k, ''),
+            source_of.get(k, 'CottonGen germplasm'),
             m['originator'], depth.get(k, 0), nkids.get(k, 0), len(children.get(k, [])),
             names.get(top[0], '') if top[0] else '', f'{top[1]:.3f}' if top[0] else '',
             m['pedigree'], m['notes'], conflict.get(k, ''),
@@ -289,7 +317,7 @@ with open(OUT / 'pedigree_edges.csv', 'w', newline='') as fh:
     w.writerow(['line', 'parent', 'role', 'source'])
     for k in sorted(names, key=lambda x: names[x].lower()):
         for i, p in enumerate([p for p in parents.get(k, []) if p in names]):
-            w.writerow([names[k], names[p], f'parent{i + 1}', origin.get(k, '')])
+            w.writerow([names[k], names[p], f'parent{i + 1}', source_of.get(k, '')])
 
 with open(OUT / 'pedigree_founders.csv', 'w', newline='') as fh:
     w = csv.writer(fh)
@@ -374,9 +402,13 @@ summary = {
     'n_conflicting_rows': len(conflict),
     'n_cycles_dropped': len(cycles),
     'n_aliases': sum(len(v) - 1 for v in spellings.values() if len(v) > 1),
+    'countries': dict(Counter(c for c in country_of.values() if c).most_common()),
+    'n_from_cottongen': sum(1 for v in source_of.values() if v == 'CottonGen germplasm'),
     'source': ('Bowman, Gutierrez, Percy, Calhoun and May (2006), Pedigrees of Upland and Pima Cotton '
                'Cultivars Released Between 1970 and 2005, Bulletin 1155, Mississippi Agricultural and '
-               'Forestry Experiment Station'),
+               'Forestry Experiment Station, together with the CottonGen germplasm records '
+               '(cottongen.org), whose maternal and paternal parent fields and pedigree strings cover '
+               'the accessions the bulletin does not, from breeding programmes worldwide'),
 }
 (OUT / 'pedigree_summary.json').write_text(json.dumps(summary, indent=1))
 print(f"wrote pedigree_lines.csv ({len(names):,}), pedigree_edges.csv ({summary['n_edges']:,}), "

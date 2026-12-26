@@ -37,6 +37,8 @@ export type PedSummary = {
   n_conflicting_rows: number
   n_cycles_dropped: number
   n_aliases: number
+  countries?: Record<string, number>
+  n_from_cottongen?: number
   decades: [string, number][]
   river_founders: string[]
   top_founders: { founder: string; summed: number; lines: number; mean: number }[]

@@ -1,22 +1,98 @@
 {
- "n_lines": 1531,
- "n_edges": 1117,
+ "n_lines": 7707,
+ "n_edges": 11202,
  "n_released": 581,
- "n_breeding_lines": 950,
- "n_reported_both": 506,
- "n_selections": 105,
- "n_unresolved": 920,
- "max_generations": 7,
- "mean_generations": 0.78,
+ "n_breeding_lines": 7126,
+ "n_reported_both": 5439,
+ "n_selections": 324,
+ "n_unresolved": 1944,
+ "max_generations": 8,
+ "mean_generations": 2.09,
  "n_with_year": 346,
  "species": [
   [
    "Gossypium hirsutum",
-   564
+   3346
+  ],
+  [
+   "Gossypium hirsutum x mustelinum",
+   1830
+  ],
+  [
+   "Gossypium hirsutum x barbadense",
+   264
   ],
   [
    "Gossypium barbadense",
-   17
+   259
+  ],
+  [
+   "Gossypium barbadense x hirsutum",
+   19
+  ],
+  [
+   "Gossypium barbadense x tomentosum",
+   9
+  ],
+  [
+   "Gossypium hirsutum x anomalum",
+   2
+  ],
+  [
+   "Gossypium nelsonii x australe",
+   1
+  ],
+  [
+   "Gossypium trilobum x raimondii",
+   1
+  ],
+  [
+   "Gossypium herbaceum x arboreum",
+   1
+  ],
+  [
+   "Gossypium spp.",
+   1
+  ],
+  [
+   "Gossypium hirsutum x tomentosum",
+   1
+  ],
+  [
+   "Gossypium hirsutum x bickii",
+   1
+  ],
+  [
+   "Gossypium arboreum",
+   1
+  ],
+  [
+   "Gossypium hirsutum x darwinii",
+   1
+  ],
+  [
+   "Gossypium arboreum x hirsutum",
+   1
+  ],
+  [
+   "Gossypium sturtianum",
+   1
+  ],
+  [
+   "Gossypium hirsutum x raimondii",
+   1
+  ],
+  [
+   "Gossypium klotzschianum x davidsonii",
+   1
+  ],
+  [
+   "Gossypium anomalum x barbadense",
+   1
+  ],
+  [
+   "Gossypium arboreum x herbaceum",
+   1
   ]
  ],
  "decades": [
@@ -43,195 +119,217 @@
  ],
  "top_founders": [
   {
-   "founder": "K4808-5",
+   "founder": "(AD)4-08",
    "species": "",
-   "summed": 12.2,
-   "lines": 15,
-   "mean": 0.8167
+   "summed": 916.0,
+   "lines": 1831,
+   "mean": 0.5003
   },
   {
-   "founder": "DP16",
+   "founder": "Jimian 8",
    "species": "",
-   "summed": 11.8,
-   "lines": 35,
-   "mean": 0.3357
+   "summed": 462.2,
+   "lines": 1845,
+   "mean": 0.2505
   },
   {
-   "founder": "STV 7A",
+   "founder": "GX1135",
    "species": "",
-   "summed": 7.1,
-   "lines": 23,
-   "mean": 0.3071
+   "summed": 461.0,
+   "lines": 723,
+   "mean": 0.6376
   },
   {
-   "founder": "DP 6516",
+   "founder": "Pima 3-79",
    "species": "",
-   "summed": 6.9,
-   "lines": 32,
-   "mean": 0.2168
+   "summed": 153.5,
+   "lines": 185,
+   "mean": 0.8297
+  },
+  {
+   "founder": "GX100-2",
+   "species": "",
+   "summed": 134.2,
+   "lines": 313,
+   "mean": 0.4289
+  },
+  {
+   "founder": "VGX100-2",
+   "species": "",
+   "summed": 129.8,
+   "lines": 261,
+   "mean": 0.4971
+  },
+  {
+   "founder": "Coker 421",
+   "species": "",
+   "summed": 118.8,
+   "lines": 1848,
+   "mean": 0.0643
+  },
+  {
+   "founder": "Carolina Queen/PD9249",
+   "species": "",
+   "summed": 117.1,
+   "lines": 1843,
+   "mean": 0.0635
+  },
+  {
+   "founder": "PD2183/PD2164 CS 19:751",
+   "species": "",
+   "summed": 117.1,
+   "lines": 1843,
+   "mean": 0.0635
+  },
+  {
+   "founder": "PD4398 Sib. SC-1",
+   "species": "",
+   "summed": 117.1,
+   "lines": 1843,
+   "mean": 0.0635
+  },
+  {
+   "founder": "China 86-1 (CN-ZM-01746)",
+   "species": "",
+   "summed": 82.8,
+   "lines": 165,
+   "mean": 0.5015
   },
   {
    "founder": "ST 213",
    "species": "",
-   "summed": 6.9,
-   "lines": 42,
-   "mean": 0.1644
+   "summed": 75.2,
+   "lines": 442,
+   "mean": 0.1701
   },
   {
-   "founder": "DP90",
+   "founder": "TM-1",
    "species": "",
-   "summed": 6.5,
-   "lines": 13,
-   "mean": 0.5
+   "summed": 66.5,
+   "lines": 128,
+   "mean": 0.5195
   },
   {
-   "founder": "CA398-56-4 D.F. Owen/PC",
+   "founder": "STV 7A",
    "species": "",
-   "summed": 6.5,
-   "lines": 17,
-   "mean": 0.3824
+   "summed": 56.3,
+   "lines": 348,
+   "mean": 0.1619
   },
   {
-   "founder": "PC",
+   "founder": "SEALAND 2",
    "species": "",
-   "summed": 6.2,
-   "lines": 12,
-   "mean": 0.5208
+   "summed": 56.0,
+   "lines": 111,
+   "mean": 0.5045
   },
   {
-   "founder": "TX-Bonham Bonham",
+   "founder": "Sicala 40 (Fibermax 966)",
    "species": "",
-   "summed": 6.0,
-   "lines": 7,
-   "mean": 0.8571
+   "summed": 51.0,
+   "lines": 101,
+   "mean": 0.505
   },
   {
-   "founder": "CKR310",
+   "founder": "T4584",
    "species": "",
-   "summed": 6.0,
-   "lines": 9,
-   "mean": 0.6667
+   "summed": 43.0,
+   "lines": 167,
+   "mean": 0.2575
   },
   {
-   "founder": "STV 7",
+   "founder": "T5692",
    "species": "",
-   "summed": 5.8,
-   "lines": 33,
-   "mean": 0.1747
+   "summed": 43.0,
+   "lines": 167,
+   "mean": 0.2575
   },
   {
-   "founder": "DP 16//DP Smoothleaf/DP 45",
+   "founder": "H12156",
    "species": "",
-   "summed": 5.3,
-   "lines": 23,
-   "mean": 0.231
+   "summed": 43.0,
+   "lines": 103,
+   "mean": 0.4175
   },
   {
-   "founder": "HTO Pima G-8566",
+   "founder": "2/77-505/Russian 5904",
    "species": "",
-   "summed": 5.2,
-   "lines": 36,
-   "mean": 0.145
+   "summed": 43.0,
+   "lines": 103,
+   "mean": 0.4175
   },
   {
-   "founder": "7202-2",
+   "founder": "Meyer 76-4 STV 7A",
    "species": "",
-   "summed": 5.2,
-   "lines": 36,
-   "mean": 0.145
-  },
-  {
-   "founder": "AC239",
-   "species": "",
-   "summed": 5.0,
-   "lines": 44,
-   "mean": 0.1126
-  },
-  {
-   "founder": "237-7 DES2134-018",
-   "species": "",
-   "summed": 4.8,
-   "lines": 29,
-   "mean": 0.1649
-  },
-  {
-   "founder": "DP 5916-65; DES2134-018",
-   "species": "",
-   "summed": 4.8,
-   "lines": 29,
-   "mean": 0.1649
-  },
-  {
-   "founder": "Macha",
-   "species": "",
-   "summed": 4.8,
-   "lines": 9,
-   "mean": 0.5278
+   "summed": 42.2,
+   "lines": 220,
+   "mean": 0.192
   },
   {
    "founder": "FJA348",
    "species": "",
-   "summed": 4.5,
-   "lines": 43,
-   "mean": 0.1036
+   "summed": 40.4,
+   "lines": 452,
+   "mean": 0.0894
   },
   {
-   "founder": "CKR 201",
+   "founder": "DP 6516",
    "species": "",
-   "summed": 4.4,
-   "lines": 11,
-   "mean": 0.3977
+   "summed": 36.4,
+   "lines": 170,
+   "mean": 0.214
   },
   {
-   "founder": "AUB 257-202 STV 7",
+   "founder": "CKR310",
    "species": "",
-   "summed": 4.3,
-   "lines": 31,
-   "mean": 0.1376
+   "summed": 33.6,
+   "lines": 122,
+   "mean": 0.2756
   },
   {
-   "founder": "C6-5",
+   "founder": "DP16",
    "species": "",
-   "summed": 4.1,
-   "lines": 16,
-   "mean": 0.2578
-  },
-  {
-   "founder": "Lankart 57",
-   "species": "",
-   "summed": 4.0,
-   "lines": 5,
-   "mean": 0.8
-  },
-  {
-   "founder": "Acala 49//Express/Egyptian",
-   "species": "",
-   "summed": 4.0,
-   "lines": 17,
-   "mean": 0.2353
-  },
-  {
-   "founder": "KP",
-   "species": "",
-   "summed": 4.0,
-   "lines": 17,
-   "mean": 0.2353
+   "summed": 32.5,
+   "lines": 93,
+   "mean": 0.3491
   }
  ],
  "river_founders": [
-  "K4808-5",
-  "DP16",
-  "STV 7A",
-  "DP 6516",
-  "ST 213",
-  "DP90",
-  "CA398-56-4 D.F. Owen/PC",
-  "PC",
-  "TX-Bonham Bonham",
-  "CKR310"
+  "(AD)4-08",
+  "Jimian 8",
+  "GX1135",
+  "Pima 3-79",
+  "GX100-2",
+  "VGX100-2",
+  "Coker 421",
+  "Carolina Queen/PD9249",
+  "PD2183/PD2164 CS 19:751",
+  "PD4398 Sib. SC-1"
  ],
  "n_conflicting_rows": 7,
  "n_cycles_dropped": 0,
- "n_aliases": 98,
- "source": "Bowman, Gutierrez, Percy, Calhoun and May (2006), Pedigrees of Upland and Pima Cotton Cultivars Released Between 1970 and 2005, Bulletin 1155, Mississippi Agricultural and Forestry Experiment Station"
+ "n_aliases": 264,
+ "countries": {
+  "United States": 2095,
+  "China": 34,
+  "Kenya": 9,
+  "Egypt": 8,
+  "Australia": 8,
+  "Paraguay": 5,
+  "India": 4,
+  "Pakistan": 3,
+  "Brazil": 3,
+  "Sudan": 3,
+  "Mexico": 2,
+  "Spain": 2,
+  "Thailand": 1,
+  "Netherlands": 1,
+  "lint yields of UA I 07 were equal to lint yields of DP393 on Sharkey clay soil at Keiser (north)": 1,
+  "Upland Population\" (RMBHMTUP-C4). This population is very diverse and should facilitate efforts to broaden the genetic base for cotton breeding. In spite of its allelic diversity": 1,
+  "1963).": 1,
+  "is an excellent source of fiber quality and acceptable yield potential that appears to be stable across production environments.": 1,
+  "Greece": 1
+ },
+ "n_from_cottongen": 5128,
+ "source": "Bowman, Gutierrez, Percy, Calhoun and May (2006), Pedigrees of Upland and Pima Cotton Cultivars Released Between 1970 and 2005, Bulletin 1155, Mississippi Agricultural and Forestry Experiment Station, together with the CottonGen germplasm records (cottongen.org), whose maternal and paternal parent fields and pedigree strings cover the accessions the bulletin does not, from breeding programmes worldwide"
 }

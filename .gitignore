@@ -37,3 +37,6 @@ data/literature/uga_pdfs/
 /data/literature/library/
 /data/literature/library_pii_cache.json
 /data/literature/cloned_genes_papers.tsv
+
+# the CottonGen germplasm export is 77 MB; the parsed tables beside it are what the build reads
+website/data/raw/pedigree/cottongen_germplasm.csv

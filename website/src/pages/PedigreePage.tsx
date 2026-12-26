@@ -933,6 +933,23 @@ export default function PedigreePage() {
             </div>
           )}
 
+          {ped.summary.countries && Object.keys(ped.summary.countries).length > 1 && (
+            <div className="rounded-xl border border-wheat-200 bg-white p-4">
+              <h3 className="font-semibold">Where the lines were bred</h3>
+              <p className="mt-1 text-sm text-wheat-700">
+                Country as the germplasm record gives it; most accessions carry no country, so these counts are a
+                floor, not a census.
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {Object.entries(ped.summary.countries).slice(0, 24).map(([c, n]) => (
+                  <span key={c} className="rounded-full border border-wheat-200 bg-wheat-50 px-2.5 py-1 text-xs">
+                    {c} <span className="font-semibold">{n.toLocaleString()}</span>
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
           <p className="text-sm text-wheat-700">
             {ped.summary.source}. The full tables are in the <Link className="underline" to="/downloads">downloads</Link>: lines
             with their parents, every parent link, the founders, each line's founder composition and the decade
