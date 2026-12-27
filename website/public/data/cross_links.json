@@ -1,0 +1,1720 @@
+{
+ "crosses": {
+  "Zhong Mian Suo 35 \u00d7 Nandan Badi Big Flower": {
+   "parents": [
+    {
+     "name": "Zhong Mian Suo 35",
+     "node": "Zhong Mian Suo 35",
+     "found": true
+    },
+    {
+     "name": "Nandan Badi Big Flower",
+     "node": "Nandan Badi Big Flower",
+     "found": true
+    }
+   ],
+   "records": 263
+  },
+  "sGK156 \u00d7 901-001": {
+   "parents": [
+    {
+     "name": "sGK156",
+     "node": "sGK156",
+     "found": true
+    },
+    {
+     "name": "901-001",
+     "node": "901-001",
+     "found": true
+    }
+   ],
+   "records": 155
+  },
+  "0-153 \u00d7 sGK9708": {
+   "parents": [
+    {
+     "name": "0-153",
+     "node": "0-153",
+     "found": true
+    },
+    {
+     "name": "sGK9708",
+     "node": "sGK9708",
+     "found": true
+    }
+   ],
+   "records": 727
+  },
+  "Zhong Mian Suo 35 \u00d7 Yumian-1": {
+   "parents": [
+    {
+     "name": "Zhong Mian Suo 35",
+     "node": "Zhong Mian Suo 35",
+     "found": true
+    },
+    {
+     "name": "Yumian-1",
+     "node": "Yumian-1",
+     "found": true
+    }
+   ],
+   "records": 229
+  },
+  "Yumian-1 \u00d7 Acala Maxxa": {
+   "parents": [
+    {
+     "name": "Yumian-1",
+     "node": "Yumian-1",
+     "found": true
+    },
+    {
+     "name": "Acala Maxxa",
+     "node": "Acala Maxxa",
+     "found": true
+    }
+   ],
+   "records": 189
+  },
+  "Lu Mian 28 \u00d7 Xin Lu Zao 24": {
+   "parents": [
+    {
+     "name": "Lu Mian 28",
+     "node": "Lu Mian 28",
+     "found": true
+    },
+    {
+     "name": "Xin Lu Zao 24",
+     "node": "Xin Lu Zao 24",
+     "found": true
+    }
+   ],
+   "records": 411
+  },
+  "HS-46 \u00d7 MARCABUCAG8US 1-88": {
+   "parents": [
+    {
+     "name": "HS-46",
+     "node": "HS 46",
+     "found": true
+    },
+    {
+     "name": "MARCABUCAG8US 1-88",
+     "node": "MARCABUCAG8US 1-88",
+     "found": true
+    }
+   ],
+   "records": 187
+  },
+  "Pima 3-79 \u00d7 TM-1": {
+   "parents": [
+    {
+     "name": "Pima 3-79",
+     "node": "Pima 3-79",
+     "found": true
+    },
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    }
+   ],
+   "records": 160
+  },
+  "DH962 \u00d7 Ji Mian 5": {
+   "parents": [
+    {
+     "name": "DH962",
+     "node": "DH962",
+     "found": true
+    },
+    {
+     "name": "Ji Mian 5",
+     "node": "Ji Mian 5",
+     "found": true
+    }
+   ],
+   "records": 253
+  },
+  "DS-28 \u00d7 SBYF-425": {
+   "parents": [
+    {
+     "name": "DS-28",
+     "node": "DS-28",
+     "found": true
+    },
+    {
+     "name": "SBYF-425",
+     "node": "SBYF-425",
+     "found": true
+    }
+   ],
+   "records": 88
+  },
+  "Yumian-1 \u00d7 Texas 586": {
+   "parents": [
+    {
+     "name": "Yumian-1",
+     "node": "Yumian-1",
+     "found": true
+    },
+    {
+     "name": "Texas 586",
+     "node": "Texas 586",
+     "found": true
+    }
+   ],
+   "records": 198
+  },
+  "Suvin \u00d7 BCS23-18-7": {
+   "parents": [
+    {
+     "name": "Suvin",
+     "node": "Suvin",
+     "found": true
+    },
+    {
+     "name": "BCS23-18-7",
+     "node": "BCS23-18-7",
+     "found": true
+    }
+   ],
+   "records": 29
+  },
+  "Pima-S6 x 89590, RIL": {
+   "parents": [
+    {
+     "name": "Pima-S6",
+     "node": "Pima S-6",
+     "found": true
+    },
+    {
+     "name": "89590",
+     "node": "89590",
+     "found": true
+    }
+   ],
+   "records": 52
+  },
+  "Sure-Grow 747 \u00d7 Giza 75": {
+   "parents": [
+    {
+     "name": "Sure-Grow 747",
+     "node": "Sure-Grow 747",
+     "found": true
+    },
+    {
+     "name": "Giza 75",
+     "node": "Giza 75",
+     "found": true
+    }
+   ],
+   "records": 67
+  },
+  "Zhong Mian Suo 36 \u00d7 G-2005": {
+   "parents": [
+    {
+     "name": "Zhong Mian Suo 36",
+     "node": "Zhong Mian Suo 36",
+     "found": true
+    },
+    {
+     "name": "G-2005",
+     "node": "G-2005",
+     "found": true
+    }
+   ],
+   "records": 559
+  },
+  "Tamcot 2111 \u00d7 Pima S-6": {
+   "parents": [
+    {
+     "name": "Tamcot 2111",
+     "node": "Tamcot 2111",
+     "found": true
+    },
+    {
+     "name": "Pima S-6",
+     "node": "Pima S-6",
+     "found": true
+    }
+   ],
+   "records": 303
+  },
+  "n2 Gh \u00d7 Pima S-7": {
+   "parents": [
+    {
+     "name": "n2 Gh",
+     "node": "n2 Gh",
+     "found": true
+    },
+    {
+     "name": "Pima S-7",
+     "node": "Pima S7",
+     "found": true
+    }
+   ],
+   "records": 25
+  },
+  "Yumian-1 \u00d7 7235": {
+   "parents": [
+    {
+     "name": "Yumian-1",
+     "node": "Yumian-1",
+     "found": true
+    },
+    {
+     "name": "7235",
+     "node": "7235",
+     "found": true
+    }
+   ],
+   "records": 114
+  },
+  "Zhong Mian Suo 36 \u00d7 Hai-7124": {
+   "parents": [
+    {
+     "name": "Zhong Mian Suo 36",
+     "node": "Zhong Mian Suo 36",
+     "found": true
+    },
+    {
+     "name": "Hai-7124",
+     "node": "Hai-7124",
+     "found": true
+    }
+   ],
+   "records": 103
+  },
+  "TM-1 \u00d7 Pima 3-79": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "Pima 3-79",
+     "node": "Pima 3-79",
+     "found": true
+    }
+   ],
+   "records": 106
+  },
+  "Palmeri (unknown ID) \u00d7 AZK 101": {
+   "parents": [
+    {
+     "name": "Palmeri (unknown ID)",
+     "node": "Palmeri (unknown ID)",
+     "found": true
+    },
+    {
+     "name": "AZK 101",
+     "node": "AZK 101",
+     "found": true
+    }
+   ],
+   "records": 329
+  },
+  "sGK9708 \u00d7 4133B": {
+   "parents": [
+    {
+     "name": "sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "4133B",
+     "node": "4133B",
+     "found": true
+    }
+   ],
+   "records": 15
+  },
+  "Guazuncho-2 \u00d7 VH8-4602": {
+   "parents": [
+    {
+     "name": "Guazuncho-2",
+     "node": "Guazuncho-2",
+     "found": true
+    },
+    {
+     "name": "VH8-4602",
+     "node": "VH8-4602",
+     "found": true
+    }
+   ],
+   "records": 196
+  },
+  "HS 427-10 \u00d7 TM-1": {
+   "parents": [
+    {
+     "name": "HS 427-10",
+     "node": "HS 427-10",
+     "found": true
+    },
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    }
+   ],
+   "records": 24
+  },
+  "Acala Prema \u00d7 China 86-1 (CN-ZM-01746)": {
+   "parents": [
+    {
+     "name": "Acala Prema",
+     "node": "Acala Prema",
+     "found": true
+    },
+    {
+     "name": "China 86-1 (CN-ZM-01746)",
+     "node": "China 86-1 (CN-ZM-01746)",
+     "found": true
+    }
+   ],
+   "records": 22
+  },
+  "GX1135 \u00d7 GX100-2": {
+   "parents": [
+    {
+     "name": "GX1135",
+     "node": "GX1135",
+     "found": true
+    },
+    {
+     "name": "GX100-2",
+     "node": "GX100-2",
+     "found": true
+    }
+   ],
+   "records": 358
+  },
+  "NC 05AZ06 \u00d7 TX-2313": {
+   "parents": [
+    {
+     "name": "NC 05AZ06",
+     "node": "NC 05AZ06",
+     "found": true
+    },
+    {
+     "name": "TX-2313",
+     "node": "TX-2313",
+     "found": true
+    }
+   ],
+   "records": 128
+  },
+  "Sic'on \u00d7 F-177": {
+   "parents": [
+    {
+     "name": "Sic'on",
+     "node": "Sic'on",
+     "found": true
+    },
+    {
+     "name": "F-177",
+     "node": "F-177",
+     "found": true
+    }
+   ],
+   "records": 175
+  },
+  "Tamcot CAMD-E (PI 529633) \u00d7 Sea Island Seaberry": {
+   "parents": [
+    {
+     "name": "Tamcot CAMD-E (PI 529633)",
+     "node": "Tamcot CAMD-E (PI 529633)",
+     "found": true
+    },
+    {
+     "name": "Sea Island Seaberry",
+     "node": "Sea Island Seaberry",
+     "found": true
+    }
+   ],
+   "records": 12
+  },
+  "Lu Mian 22 \u00d7 Lu Yuan 343": {
+   "parents": [
+    {
+     "name": "Lu Mian 22",
+     "node": "Lu Mian 22",
+     "found": true
+    },
+    {
+     "name": "Lu Yuan 343",
+     "node": "Lu Yuan 343",
+     "found": true
+    }
+   ],
+   "records": 301
+  },
+  "PD 94042 \u00d7 (AD)4-08": {
+   "parents": [
+    {
+     "name": "PD 94042",
+     "node": "PD 94042",
+     "found": true
+    },
+    {
+     "name": "(AD)4-08",
+     "node": "(AD)4-08",
+     "found": true
+    }
+   ],
+   "records": 132
+  },
+  "TM-1 \u00d7 Hai-7124": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "Hai-7124",
+     "node": "Hai-7124",
+     "found": true
+    }
+   ],
+   "records": 46
+  },
+  "im Gh \u00d7 Pima S-7": {
+   "parents": [
+    {
+     "name": "im Gh",
+     "node": "im Gh",
+     "found": true
+    },
+    {
+     "name": "Pima S-7",
+     "node": "Pima S7",
+     "found": true
+    }
+   ],
+   "records": 51
+  },
+  "SMA-4 \u00d7 A1-097": {
+   "parents": [
+    {
+     "name": "SMA-4",
+     "node": "SMA-4",
+     "found": true
+    },
+    {
+     "name": "A1-097",
+     "node": "A1-097",
+     "found": true
+    }
+   ],
+   "records": 27
+  },
+  "sGK9708 \u00d7 J02-247": {
+   "parents": [
+    {
+     "name": "sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "J02-247",
+     "node": "J02-247",
+     "found": true
+    }
+   ],
+   "records": 8
+  },
+  "Deltapine 61 \u00d7 Sea Island Seaberry": {
+   "parents": [
+    {
+     "name": "Deltapine 61",
+     "node": "11P-MAGIC_RMUP-C5S6_550_RIL048",
+     "found": true
+    },
+    {
+     "name": "Sea Island Seaberry",
+     "node": "Sea Island Seaberry",
+     "found": true
+    }
+   ],
+   "records": 50
+  },
+  "TM-1 \u00d7 WT-936": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "WT-936",
+     "node": "WT-936",
+     "found": true
+    }
+   ],
+   "records": 11
+  },
+  "GX1135 \u00d7 VGX100-2": {
+   "parents": [
+    {
+     "name": "GX1135",
+     "node": "GX1135",
+     "found": true
+    },
+    {
+     "name": "VGX100-2",
+     "node": "VGX100-2",
+     "found": true
+    }
+   ],
+   "records": 133
+  },
+  "4133B \u00d7 Suyuan04-3": {
+   "parents": [
+    {
+     "name": "4133B",
+     "node": "4133B",
+     "found": true
+    },
+    {
+     "name": "Suyuan04-3",
+     "node": "Suyuan04-3",
+     "found": true
+    }
+   ],
+   "records": 23
+  },
+  "Acala 1517 \u00d7 Dezhou 047": {
+   "parents": [
+    {
+     "name": "Acala 1517",
+     "node": "Acala 1517",
+     "found": true
+    },
+    {
+     "name": "Dezhou 047",
+     "node": "Dezhou 047",
+     "found": true
+    }
+   ],
+   "records": 35
+  },
+  "Pima S-7 \u00d7 Acala 44": {
+   "parents": [
+    {
+     "name": "Pima S-7",
+     "node": "Pima S7",
+     "found": true
+    },
+    {
+     "name": "Acala 44",
+     "node": "Acala 44",
+     "found": true
+    }
+   ],
+   "records": 17
+  },
+  "Zhong Mian Suo 12 \u00d7 8891": {
+   "parents": [
+    {
+     "name": "Zhong Mian Suo 12",
+     "node": "Zhong Mian Suo 12",
+     "found": true
+    },
+    {
+     "name": "8891",
+     "node": "8891",
+     "found": true
+    }
+   ],
+   "records": 117
+  },
+  "IL138-A11-3 \u00d7 TM-1": {
+   "parents": [
+    {
+     "name": "IL138-A11-3",
+     "node": "IL138-A11-3",
+     "found": true
+    },
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    }
+   ],
+   "records": 6
+  },
+  "4133B \u00d7 J02-247": {
+   "parents": [
+    {
+     "name": "4133B",
+     "node": "4133B",
+     "found": true
+    },
+    {
+     "name": "J02-247",
+     "node": "J02-247",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "AS2 \u00d7 MCU13": {
+   "parents": [
+    {
+     "name": "AS2",
+     "node": "AS2",
+     "found": true
+    },
+    {
+     "name": "MCU13",
+     "node": "MCU13",
+     "found": true
+    }
+   ],
+   "records": 19
+  },
+  "Inca Cotton \u00d7 Acala Nem-X": {
+   "parents": [
+    {
+     "name": "Inca Cotton",
+     "node": "Inca Cotton",
+     "found": true
+    },
+    {
+     "name": "Acala Nem-X",
+     "node": "Acala Nem-X",
+     "found": true
+    }
+   ],
+   "records": 9
+  },
+  "Xin Lu Zao 1 \u00d7 Hai-7124": {
+   "parents": [
+    {
+     "name": "Xin Lu Zao 1",
+     "node": "Xin Lu Zao 1",
+     "found": true
+    },
+    {
+     "name": "Hai-7124",
+     "node": "Hai-7124",
+     "found": true
+    }
+   ],
+   "records": 9
+  },
+  "Bai Mian 1 \u00d7 TM-1": {
+   "parents": [
+    {
+     "name": "Bai Mian 1",
+     "node": "Bai Mian 1",
+     "found": true
+    },
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    }
+   ],
+   "records": 7
+  },
+  "Hai-7124 \u00d7 Zhong Mian Suo 36": {
+   "parents": [
+    {
+     "name": "Hai-7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Zhong Mian Suo 36",
+     "node": "Zhong Mian Suo 36",
+     "found": true
+    }
+   ],
+   "records": 17
+  },
+  "W10 \u00d7 TM-1": {
+   "parents": [
+    {
+     "name": "W10",
+     "node": "W10",
+     "found": true
+    },
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    }
+   ],
+   "records": 6
+  },
+  "Acala 44 \u00d7 Pima S-7": {
+   "parents": [
+    {
+     "name": "Acala 44",
+     "node": "Acala 44",
+     "found": true
+    },
+    {
+     "name": "Pima S-7",
+     "node": "Pima S7",
+     "found": true
+    }
+   ],
+   "records": 7
+  },
+  "PD 6992 \u00d7 Simian-3": {
+   "parents": [
+    {
+     "name": "PD 6992",
+     "node": "PD 6992",
+     "found": true
+    },
+    {
+     "name": "Simian-3",
+     "node": "Simian-3",
+     "found": true
+    }
+   ],
+   "records": 11
+  },
+  "Pima S-7 \u00d7 Acala Nem-X": {
+   "parents": [
+    {
+     "name": "Pima S-7",
+     "node": "Pima S7",
+     "found": true
+    },
+    {
+     "name": "Acala Nem-X",
+     "node": "Acala Nem-X",
+     "found": true
+    }
+   ],
+   "records": 2
+  },
+  "Emian-22 \u00d7 Pima 3-79": {
+   "parents": [
+    {
+     "name": "Emian-22",
+     "node": "Emian-22",
+     "found": true
+    },
+    {
+     "name": "Pima 3-79",
+     "node": "Pima 3-79",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "T586/YuMian-1": {
+   "parents": [
+    {
+     "name": "T586",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "YuMian-1",
+     "node": "Yumian-1",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "(Prema\u00d786-1) RILs": {
+   "parents": [
+    {
+     "name": "(Prema",
+     "node": "Prema",
+     "found": true
+    },
+    {
+     "name": "86-1) RILs",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "(sGK9708\u00d70\u2013153) RILs": {
+   "parents": [
+    {
+     "name": "(sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "0\u2013153) RILs",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 26
+  },
+  "TM-1/NM24016 RILs": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 3
+  },
+  "(CCRI36\u00d7Hai1)\u00d7CCRI36": {
+   "parents": [
+    {
+     "name": "(CCRI36",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Hai1)",
+     "node": "Hai-1",
+     "found": true
+    },
+    {
+     "name": "CCRI36",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "(Hai7124\u00d7Junmian1) \u00d7 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(sGK9708\u00d70\u2013153) RILs MAGIC population": {
+   "parents": [
+    {
+     "name": "(sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "0\u2013153) RILs MAGIC population",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1) F2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 14
+  },
+  "TM-1/NM24016 RILs 1.8": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 1.8",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 2.41": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 2.41",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(SG747\u00d7Giza75)\u00d7SG747 BC24.42": {
+   "parents": [
+    {
+     "name": "(SG747",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Giza75)",
+     "node": "Giza 75",
+     "found": true
+    },
+    {
+     "name": "SG747 BC24.42",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(SG747\u00d7Giza75)\u00d7SG747 BC22.86": {
+   "parents": [
+    {
+     "name": "(SG747",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Giza75)",
+     "node": "Giza 75",
+     "found": true
+    },
+    {
+     "name": "SG747 BC22.86",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(sGK9708\u00d70\u2013153) RILs 2": {
+   "parents": [
+    {
+     "name": "(sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "0\u2013153) RILs 2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(SG747\u00d7Giza75)\u00d7SG747 BC23.25": {
+   "parents": [
+    {
+     "name": "(SG747",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Giza75)",
+     "node": "Giza 75",
+     "found": true
+    },
+    {
+     "name": "SG747 BC23.25",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 18.35": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 18.35",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 14.2": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 14.2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 1.71": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 1.71",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(XinLuZao1\u00d7Hai7124) F2 3.78": {
+   "parents": [
+    {
+     "name": "(XinLuZao1",
+     "node": "Xin Lu Zao 1",
+     "found": true
+    },
+    {
+     "name": "Hai7124) F2 3.78",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1) \u00d7 3.31 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "3.31 Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7 2.44 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "2.44 Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 16.51": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 16.51",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 4.69": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 4.69",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 12.86": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 12.86",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 4.79": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 4.79",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 8.63": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 8.63",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 19": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 19",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 16.06": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 16.06",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(XinLuZao1\u00d7Hai7124) F2 3.66": {
+   "parents": [
+    {
+     "name": "(XinLuZao1",
+     "node": "Xin Lu Zao 1",
+     "found": true
+    },
+    {
+     "name": "Hai7124) F2 3.66",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 5.18": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 5.18",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 2.36": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 2.36",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7 3.03 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "3.03 Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7 3.43 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "3.43 Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 2.59": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 2.59",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(sGK9708\u00d70\u2013153) RILs 3.3": {
+   "parents": [
+    {
+     "name": "(sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "0\u2013153) RILs 3.3",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 2.03": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 2.03",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7 5.49 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "5.49 Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7 2.33 Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "2.33 Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(sGK9708\u00d70\u2013153) RILs 2.8": {
+   "parents": [
+    {
+     "name": "(sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "0\u2013153) RILs 2.8",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(CCRI36\u00d7Hai1)\u00d7CCRI36 BC3.3": {
+   "parents": [
+    {
+     "name": "(CCRI36",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Hai1)",
+     "node": "Hai-1",
+     "found": true
+    },
+    {
+     "name": "CCRI36 BC3.3",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "(CCRI36\u00d7Hai1)\u00d7CCRI36 BC3.4": {
+   "parents": [
+    {
+     "name": "(CCRI36",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Hai1)",
+     "node": "Hai-1",
+     "found": true
+    },
+    {
+     "name": "CCRI36 BC3.4",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(XinLuZao1\u00d7Hai7124) F2 3.12": {
+   "parents": [
+    {
+     "name": "(XinLuZao1",
+     "node": "Xin Lu Zao 1",
+     "found": true
+    },
+    {
+     "name": "Hai7124) F2 3.12",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(sGK9708\u00d70\u2013153) RILs 3": {
+   "parents": [
+    {
+     "name": "(sGK9708",
+     "node": "sGK9708",
+     "found": true
+    },
+    {
+     "name": "0\u2013153) RILs 3",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1) F2 2.5": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 2.5",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 24.41": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 24.41",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 19.32": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 19.32",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(60182\u00d7Junmian1) F2 24.37": {
+   "parents": [
+    {
+     "name": "(60182",
+     "node": "60182",
+     "found": true
+    },
+    {
+     "name": "Junmian1) F2 24.37",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "TM-1/NM24016 RILs 2.68": {
+   "parents": [
+    {
+     "name": "TM-1",
+     "node": "TM-1",
+     "found": true
+    },
+    {
+     "name": "NM24016 RILs 2.68",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(XinLuZao1\u00d7Hai7124) F2 3.49": {
+   "parents": [
+    {
+     "name": "(XinLuZao1",
+     "node": "Xin Lu Zao 1",
+     "found": true
+    },
+    {
+     "name": "Hai7124) F2 3.49",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(CCRI36\u00d7Hai1)\u00d7CCRI36 BC1S1": {
+   "parents": [
+    {
+     "name": "(CCRI36",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Hai1)",
+     "node": "Hai-1",
+     "found": true
+    },
+    {
+     "name": "CCRI36 BC1S1",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1) \u00d7Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(Hai7124\u00d7Junmian1)\u00d7Junmian1 BC1S2": {
+   "parents": [
+    {
+     "name": "(Hai7124",
+     "node": "Hai-7124",
+     "found": true
+    },
+    {
+     "name": "Junmian1)",
+     "node": "Jun Mian 1",
+     "found": true
+    },
+    {
+     "name": "Junmian1 BC1S2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "(SG747\u00d7Giza75)\u00d7SG747 BC2F4": {
+   "parents": [
+    {
+     "name": "(SG747",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Giza75)",
+     "node": "Giza 75",
+     "found": true
+    },
+    {
+     "name": "SG747 BC2F4",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  }
+ },
+ "n_crosses_seen": 221,
+ "n_crosses_linked": 108,
+ "n_parents": 277,
+ "n_resolved": 172,
+ "coverage_percent": 62.1,
+ "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
+}

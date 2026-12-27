@@ -1,4 +1,5 @@
 import { ColumnDef } from '@tanstack/react-table'
+import { CrossCell } from '../components/CrossCell'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import { LocusLink } from '../components/LocusCard'
@@ -22,7 +23,7 @@ const columns: ColumnDef<QTLRecord, any>[] = [
   { accessorKey: 'pve', header: () => <GlossaryHeader label="PVE %" term="pve" /> },
   { accessorKey: 'associated_markers', header: () => <GlossaryHeader label="Markers" term="associated_markers" />, cell: clip(220) },
   { accessorKey: 'candidate_gene', header: () => <GlossaryHeader label="Cand. gene" term="candidate_gene" />, cell: clip(180) },
-  { accessorKey: 'cross', header: () => <GlossaryHeader label="Cross" term="cross" />, cell: clip(200) },
+  { accessorKey: 'cross', header: () => <GlossaryHeader label="Cross" term="cross" />, cell: ({ getValue }) => <CrossCell value={getValue()} /> },
   { accessorKey: 'population', header: () => <GlossaryHeader label="Population" term="population" />, cell: clip(180) },
   { accessorKey: 'ref_genome', header: () => <GlossaryHeader label="Assembly" term="ref_genome" />, cell: clip(200) },
   { accessorKey: 'hotspot_id', header: () => <GlossaryHeader label="Hotspot" term="hotspot" /> },
