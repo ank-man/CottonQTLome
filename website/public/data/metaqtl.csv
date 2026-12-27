@@ -996,7 +996,6 @@ CQ0137383,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-C7-1,A07,31.61,
 CQ0137384,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-C7-2,A07,38.61,cM,,4,8.3,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137385,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A7-1,A07,41.01,cM,,4.45,2.41,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137386,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A7-1,A07,41.21,cM,,5.09,9.52,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
-CQ0137387,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A7-1,A07,41.21,cM,,3.62,4.3,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137388,Gossypium hirsutum,Fiber quality,fiber strength,FS,qGhFS-c7,A07,43.32,cM,,0,6.62,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137389,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-C7-3,A07,52.51,cM,,3.9,6.4,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137390,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-c7-1,A07,56.7,cM,,12.52,26.21,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
@@ -1023,8 +1022,6 @@ CQ0137415,Gossypium hirsutum,Fiber quality,fiber strength,FS,FSA02,A08,99.1,cM,,
 CQ0137416,Gossypium hirsutum,Fiber quality,fiber strength,FS,F2:3-qFS-c8-1,A08,201.2,cM,,3.03,12.9,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137417,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-c9-1,A09,1.92,cM,,4.41,8.39,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137418,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A9-1,A09,2.61,cM,,8.46,9.37,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
-CQ0137419,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A9-1,A09,2.61,cM,,9.09,1.52,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
-CQ0137420,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A9-1,A09,2.61,cM,,4.87,6.21,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137421,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS09.1,A09,6.7,cM,,2.9,12.1,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137422,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-c9-2,A09,13.52,cM,,4.04,8.52,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137423,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-A9-1d,A09,14.81,cM,,5.28,6.07,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
@@ -1136,7 +1133,6 @@ CQ0137539,Gossypium hirsutum,Fiber quality,fiber strength,FS,BC2S1_STR_16_1_3.38
 CQ0137540,Gossypium hirsutum,Fiber quality,fiber strength,FS,STR-C16,D03,65,cM,,2.63,5.4,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137541,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-D3-1,D03,66.71,cM,,5.46,14.71,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137542,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-D3-1,D03,67.21,cM,,14.58,2.11,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
-CQ0137543,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-D3-1,D03,67.21,cM,,11.24,5.23,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137544,Gossypium hirsutum,Fiber quality,fiber strength,FS,F2:3-qFs-c16-1,D03,68.5,cM,,4.02,1,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137545,Gossypium hirsutum,Fiber quality,fiber strength,FS,qFS-D3-1,D03,71.21,cM,,7.21,4.72,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
 CQ0137546,Gossypium hirsutum,Fiber quality,fiber strength,FS,F2:3-qFS-c16-2,D03,88.5,cM,,4.16,1,,,Zhang 2019,https://doi.org/10.1186/s12864-019-6214-z,Literature,auto-extracted
@@ -3175,16 +3171,6 @@ CQ0164567,Gossypium hirsutum x barbadense,Fiber quality,micronaire,,CqMIC-Dt12-1
 CQ0164568,Gossypium hirsutum x barbadense,Fiber quality,micronaire,,CqMIC-Dt12-2,D12,80.5(76.3-86.9),cM,,3.71,7.9,,,Pei 2021,https://doi.org/10.3389/fpls.2021.763016,Literature,auto-extracted
 CQ0165418,Gossypium hirsutum,Plant architecture,plant height and stature,PH,qPH-A08-1,A08,30,cM,A08-118502121; A08-118512814,3.71,4.84,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165419,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,5.45,8.82,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165420,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,3.42,2.02,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165421,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,4.58,1.55,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165422,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,4.77,4.7,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165423,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,5.39,1.39,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165424,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,5.37,2.36,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165425,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,8.58,4.13,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165426,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,8.2,7.76,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165427,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,6.28,6.39,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165428,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,5.6,2.45,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165429,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A08,30,cM,A08-118502121; A08-118512814,3.55,1.23,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165430,Gossypium hirsutum,Plant architecture,plant height and stature,PH,qPH-A11-1,A11,0,cM,A11-5274523; A11-5136456,7.67,4.91,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165431,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A11,0,cM,A11-5274523; A11-5136456,3.9,5.09,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165432,Gossypium hirsutum,Plant architecture,plant height and stature,plant height,,A11,2,cM,A11-5136456; A11-5095875,20.81,8.49,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
@@ -3202,17 +3188,12 @@ CQ0165443,Gossypium hirsutum,Plant architecture,plant height and stature,plant h
 CQ0165547,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-A02-1,A02,5,cM,A02-106051718; A02-106059148,3.56,5.81,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165548,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A03-1,A03,0,cM,A03-1154016; A03-1152903,7.44,3.03,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165549,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,0,cM,A03-1154016; A03-1152903,5.44,1.85,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165550,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,0,cM,A03-1154016; A03-1152903,11.51,5.4,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165551,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,0,cM,A03-1154016; A03-1152903,14.11,6.82,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165552,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,0,cM,A03-1154016; A03-1152903,18.88,7.87,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165553,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A03-2,A03,3,cM,A03-1036161; A03-1067895,14.02,5.05,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165554,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-A03-1,A03,6,cM,A03-16225726; A03-16565930,25.72,6.27,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165555,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A03-3,A03,14,cM,A03-1312663; A03-1163998,3.74,5.85,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165556,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,14,cM,A03-1312663; A03-1163998,19.48,7.37,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165557,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,16,cM,A03-1310900; A03-1310888,14.61,6.43,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165558,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,13,cM,A03-1471008; A03-1312663,11.38,4.14,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165559,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,16,cM,A03-1310900; A03-1310888,19.27,9.95,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165560,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,16,cM,A03-1310900; A03-1310888,19.46,10.04,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165561,Gossypium hirsutum,Plant architecture,plant height and stature,,,A03,17,cM,A03-1310900; A03-1310888,23.19,10.19,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165562,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A03-4,A03,51,cM,A03-46443921; A03-67060616,5.95,3.73,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165563,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-A05-1,A05,6,cM,A05-20911002; A05-21068193,3.88,1.56,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
@@ -3231,7 +3212,6 @@ CQ0165587,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-A
 CQ0165588,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A08-3,A08,58,cM,A08-119341313; A08-120226449,5.14,3.56,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165589,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A09-1,A09,70,cM,A09-61223718; A09-62602002,3.65,5.53,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165590,Gossypium hirsutum,Plant architecture,plant height and stature,,,A09,70,cM,A09-61223718; A09-62602002,3.83,1.62,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165591,Gossypium hirsutum,Plant architecture,plant height and stature,,,A09,70,cM,A09-61223718; A09-62602002,3.87,1.49,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165596,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A11-1,A11,12,cM,A11-2451880; A11-2383153,4.17,1.94,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165597,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A13-1,A13,0,cM,A13-13763581; A13-13734530,15.36,4.56,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165598,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-A13-2,A13,5,cM,A13-13736562; A13-18203124,8.81,2.44,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
@@ -3245,7 +3225,6 @@ CQ0165605,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-A
 CQ0165606,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-D01-1,D01,51,cM,D01-58436968; D01-59628766,3.36,3.95,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165607,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-D02-1,D02,11,cM,D02-60076418; D02-60261295,3.62,4.11,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165608,Gossypium hirsutum,Plant architecture,plant height and stature,,,D02,9,cM,D02-58357588; D02-60076418,10.68,3.98,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
-CQ0165609,Gossypium hirsutum,Plant architecture,plant height and stature,,,D02,9,cM,D02-58357588; D02-60076418,6.04,1.62,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165610,Gossypium hirsutum,Plant architecture,plant height and stature,,UqPH-D02-2,D02,25,cM,D02-61338809; D02-61546444,3.9,1.33,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165611,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-D03-1,D03,15,cM,D03-5750964; D03-5978678,9.39,2.27,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
 CQ0165612,Gossypium hirsutum,Plant architecture,plant height and stature,,CqPH-D03-2,D03,61,cM,D03-23362648; D03-29132401,4.51,1.01,,,Wu 2022,https://doi.org/10.3389/fpls.2022.914140,Literature,auto-extracted
@@ -3624,7 +3603,6 @@ CQ0348841,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistanc
 CQ0348842,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-A07-1,A07,,,Block2023; Block2022-Block2027,2,4.03,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
 CQ0348843,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-A09-1,A09,,,Block2987; Block2986-Block2987,2.5,10.14,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
 CQ0348844,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-D03-1,D03,,,Block6648; Block6644-Block6655,4.8,19.65,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
-CQ0348845,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-D03-1,D03,,,Block6654; Block6649-Block6654,2,8.78,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
 CQ0348846,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-D03-2,D03,,,Block6766; Block6766-Block6767,2.5,4.93,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
 CQ0348847,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-D05-1,D05,,,Block7246; Block7246-Block7250,2,3.49,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
 CQ0348848,Gossypium hirsutum,Biotic stress,fusarium wilt resistance,FW resistance,qFOV7-D09-1,D09,,,Block8063; Block8062-Block8065,2,11.4,,,Huo 2023,https://doi.org/10.1016/j.heliyon.2023.e18731,Literature,auto-extracted
@@ -4022,11 +4000,9 @@ CQ0372611,Gossypium hirsutum,Plant architecture,first fruiting branch position,H
 CQ0372612,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D07,36.31(36.14-36.48),cM,,2.86,3.37,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372613,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D07,37.31(37.19-37.43),cM,,3.66,4.54,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372614,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D07,39.41(39.32-39.5),cM,,3.59,6.07,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
-CQ0372615,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D07,46.01(45.95-46.07),cM,,4.07,8.86,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372616,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D10,13.81(0-70.43),cM,,2.62,0.01,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372617,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D10,20.11(8.79-31.43),cM,,3.53,0.05,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372618,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,D11,60.71(60.64-60.78),cM,,2.83,7.67,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
-CQ0372619,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,A11,48.81(48.8-49),cM,,3,4.59,,RIL,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372620,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,A11,56.41(56.4-57.7),cM,,3,10.77,,RIL,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372621,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,A12,4.01(0-16.9),cM,,3,0.76,,RIL,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted
 CQ0372622,Gossypium hirsutum,Plant architecture,first fruiting branch position,HFFBN,,A03,64.4(63.79-65.01),cM,,3,8.57,,F2,Su 2024,https://doi.org/10.1007/s00122-024-04703-z,Literature,auto-extracted

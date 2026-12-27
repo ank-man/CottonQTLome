@@ -1,0 +1,5 @@
+state,records,percent,commonest_note
+placed,45014,76.5,(no placement note)
+no position,7250,12.3,(no placement note)
+chromosome only,6560,11.1,(no placement note)
+other assembly,16,0.0,"position recovered from the marker name, but the paper did n"
