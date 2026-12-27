@@ -1,0 +1,24 @@
+{
+ "method": "Goffinet & Gerber (2000) mixture with known per-observation variances, k chosen by BIC; a component is kept when at least 2 independent studies support it",
+ "merge_bp": 10.0,
+ "ld_sd_bp": 1000000,
+ "sd_floor_bp": 250000,
+ "min_studies": 2,
+ "n_meta_qtl": 1406,
+ "n_trait_groups_tested": 1019,
+ "n_trait_groups_with_meta_qtl": 36,
+ "n_member_records": 8853,
+ "records_excluded_not_on_assembly": 0,
+ "position_provenance": {
+  "genetic position, projected no further than its own map": 11408
+ },
+ "conversion_sd_bp": {
+  "gene-anchor interpolation": 500000,
+  "lifted from another assembly": 200000,
+  "placed through its markers": 100000
+ },
+ "assembly": "TM-1 UTX v2.1",
+ "unit": "cM",
+ "median_ci_kb": 12.3,
+ "median_input_kb": 24.8
+}

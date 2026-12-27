@@ -1,0 +1,186 @@
+trait,trait_ontology,records,studies,observations_placed,meta_qtl,reason_if_none
+fiber length,,6935,154,835,162,
+lint percentage,,6166,109,625,140,
+fiber strength,,6032,151,882,167,
+micronaire,,5692,122,763,157,
+boll weight,,4853,89,480,118,
+fiber elongation,,3791,112,384,99,
+fiber uniformity,,3061,101,358,96,
+seed index,,2567,59,284,81,
+unspecified,,1987,22,68,12,
+seed cotton yield,,1879,47,267,66,
+boll number,,1407,43,113,27,
+plant height and stature,,1257,52,200,52,
+spinning consistency index,,1070,6,1,0,the studies do not map this trait to the same place
+verticillium wilt resistance,,1032,20,192,50,
+multiple traits (not specified),,932,7,63,4,
+branch traits,,780,17,46,7,
+growth period and maturity,,768,17,45,6,
+germination and seedling vigor,,684,4,5,0,the studies do not map this trait to the same place
+flowering time,,683,11,15,0,the studies do not map this trait to the same place
+lint index,,670,28,84,21,
+seed oil and fatty acids,,617,20,107,28,
+lint yield,,566,30,66,16,
+short fiber content,,356,27,44,13,
+fiber maturity,,320,15,25,2,
+first fruiting branch position,,318,14,44,8,
+fiber fineness,,314,9,42,4,
+seed protein and amino acids,,314,14,99,28,
+fiber development,,258,2,63,0,the studies do not map this trait to the same place
+drought tolerance,,251,8,72,10,
+salt tolerance,,234,9,62,2,
+seed size and shape,,197,3,25,0,the studies do not map this trait to the same place
+lint weight per boll,,172,12,38,7,
+fusarium wilt resistance,,171,11,30,2,
+root system traits,,148,7,28,0,the studies do not map this trait to the same place
+leaf morphology,,147,8,34,2,
+plant biomass,,119,7,6,1,
+ff,,116,2,0,0,no record of this trait has a physical position
+chlorophyll content,,100,7,27,1,
+mineral content,,88,6,18,0,the studies do not map this trait to the same place
+nutrient and other abiotic stress,,86,3,14,2,
+seed fuzz,,82,3,19,1,
+senescence and stay-green,,80,1,0,0,only 1 study has records for this trait
+flower morphology,,64,4,36,2,
+ocslaf,,60,1,31,0,only 1 study has records for this trait
+fiber color,,58,2,5,0,the studies do not map this trait to the same place
+main-effect quantitative,,55,1,22,0,only 1 study has records for this trait
+fiber yellowness,,52,5,22,0,the studies do not map this trait to the same place
+fiber reflectance,,49,4,18,0,the studies do not map this trait to the same place
+trichome and pubescence,,46,5,9,0,the studies do not map this trait to the same place
+fiber neps,,45,1,0,0,only 1 study has records for this trait
+fertility and sterility,,43,2,0,0,no record of this trait has a physical position
+mc,,40,1,3,0,only 1 study has records for this trait
+length,,39,5,0,0,no record of this trait has a physical position
+if,,38,2,0,0,no record of this trait has a physical position
+la,,38,2,0,0,no record of this trait has a physical position
+occhip,,35,1,24,0,only 1 study has records for this trait
+xz hybrid,,33,1,0,0,only 1 study has records for this trait
+oa,,32,2,0,0,no record of this trait has a physical position
+"stress indicators (MDA, electrolyte leakage, proline)",,30,2,17,0,the studies do not map this trait to the same place
+fn,,30,2,0,0,no record of this trait has a physical position
+harvest index,,29,3,26,8,
+pa,,29,2,0,0,no record of this trait has a physical position
+sa,,28,2,0,0,no record of this trait has a physical position
+fnms,,26,2,0,0,no record of this trait has a physical position
+bacterial blight resistance,,23,1,0,0,only 1 study has records for this trait
+fy,,20,1,0,0,only 1 study has records for this trait
+gossypol and glands,,19,2,3,0,the studies do not map this trait to the same place
+pf,,19,1,13,0,only 1 study has records for this trait
+reniform nematode resistance,,18,1,0,0,only 1 study has records for this trait
+testcross nemx x f1 pima s-7 x sj-2,,18,1,0,0,only 1 study has records for this trait
+photosynthesis and gas exchange,,18,1,0,0,only 1 study has records for this trait
+ghffsbn,,18,1,0,0,only 1 study has records for this trait
+seed number per boll,,16,2,1,0,the studies do not map this trait to the same place
+ypbf,,14,1,13,0,only 1 study has records for this trait
+f2 8 nemx x sj-2,,14,1,2,0,only 1 study has records for this trait
+fg,,14,2,8,4,
+insect resistance,,13,2,0,0,no record of this trait has a physical position
+sy,,13,1,9,0,only 1 study has records for this trait
+fwpb,,13,1,0,0,only 1 study has records for this trait
+ghhd,,13,1,0,0,only 1 study has records for this trait
+mfvd,,13,1,0,0,only 1 study has records for this trait
+f2 nemx x sj-2,,12,1,3,0,only 1 study has records for this trait
+fnc,,12,2,0,0,no record of this trait has a physical position
+2017.1,,11,1,0,0,only 1 study has records for this trait
+stem weight,,9,1,0,0,only 1 study has records for this trait
+sp,,9,2,5,0,the studies do not map this trait to the same place
+fmic,,9,2,7,0,the studies do not map this trait to the same place
+clusters of boll-related,,9,1,5,0,only 1 study has records for this trait
+cotton leaf curl disease resistance,,9,1,0,0,only 1 study has records for this trait
+bdr,,9,1,0,0,only 1 study has records for this trait
+root-knot nematode resistance,,8,1,0,0,only 1 study has records for this trait
+fh,,8,1,0,0,only 1 study has records for this trait
+gossypium barbadense background,,8,1,0,0,only 1 study has records for this trait
+joint-trait,,7,1,0,0,only 1 study has records for this trait
+bp,,7,1,7,0,only 1 study has records for this trait
+bln,,7,1,7,0,only 1 study has records for this trait
+bolls,,7,1,7,0,only 1 study has records for this trait
+2019.1,,7,1,0,0,only 1 study has records for this trait
+seed physical traits,,6,2,0,0,no record of this trait has a physical position
+tissue culture response,,6,1,0,0,only 1 study has records for this trait
+other disease resistance,,6,1,1,0,only 1 study has records for this trait
+f2 pima s-7 x sj-2,,6,1,2,0,only 1 study has records for this trait
+mon,,6,1,0,0,only 1 study has records for this trait
+sym,,6,1,0,0,only 1 study has records for this trait
+scond,,6,1,1,0,only 1 study has records for this trait
+gossypium hirsutum background,,5,1,0,0,only 1 study has records for this trait
+quantitative,,5,1,0,0,only 1 study has records for this trait
+hybrid genotype,,5,1,0,0,only 1 study has records for this trait
+chl a,,5,1,0,0,only 1 study has records for this trait
+elg,,5,1,0,0,only 1 study has records for this trait
+mcf,,5,1,0,0,only 1 study has records for this trait
+lint visible foreign matter,,4,1,0,0,only 1 study has records for this trait
+fsci,,4,1,3,0,only 1 study has records for this trait
+bcw,,4,1,0,0,only 1 study has records for this trait
+d,,4,1,0,0,only 1 study has records for this trait
+ifc,,4,2,0,0,no record of this trait has a physical position
+l5n,,4,1,0,0,only 1 study has records for this trait
+uqlw,,4,1,0,0,only 1 study has records for this trait
+upland cotton,,4,1,0,0,only 1 study has records for this trait
+stlh,,4,1,0,0,only 1 study has records for this trait
+spn,,4,1,1,0,only 1 study has records for this trait
+tci,,4,1,1,0,only 1 study has records for this trait
+chl b,,4,1,0,0,only 1 study has records for this trait
+ffsbn,,3,2,0,0,no record of this trait has a physical position
+nb,,3,1,2,0,only 1 study has records for this trait
+tn,,3,1,0,0,only 1 study has records for this trait
+cl,,3,1,0,0,only 1 study has records for this trait
+cs,,3,1,0,0,only 1 study has records for this trait
+tpn,,3,1,0,0,only 1 study has records for this trait
+tcond,,3,1,0,0,only 1 study has records for this trait
+chl a/b,,3,1,0,0,only 1 study has records for this trait
+total chl,,3,1,0,0,only 1 study has records for this trait
+flower rate,,2,1,0,0,only 1 study has records for this trait
+nfb,,2,1,0,0,only 1 study has records for this trait
+mbp,,2,1,0,0,only 1 study has records for this trait
+boll morphology,,2,1,0,0,only 1 study has records for this trait
+nv,,2,1,0,0,only 1 study has records for this trait
+lb,,2,1,2,0,only 1 study has records for this trait
+mboll,,2,1,2,0,only 1 study has records for this trait
+boll,,2,1,2,0,only 1 study has records for this trait
+cb,,2,1,0,0,only 1 study has records for this trait
+ps,,2,1,0,0,only 1 study has records for this trait
+lncv,,2,1,0,0,only 1 study has records for this trait
+l25n,,2,1,0,0,only 1 study has records for this trait
+cnh,,2,1,1,0,only 1 study has records for this trait
+d1,,2,1,1,0,only 1 study has records for this trait
+car,,2,1,0,0,only 1 study has records for this trait
+amt,,2,1,0,0,only 1 study has records for this trait
+value,,2,1,2,0,only 1 study has records for this trait
+for abbreviations,,1,1,0,0,only 1 study has records for this trait
+flun,,1,1,0,0,only 1 study has records for this trait
+fsun,,1,1,0,0,only 1 study has records for this trait
+-0.43,,1,1,0,0,only 1 study has records for this trait
+-0.16,,1,1,0,0,only 1 study has records for this trait
+-0.34,,1,1,0,0,only 1 study has records for this trait
+sf,,1,1,0,0,only 1 study has records for this trait
+all traits,,1,1,0,0,only 1 study has records for this trait
+sm,,1,1,1,0,only 1 study has records for this trait
+sn,,1,1,1,0,only 1 study has records for this trait
+tl,,1,1,1,0,only 1 study has records for this trait
+traits name,,1,1,0,0,only 1 study has records for this trait
+lbn,,1,1,0,0,only 1 study has records for this trait
+ghlbn,,1,1,0,0,only 1 study has records for this trait
+phtn,,1,1,0,0,only 1 study has records for this trait
+fine,,1,1,0,0,only 1 study has records for this trait
+phfb1,,1,1,0,0,only 1 study has records for this trait
+nf,,1,1,0,0,only 1 study has records for this trait
+fbff,,1,1,0,0,only 1 study has records for this trait
+tnfb,,1,1,0,0,only 1 study has records for this trait
+trs,,1,1,0,0,only 1 study has records for this trait
+fb1,,1,1,0,0,only 1 study has records for this trait
+ln,,1,1,0,0,only 1 study has records for this trait
+ffbh,,1,1,0,0,only 1 study has records for this trait
+ge,,1,1,0,0,only 1 study has records for this trait
+92070822,,1,1,0,0,only 1 study has records for this trait
+ftlh,,1,1,1,0,only 1 study has records for this trait
+d2,,1,1,1,0,only 1 study has records for this trait
+sla,,1,1,0,0,only 1 study has records for this trait
+ttr,,1,1,0,0,only 1 study has records for this trait
+chr,,1,1,0,0,only 1 study has records for this trait
+2017/2019.1,,1,1,0,0,only 1 study has records for this trait
+lcw,,1,1,0,0,only 1 study has records for this trait
+lcwpb,,1,1,0,0,only 1 study has records for this trait
+twc,,1,1,0,0,only 1 study has records for this trait
+half,,1,1,1,0,only 1 study has records for this trait
