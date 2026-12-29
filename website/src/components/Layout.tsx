@@ -136,8 +136,9 @@ export default function Layout({ children }: { children: ReactNode }) {
         <button className="p-1 opacity-80 hover:opacity-100" onClick={() => setOpen(!open)} aria-label={open ? 'Hide menu' : 'Show menu'} aria-expanded={open}>
           {open ? <PanelLeftClose className="h-5 w-5" /> : <PanelLeftOpen className="h-5 w-5" />}
         </button>
-        <Link to="/" className="flex items-baseline gap-3">
-          <span className="font-serif text-[22px] tracking-tight">Cotton<span className="bar-accent">QTLome</span></span>
+        <Link to="/" className="flex items-center gap-3">
+          <img src={`${import.meta.env.BASE_URL}images/logos/cottonqtlome-logo.png`} alt="CottonQTLome" className="hidden h-11 w-auto shrink-0 rounded-md bg-white px-2 py-1 sm:block" />
+          <img src={`${import.meta.env.BASE_URL}images/logos/cottonqtlome-mark.png`} alt="CottonQTLome home" className="h-10 w-10 shrink-0 rounded-md bg-white p-0.5 sm:hidden" />
           <span className="hidden text-sm opacity-70 md:inline">QTL, GWAS loci and meta-QTL of <em>Gossypium</em></span>
         </Link>
         <span className="flex-1" />
