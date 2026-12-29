@@ -179,3 +179,17 @@ table { font-variant-numeric: tabular-nums; }
 }
 
 [data-theme='wheat'] .bar-accent, [data-theme='harvest'] .bar-accent { color: rgb(var(--accent)); }
+
+/* Home: the crop's own scene. */
+@media (min-width: 1024px) { .crop-hero { background: #22375c; } }
+@keyframes sway { from { transform: rotate(-.7deg); } to { transform: rotate(.7deg); } }
+.plant-sway { transform-origin: 390px 500px; animation: sway 5s ease-in-out infinite alternate; }
+.rice-sway { animation: sway 4s ease-in-out infinite alternate; }
+@keyframes ripple { from { transform: translateX(-14px); } to { transform: translateX(14px); } }
+.ripple { animation: ripple 4s ease-in-out infinite alternate; }
+.fibre { animation: ripple 6s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .plant-sway, .rice-sway, .ripple, .fibre { animation: none; } }
+
+/* Denim: indigo cloth, white fibre, one pink from the day-old flower. */
+[data-theme='denim'] { --n-50: 255 255 255; --n-100: 244 245 248; --n-200: 224 228 236; --n-300: 199 206 219; --n-400: 146 157 178; --n-500: 99 111 134; --n-600: 71 82 104; --n-700: 51 61 82; --n-800: 33 42 60; --n-900: 20 27 42;
+  --accent: 34 55 92; --accent-strong: 22 36 61; --accent-soft: 233 238 247; --page: 255 255 255; --on-accent: 255 255 255; --bar: 255 255 255; --bar-line: 224 228 236; --bar-ink: 20 27 42; --radius: 6px; --shadow: none; }

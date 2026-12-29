@@ -209,7 +209,7 @@ export default function Map({ mode = 'database' }: { mode?: 'database' | 'upload
               <label className="inline-flex items-center gap-2 text-sm">
                 <span className="font-semibold text-wheat-800 dark:text-wheat-100">Assembly</span>
                 <select
-                  className="input w-auto text-sm"
+                  className="input w-auto max-w-[60vw] text-sm"
                   value={viewAsm}
                   onChange={(e) => setViewAsm(e.target.value)}
                   aria-label="Assembly the map is drawn on"
@@ -247,7 +247,7 @@ export default function Map({ mode = 'database' }: { mode?: 'database' | 'upload
                 <label className="inline-flex items-center gap-2 text-sm">
                   <span className="font-medium">Colour</span>
                   <select
-                    className="input w-auto text-sm"
+                    className="input w-auto max-w-[60vw] text-sm"
                     value={effectiveColorMode}
                     onChange={(e) => setUserColorMode(e.target.value as UserColorMode)}
                     disabled={!userHasTraits}
@@ -300,7 +300,7 @@ export default function Map({ mode = 'database' }: { mode?: 'database' | 'upload
                   </>
                 )}
                 <select
-                  className="input w-auto text-sm"
+                  className="input w-auto max-w-[60vw] text-sm"
                   value={track}
                   onChange={(e) => setTrack(e.target.value as typeof track)}
                   aria-label="Region track content"

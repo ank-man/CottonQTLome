@@ -1,185 +1,88 @@
-import { ReactNode, useEffect, useState } from 'react'
-import { NavLink, Link, useLocation } from 'react-router-dom'
+import { FormEvent, ReactNode, useEffect, useState } from 'react'
+import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom'
+import { Menu, Search, X } from 'lucide-react'
 import { ExpressionHeatmapHost } from './ExpressionHeatmap'
 import { LocusDialogHost } from './LocusCard'
 import Consortium from './Consortium'
-import { Activity,
-  BarChart3, BookOpen, Crosshair, Database, Dna, Flame, Flower2, GitBranch, GraduationCap, HelpCircle, Home, Info,
-  Layers, Lightbulb, Link2, Download, Mail, Map as MapIcon, Network, PanelLeftClose, PanelLeftOpen, Quote, Radar, Route, Search, Upload, Spline, Boxes } from 'lucide-react'
 
-type Item = { to: string; label: string; icon: typeof Home; end?: boolean }
+const BASE = import.meta.env.BASE_URL
 
-// Every destination lives in the sidebar, grouped the way the resource is used.
-const SECTIONS: { title: string; items: Item[] }[] = [
-  { title: 'Explore', items: [
-    { to: '/', label: 'Overview', icon: Home, end: true },
-    { to: '/search', label: 'Advanced search', icon: Search },
-    { to: '/genes', label: 'Genes & intervals', icon: Dna },
-    { to: '/data', label: 'All data tables', icon: Database, end: true },
-    { to: '/downloads', label: 'Downloads', icon: Download },
-  ] },
-  { title: 'QTLome', items: [
-    { to: '/data/qtl', label: 'QTL', icon: Database },
-    { to: '/data/gwas', label: 'GWAS loci', icon: Radar },
-    { to: '/manhattan', label: 'Manhattan plot', icon: Activity },
-    { to: '/data/metaqtl', label: 'Meta-QTL', icon: GitBranch },
-    { to: '/data/epistatic', label: 'Epistatic QTL', icon: Network },
-    { to: '/data/multi-trait', label: 'Multi-trait QTL', icon: Layers },
-    { to: '/data/cloned-genes', label: 'Cloned genes', icon: Flower2 },
-    { to: '/data/qualitative', label: 'Qualitative loci', icon: Dna },
-    { to: '/markers', label: 'Markers & primers', icon: Crosshair },
-  ] },
-  { title: 'Maps', items: [
-    { to: '/map', label: 'Genome map', icon: MapIcon },
-    { to: '/linkage-maps', label: 'Linkage maps', icon: Route },
-  ] },
-  { title: 'Plot your data', items: [
-    { to: '/plot/genome', label: 'QTL & GWAS on a genome', icon: Upload },
-    { to: '/plot/linkage-map', label: 'Linkage map & QTL (cM)', icon: Spline },
-  ] },
-  { title: 'Analysis', items: [
-    { to: '/hotspots', label: 'Hotspots', icon: Flame },
-    { to: '/pangenome', label: 'Pangenome', icon: Boxes },
-    { to: '/synteny', label: 'Synteny', icon: Boxes },
-    { to: '/pedigree', label: 'Pedigree', icon: Boxes },
-    { to: '/insights', label: 'Insights', icon: Lightbulb },
-    { to: '/statistics', label: 'Statistics', icon: BarChart3 },
-    { to: '/literature', label: 'Literature', icon: BookOpen },
-  ] },
-  { title: 'About', items: [
-    { to: '/about', label: 'About & sources', icon: Info },
-    { to: '/faq', label: 'FAQ & methods', icon: HelpCircle },
-    { to: '/tutorial', label: 'Tutorial', icon: GraduationCap },
-    { to: '/credits', label: 'How to cite', icon: Quote },
-    { to: '/links', label: 'Related resources', icon: Link2 },
-    { to: '/contact', label: 'Contact', icon: Mail },
-  ] },
+// Sections as tabs; every page of the open section stands in the row under them.
+const NAV: { title: string; items: [string, string][] }[] = [
+  { title: "Explore", items: [["/search", "Advanced search"], ["/genes", "Genes & intervals"], ["/data", "All data tables"], ["/downloads", "Downloads"]] },
+  { title: "QTLome", items: [["/data/qtl", "QTL"], ["/data/gwas", "GWAS loci"], ["/manhattan", "Manhattan plot"], ["/data/metaqtl", "Meta-QTL"], ["/data/epistatic", "Epistatic QTL"], ["/data/multi-trait", "Multi-trait QTL"], ["/data/cloned-genes", "Cloned genes"], ["/data/qualitative", "Qualitative loci"], ["/markers", "Markers & primers"]] },
+  { title: "Maps", items: [["/map", "Genome map"], ["/linkage-maps", "Linkage maps"]] },
+  { title: "Plot your data", items: [["/plot/genome", "QTL & GWAS on a genome"], ["/plot/linkage-map", "Linkage map & QTL (cM)"]] },
+  { title: "Analysis", items: [["/hotspots", "Hotspots"], ["/pangenome", "Pangenome"], ["/synteny", "Synteny"], ["/pedigree", "Pedigree"], ["/insights", "Insights"], ["/statistics", "Statistics"], ["/literature", "Literature"]] },
+  { title: "About", items: [["/about", "About & sources"], ["/faq", "FAQ & methods"], ["/tutorial", "Tutorial"], ["/credits", "How to cite"], ["/links", "Related resources"], ["/contact", "Contact"]] },
 ]
+const sectionOf = (path: string) => Math.max(0, NAV.findIndex((g) => g.items.some(([to]) => path === to || path.startsWith(to + '/'))))
 
-function SideNav() {
+function TopSearch({ onDone }: { onDone?: () => void }) {
+  const [q, setQ] = useState('')
+  const navigate = useNavigate()
+  const go = (e: FormEvent) => { e.preventDefault(); navigate(q.trim() ? `/search?q=${encodeURIComponent(q.trim())}` : '/search'); setQ(''); onDone?.() }
   return (
-    <nav className="h-full overflow-y-auto px-5 py-6">
-      {SECTIONS.map((s) => (
-        <div key={s.title} className="mb-6">
-          <div className="mb-1 px-1 text-xs font-semibold uppercase tracking-wider text-wheat-500">{s.title}</div>
-          {s.items.map(({ to, label, end }) => (
-            <NavLink
-              key={to}
-              to={to}
-              end={end}
-              style={{ borderRadius: 'calc(var(--radius) - 2px)' }}
-              className={({ isActive }) =>
-                `-mx-2 block px-3 py-1.5 text-[15px] leading-snug transition ${
-                  isActive ? 'bg-accent-soft font-semibold text-accent' : 'text-wheat-700 hover:bg-wheat-100 hover:text-wheat-900'
-                }`
-              }
-            >
-              {label}
-            </NavLink>
-          ))}
-        </div>
-      ))}
-      <a href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer"
-        className="-mx-2 mt-2 block rounded-xl border border-green-200 bg-gradient-to-br from-green-50 to-white p-3 text-xs text-wheat-700 transition hover:border-green-400"
-        title="Plant Genome Duplication Database 2.0">
-        <span className="text-[10px] font-semibold uppercase tracking-wider text-green-700">Companion resource</span>
-        <img src={`${import.meta.env.BASE_URL}images/logos/pgdd.png`} alt="PGDD 2.0" className="my-1.5 h-9 w-auto" />
-        Synteny and gene duplication for cotton and 2,300+ plant genomes. Every gene here links to it.
-      </a>
-    </nav>
-  )
-}
-
-const THEMES: [string, string, string][] = [
-  ['wheat', 'WheatQTLdb', '#15803d'],
-  ['harvest', 'Harvest', '#cc9d3f'],
-  ['cotton', 'Cotton', '#1f4d3a'],
-  ['ocean', 'Ocean', '#0f5b6e'],
-  ['indigo', 'Indigo', '#3730a3'],
-  ['neon', 'Neon (dark)', '#0b1220'],
-]
-
-function ThemePicker() {
-  const [theme, setTheme] = useState(() => localStorage.getItem('cq-theme-v2') || 'wheat')
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme
-    localStorage.setItem('cq-theme-v2', theme)
-    window.dispatchEvent(new Event('cq-theme'))
-  }, [theme])
-  return (
-    <div className="flex items-center gap-1.5" role="radiogroup" aria-label="Colour theme">
-      {THEMES.map(([id, label, color]) => (
-        <button
-          key={id}
-          role="radio"
-          aria-checked={theme === id}
-          title={`${label} theme`}
-          onClick={() => setTheme(id)}
-          className="h-5 w-5 rounded-full transition"
-          style={{ background: color, boxShadow: theme === id ? '0 0 0 2px rgb(var(--bar)), 0 0 0 4px rgb(var(--bar-ink))' : '0 0 0 1px rgb(var(--bar-ink) / 0.25)' }}
-        />
-      ))}
-    </div>
+    <form onSubmit={go} className="flex h-11 w-full max-w-sm items-center gap-2 rounded-md border border-wheat-300 bg-white px-3 text-wheat-900 focus-within:border-green-600">
+      <Search className="h-5 w-5 flex-shrink-0 text-wheat-500" />
+      <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Trait, gene, marker" aria-label="Quick search" className="min-w-0 flex-1 bg-transparent outline-none placeholder:text-wheat-500" />
+    </form>
   )
 }
 
 export default function Layout({ children }: { children: ReactNode }) {
-  // open by default on screens wide enough to hold it beside the content
-  const [open, setOpen] = useState(() => (typeof window === 'undefined' ? true : window.innerWidth >= 768))
-  const location = useLocation()
-  // on small screens the sidebar is an overlay: close it after choosing a page
-  useEffect(() => { if (window.innerWidth < 768) setOpen(false) }, [location.pathname])
+  const path = useLocation().pathname
+  const [open, setOpen] = useState(false)
+  const [sec, setSec] = useState(sectionOf(path))
+  useEffect(() => { window.scrollTo(0, 0); setOpen(false); setSec(sectionOf(path)) }, [path])
 
   return (
-    <div className="min-h-screen bg-page">
-      <header className="site-bar fixed inset-x-0 top-0 z-40 flex h-14 items-center gap-4 px-4 sm:px-5" style={{ background: 'rgb(var(--bar))', borderBottom: '1px solid rgb(var(--bar-line))', color: 'rgb(var(--bar-ink))' }}>
-        <button className="p-1 opacity-80 hover:opacity-100" onClick={() => setOpen(!open)} aria-label={open ? 'Hide menu' : 'Show menu'} aria-expanded={open}>
-          {open ? <PanelLeftClose className="h-5 w-5" /> : <PanelLeftOpen className="h-5 w-5" />}
-        </button>
-        <Link to="/" className="flex items-center gap-3">
-          <img src={`${import.meta.env.BASE_URL}images/logos/cottonqtlome-logo.png`} alt="CottonQTLome" className="hidden h-11 w-auto shrink-0 rounded-md bg-white px-2 py-1 sm:block" />
-          <img src={`${import.meta.env.BASE_URL}images/logos/cottonqtlome-mark.png`} alt="CottonQTLome home" className="h-10 w-10 shrink-0 rounded-md bg-white p-0.5 sm:hidden" />
-          <span className="hidden text-sm opacity-70 md:inline">QTL, GWAS loci and meta-QTL of <em>Gossypium</em></span>
-        </Link>
-        <span className="flex-1" />
-        <ThemePicker />
-        <span className="mx-1 hidden h-5 w-px sm:block" style={{ background: 'rgb(var(--bar-ink) / 0.2)' }} />
-        <Link to="/search" className="text-sm underline-offset-4 hover:underline">Search</Link>
-        <Link to="/data" className="hidden text-sm underline-offset-4 hover:underline sm:inline">Data</Link>
-        <Link to="/about" className="hidden text-sm underline-offset-4 hover:underline sm:inline">About</Link>
-        <a href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer" className="hidden items-center gap-1 rounded-full border border-green-300 bg-green-50 px-2.5 py-0.5 text-xs font-semibold text-green-800 hover:bg-green-100 md:inline-flex" title="Plant Genome Duplication Database 2.0: synteny and gene duplication">PGDD 2.0 ↗</a>
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-30 bg-white">
+        <div className="flex h-16 items-center gap-3 px-4 sm:gap-6 lg:h-[72px] lg:px-12">
+          <Link to="/" aria-label="CottonQTLome home" className="flex-shrink-0"><img src={`${BASE}images/logos/cottonqtlome-logo.png`} alt="CottonQTLome" className="h-11 w-auto object-contain lg:h-[52px]" /></Link>
+          <div className="hidden flex-1 justify-center md:flex">{path !== '/' && <TopSearch />}</div>
+          
+          <a href="https://chibba.agtec.uga.edu/PlantQTLdb" target="_blank" rel="noopener" className="hidden items-center gap-2 text-sm hover:underline xl:flex">
+            <img src={`${BASE}images/logos/plantqtldb-mark.png`} alt="" className="h-7 w-auto" /><span>Part of <b>PlantQTLdb</b></span>
+          </a>
+          <button className="ml-auto grid h-11 w-11 flex-shrink-0 place-items-center md:ml-0 lg:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menu">{open ? <X className="h-7 w-7" /> : <Menu className="h-7 w-7" />}</button>
+        </div>
+        <nav aria-label="Main" className="hidden lg:block">
+          <div className="flex h-12 items-center gap-7 border-t border-wheat-200 bg-white px-12" role="tablist" aria-label="Sections">
+            {NAV.map((g, i) => (
+              <button key={g.title} role="tab" aria-selected={i === sec} onClick={() => setSec(i)} onMouseEnter={() => setSec(i)}
+                className={`h-full font-serif text-lg ${i === sec ? 'text-[#22375c] underline decoration-[#b2426a] decoration-[3px] underline-offset-[10px]' : 'text-wheat-700 hover:text-wheat-900'}`}>{g.title}</button>
+            ))}
+          </div>
+          <div className="flex min-h-[46px] flex-wrap items-center gap-x-5 bg-[#22375c] px-12" onMouseLeave={() => setSec(sectionOf(path))}>
+            {NAV[sec].items.map(([to, label]) => (
+              <NavLink key={to} to={to} end={to === '/data'} className={({ isActive }) => `text-[15px] font-medium rounded-sm px-2.5 py-0.5 ${isActive ? 'bg-white text-[#22375c]' : 'text-white/90 hover:text-white hover:underline underline-offset-4'}`}>{label}</NavLink>
+            ))}
+          </div>
+        </nav>
+        {open && (
+          <nav aria-label="Menu" className="absolute inset-x-0 top-full h-[calc(100vh-4rem)] overflow-y-auto bg-white px-5 pb-10 pt-3 text-wheat-900 lg:hidden">
+            <TopSearch onDone={() => setOpen(false)} />
+            {NAV.map((g) => (
+              <section key={g.title} className="mt-6"><h2 className="border-b-2 border-wheat-900 pb-1 font-serif text-xl font-bold">{g.title}</h2>
+                <ul className="grid grid-cols-2 gap-x-5">{g.items.map(([to, label]) => <li key={to}><Link to={to} onClick={() => setOpen(false)} className="flex min-h-[46px] items-center border-b border-wheat-200 py-1">{label}</Link></li>)}</ul></section>
+            ))}
+          </nav>
+        )}
       </header>
 
-      {/* sidebar: beside the content from 768 px, an overlay below that */}
-      <aside
-        className={`fixed bottom-0 left-0 top-14 z-30 w-64 border-r border-wheat-200 bg-wheat-50 ${
-          open ? 'translate-x-0' : '-translate-x-full'
-        }`}
-      >
-        <SideNav />
-      </aside>
-      {open && <div className="fixed inset-0 top-14 z-20 bg-black/30 md:hidden" onClick={() => setOpen(false)} />}
-
-      <div className={`flex min-h-screen flex-col pt-14 ${open ? 'md:pl-64' : ''}`}>
-        <main className="w-full flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-10">{children}</main>
-        <ExpressionHeatmapHost />
-        <Consortium />
-        <footer className="border-t border-wheat-200 bg-wheat-50">
-          <div className="flex w-full flex-wrap items-center justify-between gap-3 px-4 py-5 text-xs text-wheat-600 sm:px-6 lg:px-10">
-            <span>© {new Date().getFullYear()} CottonQTLome · developed by the Peng Chee Lab, Cotton Molecular Biology Laboratory, University of Georgia</span>
-            <span className="flex flex-wrap gap-4">
-              <Link className="hover:underline" to="/faq">Methods and limits</Link>
-              <Link className="hover:underline" to="/credits">How to cite</Link>
-              <Link className="hover:underline" to="/contact">Contact</Link>
-              <a className="hover:underline" href="mailto:Ankush.Sharma@uga.edu">Webmaster: Ankush Sharma</a>
-              <a className="inline-flex items-center gap-1.5 hover:underline" href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer" title="Plant Genome Duplication Database 2.0: synteny and gene duplication">
-                <img src={`${import.meta.env.BASE_URL}images/logos/pgdd.png`} alt="" className="h-4 w-auto" />Companion: PGDD 2.0
-              </a>
-            </span>
-          </div>
-        </footer>
+      <div className="flex flex-col overflow-x-clip">
+          <main className="w-full min-w-0 flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-8 2xl:px-14">{children}</main>
+          <Consortium />
+          <footer className="bg-[#16243d] px-4 py-10 text-sm text-white/85 sm:px-6 lg:px-12">
+            <div className="flex flex-wrap items-center justify-between gap-6">
+              <span>© {new Date().getFullYear()} CottonQTLome. Developed by the Peng Chee Lab, Cotton Molecular Biology Laboratory, University of Georgia</span>
+              <span className="flex flex-wrap gap-5"><Link className="hover:underline" to="/faq">Methods and limits</Link><Link className="hover:underline" to="/credits">How to cite</Link><Link className="hover:underline" to="/contact">Contact</Link><a className="hover:underline" href="mailto:Ankush.Sharma@uga.edu">Webmaster: Ankush Sharma</a><a className="hover:underline" href="https://chibba.agtec.uga.edu" target="_blank" rel="noreferrer">PGDD 2.0</a></span>
+            </div>
+          </footer>
       </div>
-      <LocusDialogHost />
+      <ExpressionHeatmapHost /> <LocusDialogHost />
     </div>
   )
 }

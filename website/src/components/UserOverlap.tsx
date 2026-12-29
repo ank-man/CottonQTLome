@@ -99,7 +99,7 @@ export default function UserOverlap({ items, valueLabel, mqtl, hotspots, loci, f
         <div className="flex flex-wrap items-center gap-3 text-sm">
           <label className="inline-flex items-center gap-2">
             <span className="text-wheat-700 dark:text-wheat-300">Flank</span>
-            <select className="input w-auto text-sm" value={flankMb} onChange={(e) => setFlankMb(Number(e.target.value))}>
+            <select className="input w-auto max-w-[60vw] text-sm" value={flankMb} onChange={(e) => setFlankMb(Number(e.target.value))}>
               {FLANKS.map((f) => <option key={f} value={f}>± {f} Mb</option>)}
             </select>
           </label>

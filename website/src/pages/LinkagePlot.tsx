@@ -254,7 +254,7 @@ export default function LinkagePlot() {
               </label>
               <label className="inline-flex items-center gap-2 text-sm">
                 Colour
-                <select className="input w-auto text-sm" value={hasTraits ? colorMode : 'single'} disabled={!hasTraits} onChange={(e) => setColorMode(e.target.value as 'trait' | 'single')}>
+                <select className="input w-auto max-w-[60vw] text-sm" value={hasTraits ? colorMode : 'single'} disabled={!hasTraits} onChange={(e) => setColorMode(e.target.value as 'trait' | 'single')}>
                   <option value="trait">by trait category</option>
                   <option value="single">one colour</option>
                 </select>

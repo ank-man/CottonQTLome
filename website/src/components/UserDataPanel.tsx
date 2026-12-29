@@ -298,7 +298,7 @@ export default function UserDataPanel({ onChange, assemblies = [], assembly, onA
               {table.sheets && table.sheets.length > 1 && source && (
                 <label className="flex items-center gap-2 text-sm">
                   <span className="font-medium text-wheat-700 dark:text-wheat-300">Sheet</span>
-                  <select className="input w-auto text-sm" value={table.sheet} onChange={(e) => handleFile(source, e.target.value)}>
+                  <select className="input w-auto max-w-[60vw] text-sm" value={table.sheet} onChange={(e) => handleFile(source, e.target.value)}>
                     {table.sheets.map((s) => <option key={s}>{s}</option>)}
                   </select>
                 </label>

@@ -1,10 +1,24 @@
 import { useState } from 'react'
 import { PgddPromo } from '../components/Pgdd'
 import { Link, useNavigate } from 'react-router-dom'
-import MiniIdeogram from '../components/MiniIdeogram'
+import { Search } from 'lucide-react'
+import CottonBranch from '../components/CottonBranch'
+import ChromosomeFigure from '../components/ChromosomeFigure'
+import { SceneLabel } from '../components/CropScene'
 import { useJSON } from '../lib/useJSON'
 import { Summary } from '../lib/types'
 import { TRAIT_CATEGORIES, TRAIT_COLORS } from '../lib/map'
+
+const SCENE: SceneLabel[] = [
+  { part: 'flower', name: 'Flowering and maturity', traits: ['Phenology'], x: 1, y: 5, light: true },
+  { part: 'fibre', name: 'Fibre length, strength, micronaire', traits: ['Fiber quality'], x: 99, y: 5, side: 'right', light: true },
+  { part: 'stem', name: 'Plant architecture', traits: ['Plant architecture'], x: 1, y: 22, light: true },
+  { part: 'boll', name: 'Bolls, lint and yield', traits: ['Yield'], x: 99, y: 19, side: 'right', light: true },
+  { part: 'leaf', name: 'Leaf shape and gossypol glands', traits: ['Morphology'], x: 1, y: 38, light: true },
+  { part: 'seed', name: 'Seed oil and protein', traits: ['Seed quality'], x: 88, y: 77, side: 'right', light: true },
+  { part: 'leaf', name: 'Wilts, nematodes and insects', traits: ['Biotic stress'], x: 1, y: 74, light: true },
+  { part: 'leaf', name: 'Drought, heat and salt', traits: ['Abiotic stress'], x: 24, y: 86, light: true },
+]
 
 export default function Home() {
   const { data } = useJSON<Summary>('summary.json')
@@ -27,69 +41,41 @@ export default function Home() {
   const cats = TRAIT_CATEGORIES.filter((t) => !data || data.by_category[t].qtl + data.by_category[t].gwas_loci > 0)
   const maxCat = Math.max(1, ...cats.map((t) => (data ? data.by_category[t].qtl + data.by_category[t].gwas_loci : 1)))
 
+  const sceneCounts = Object.fromEntries(TRAIT_CATEGORIES.map((t) => [t, data ? data.by_category[t].qtl + data.by_category[t].gwas_loci : 0]))
+  const below = (<><dl className="grid grid-cols-2 gap-x-6 gap-y-4 xl:grid-cols-[repeat(4,auto)]">
+        {([['QTL', c?.qtl, '/data/qtl'], ['GWAS loci', c?.gwas_loci, '/data/gwas'], ['Meta-QTL', c?.mqtl, '/data/metaqtl'], ['Hotspots', c?.hotspots, '/hotspots']] as [string, number | undefined, string][]).map(([l, v, to]) => (
+          <Link key={l} to={to} className="group"><dd className="font-serif text-3xl font-bold tabular-nums">{n(v as number)}</dd><dt className="text-[15px] opacity-85 group-hover:underline">{l}</dt></Link>
+        ))}
+      </dl>
+      <p className="flex flex-wrap items-center gap-x-4 text-[15px]"><span className="opacity-80">Try</span>
+        {['fiber strength', 'verticillium', 'lint percentage', 'drought', 'NAU1085'].map((t) => <button key={t} onClick={() => navigate(`/search?q=${encodeURIComponent(t)}`)} className="py-1.5 underline decoration-current/40 underline-offset-4 hover:decoration-current">{t}</button>)}
+      </p></>)
+
   return (
-    <div className="space-y-8">
-      {/* hero in the manner of WheatQTLdb V3.0: centred title, embedded search, quick terms */}
-      <section className="panel relative overflow-hidden px-5 py-12 sm:px-10 sm:py-16">
-        <img src={`${import.meta.env.BASE_URL}images/cotton-field-floyd-county-ga.jpg`} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        {/* veil in the theme's surface colour keeps the text readable in every theme */}
-        <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgb(var(--n-50) / 0.90) 0%, rgb(var(--n-50) / 0.82) 60%, rgb(var(--n-50) / 0.70) 100%)' }} />
-        <a
-          href="https://commons.wikimedia.org/wiki/File:Cotton_field,_Floyd_County,_GA,_US.jpg"
-          target="_blank" rel="noreferrer"
-          className="absolute bottom-2 right-3 z-10 rounded bg-wheat-50/80 px-2 py-0.5 text-[11px] text-wheat-700 hover:underline"
-        >
-          Photo: cotton field, Floyd County, Georgia · Bubba73 · CC BY-SA 4.0
-        </a>
-        <div className="relative mx-auto flex max-w-4xl flex-col items-center text-center">
-          <span className="badge animate-fade-up !rounded-full !px-3 !py-1">
-            <span className="mr-1.5 inline-flex h-2 w-2 rounded-full bg-accent" />
-            {data ? `Release ${data.built}` : 'Release'} · the QTLome of <em className="ml-1">Gossypium</em>
-          </span>
-          <h1 className="mt-5 font-serif text-4xl leading-tight text-wheat-900 animate-fade-up sm:text-6xl">
-            Cotton<span className="text-accent">QTLome</span>
-          </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-wheat-800 animate-fade-up" style={{ animationDelay: '.06s' }}>
-            An open atlas of published <strong>QTL</strong>, <strong>GWAS loci</strong>, <strong>meta-QTL</strong> and{' '}
-            <strong>epistatic QTL</strong> in cotton, integrated from CottonGen, GWAS Atlas, CottonMD, CottonGVD and{' '}
-            {n(c?.papers_indexed)} papers.
-          </p>
-          <form
-            onSubmit={(e) => { e.preventDefault(); navigate(q.trim() ? `/search?q=${encodeURIComponent(q.trim())}` : '/search') }}
-            className="mt-8 flex w-full max-w-2xl items-center gap-2 border border-wheat-200 bg-wheat-50 p-2 shadow-lg animate-fade-up"
-            style={{ borderRadius: 'calc(var(--radius) + 4px)', animationDelay: '.12s' }}
-          >
-            <input
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder="Search QTL, trait, marker, gene, reference…"
-              className="flex-1 bg-transparent px-3 py-2 text-base text-wheat-900 outline-none placeholder:text-wheat-500"
-              aria-label="Search CottonQTLome"
-            />
-            <button type="submit" className="btn-primary">Search</button>
-          </form>
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs text-wheat-700 animate-fade-up" style={{ animationDelay: '.18s' }}>
-            <span>Try:</span>
-            {['fiber strength', 'verticillium', 'lint percentage', 'drought', 'NAU1085'].map((t) => (
-              <button key={t} onClick={() => navigate(`/search?q=${encodeURIComponent(t)}`)}
-                className="rounded-full border border-wheat-300 bg-wheat-50 px-3 py-1 transition hover:border-accent hover:text-accent">
-                {t}
-              </button>
-            ))}
+    <div className="-mx-4 -mt-6 sm:-mx-6 sm:-mt-8 lg:-mx-10 2xl:-mx-14">
+      <section className="crop-hero">
+        <div className="mx-auto grid max-w-[1600px] lg:grid-cols-[minmax(0,1fr)_minmax(0,800px)]">
+          <div className="bg-[#22375c] text-white px-5 pb-8 pt-10 sm:px-8 lg:bg-transparent lg:px-12 lg:py-0 " >
+            <div className="flex flex-col justify-center lg:h-[470px]">
+              <h1 className="font-serif text-4xl font-bold leading-[1.06] text-white sm:text-5xl xl:text-[3.7rem]">Cotton loci, boll by boll</h1>
+              <p className="mt-4 max-w-xl text-lg text-white/90">{`${n(c ? c.qtl + c.gwas_loci : undefined)} published QTL and GWAS loci from ${n(c?.studies_with_data)} studies. Pick a part of the branch, or search.`}</p>
+              <form onSubmit={(e) => { e.preventDefault(); navigate(q.trim() ? `/search?q=${encodeURIComponent(q.trim())}` : '/search') }} className="mt-6 flex max-w-xl overflow-hidden rounded-md bg-white shadow-[0_2px_0_rgba(0,0,0,.25)]">
+                <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Trait, gene, marker or region" aria-label="Search CottonQTLome" className="h-14 min-w-0 flex-1 bg-transparent px-4 text-lg text-wheat-900 outline-none" />
+                <button type="submit" className="flex w-16 items-center justify-center bg-[#b2426a] text-white" aria-label="Search"><Search className="h-6 w-6" /></button>
+              </form>
+            </div>
+            <div className="hidden flex-col justify-center gap-4 text-white lg:flex lg:h-[250px]">{below}</div>
           </div>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-2 animate-fade-up" style={{ animationDelay: '.24s' }}>
-            <Link to="/data" className="btn-primary">Browse data</Link>
-            <Link to="/map" className="btn">Genome map</Link>
-            <Link to="/hotspots" className="btn">Hotspots</Link>
-            <Link to="/linkage-maps" className="btn">Linkage maps</Link>
-          </div>
-          {data && <p className="mt-5 text-sm font-medium text-wheat-800">{n(c?.loci)} loci · {c!.studies_with_data} studies · {c!.traits} named traits</p>}
-          <p className="mt-3 rounded-full border border-wheat-200 bg-wheat-50/90 px-4 py-1.5 text-sm font-medium text-wheat-900">
-            Developed by the Peng Chee Lab · Cotton Molecular Biology Laboratory · University of Georgia
-          </p>
+          <CottonBranch counts={sceneCounts} labels={SCENE} />
+          <div className="space-y-6 bg-[#16243d] px-5 pb-10 pt-4 text-white sm:px-8 lg:hidden">{below}</div>
         </div>
       </section>
-
+      <div className="mx-auto max-w-[1600px] space-y-14 px-4 py-12 sm:px-8 lg:px-12">
+      <section>
+        <h2 className="font-serif text-3xl font-bold text-wheat-900">Thirteen chromosome pairs, A against D</h2>
+        <p className="mb-6 mt-2 max-w-3xl text-lg text-wheat-600">Upland cotton carries two subgenomes. Each thread is as long as the number of independent studies that mapped a trait to that stretch; the most studied are pink. Select one to open that chromosome.</p>
+        <ChromosomeFigure kind="thread" region={false} pairs={Array.from({ length: 13 }, (_, i) => { const x = String(i + 1).padStart(2, '0'); return [`A${x}`, `D${x}`] as [string, string] })} />
+      </section>
       {/* contents: one ruled strip across the page */}
       <section className="panel grid grid-cols-2 overflow-hidden sm:grid-cols-4 2xl:grid-cols-8">
         {contents.map(([label, value, to, note]) => (
@@ -165,6 +151,7 @@ export default function Home() {
         and have not been reviewed by a person; use them to find the paper, then confirm the values there.{' '}
         <Link className="underline" to="/faq">Methods and limits</Link>.
       </section>
+      </div>
     </div>
   )
 }
