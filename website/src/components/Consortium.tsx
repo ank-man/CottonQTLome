@@ -6,6 +6,8 @@ const MEMBERS: [string, string][] = [
   ['Rice', 'https://ank-man.github.io/RiceQTLdb/'],
   ['Maize', 'https://ramandeepkaur0303.github.io/MaizeQTLdb/'],
   ['Peanut', 'https://gautamsaripalli.github.io/PeanutQTLdb/'],
+  ['Sorghum', 'https://chibba.agtec.uga.edu/PlantQTLdb/sorghum/'],
+  ['Barley', 'https://chibba.agtec.uga.edu/PlantQTLdb/barley/'],
 ]
 
 /** States that this database belongs to the PlantQTLdb consortium, with links to the other members. */

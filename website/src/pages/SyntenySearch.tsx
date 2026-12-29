@@ -18,11 +18,11 @@ import { openLocus } from '../components/LocusCard'
 
 /** Gossypium and outgroup genomes in PGDD 2.0 with collinearity to upland cotton (Goshi). */
 const GENOMES: [string, string, string][] = [
-  ['Gosra', 'G. raimondii (D5, the Dt donor relative)', 'Grai_01G000010.1'],
-  ['Gosar', 'G. arboreum (A2, the At donor relative)', 'Garb_01G000010.1'],
-  ['Gosba', 'G. barbadense (Pima, AD2)', 'Gobar.1Z000100.1'],
-  ['Gosda', 'G. darwinii (AD5)', 'Godar.A01G002600.1'],
-  ['Goshe', 'G. herbaceum (A1)', ''],
+  ['Gosra', 'G. raimondii (D5, the Dt donor relative)', 'Grai_11G026640.1'],
+  ['Gosar', 'G. arboreum (A2, the At donor relative)', 'Garb_11G013080.1'],
+  ['Gosba', 'G. barbadense (Pima, AD2)', 'Gobar.A11G126400.1'],
+  ['Gosda', 'G. darwinii (AD5)', 'Godar.A11G135200.1'],
+  ['Goshe', 'G. herbaceum (A1)', 'Gheraf_11G013630'],
   ['Tcac', 'Cacao (Theobroma cacao)', 'TCM_000001'],
 ]
 
@@ -75,7 +75,7 @@ export default function SyntenySearch() {
     try {
       let blocks: Block[] | null = null
       for (const id of [`${c}_${g}`, `${c}_${g}.1`, `${c}_${g}.2`]) {
-        const r = await fetch(`${PGDD}/api/locus/blocks?gene=${encodeURIComponent(id)}&per_page=200`)
+        const r = await fetch(`${PGDD}/api/locus/blocks?gene=${encodeURIComponent(id)}&all=1`)
           .then((x) => x.json()).catch(() => null)
         if (r?.blocks?.length) { blocks = r.blocks as Block[]; setAsked(id); break }
       }
