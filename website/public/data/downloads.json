@@ -5,27 +5,27 @@
    "title": "Linkage QTL",
    "path": "qtl.csv",
    "description": "De-duplicated linkage-mapping QTL with trait, population, position, LOD, PVE, markers and source.",
-   "rows": 59604,
-   "columns": 27,
-   "bytes": 13537886
+   "rows": 59416,
+   "columns": 30,
+   "bytes": 13839973
   },
   {
    "group": "Trait loci",
    "title": "GWAS loci",
    "path": "gwas.csv",
    "description": "GWAS associations grouped into loci (one row per locus), with lead SNP and strongest P.",
-   "rows": 25382,
+   "rows": 25385,
    "columns": 28,
-   "bytes": 6911306
+   "bytes": 6912541
   },
   {
    "group": "Trait loci",
    "title": "GWAS associations (all)",
    "path": "downloads/gwas_associations.csv.gz",
    "description": "Every de-duplicated GWAS association (SNP\u2013trait), with position, P, PVE, candidate genes and source.",
-   "rows": 151777,
+   "rows": 151780,
    "columns": 24,
-   "bytes": 3992702
+   "bytes": 3993080
   },
   {
    "group": "Trait loci",
@@ -68,9 +68,9 @@
    "title": "Cloned and validated genes",
    "path": "cloned_genes.csv",
    "description": "Genes behind mapped loci (map-based cloning, fine mapping, QTL, GWAS) with validation method, trait, chromosome and paper.",
-   "rows": 207,
+   "rows": 194,
    "columns": 18,
-   "bytes": 79225
+   "bytes": 74589
   },
   {
    "group": "Trait loci",
@@ -86,18 +86,18 @@
    "title": "QTL and GWAS on every assembly",
    "path": "downloads/qtl_gwas_all_assemblies.csv.gz",
    "description": "Each placed QTL and GWAS locus with its position converted to every supported genome assembly.",
-   "rows": 41959,
+   "rows": 43046,
    "columns": 33,
-   "bytes": 2960200
+   "bytes": 3017128
   },
   {
    "group": "Trait loci",
    "title": "All loci on TM-1 UTX v2.1",
    "path": "downloads/records_on_utx_v2_1.csv.gz",
    "description": "Position of every placed record on the common reference, and how it was converted.",
-   "rows": 167112,
+   "rows": 168199,
    "columns": 8,
-   "bytes": 1877142
+   "bytes": 1891141
   },
   {
    "group": "Meta-QTL and hotspots",
@@ -106,7 +106,7 @@
    "description": "Meta-QTL on TM-1 UTX v2.1 (Mb) for each trait: position, 95% CI, studies, evidence, candidate genes, hotspot.",
    "rows": 4800,
    "columns": 29,
-   "bytes": 1273314
+   "bytes": 1273374
   },
   {
    "group": "Meta-QTL and hotspots",
@@ -158,9 +158,9 @@
    "title": "Published meta-QTL",
    "path": "metaqtl.csv",
    "description": "Rows from the tables of published cotton meta-analyses (their own consensus maps, cM).",
-   "rows": 5601,
+   "rows": 5577,
    "columns": 18,
-   "bytes": 1035583
+   "bytes": 1037261
   },
   {
    "group": "Meta-QTL and hotspots",
@@ -169,16 +169,16 @@
    "description": "Physical meta-QTL of different traits sharing one core interval on UTX v2.1 (CI <= 5 Mb).",
    "rows": 861,
    "columns": 17,
-   "bytes": 273986
+   "bytes": 274010
   },
   {
    "group": "Meta-QTL and hotspots",
    "title": "Hotspots",
    "path": "hotspots.csv",
    "description": "Study-supported hotspot regions with traits, studies, example QTL and candidate genes.",
-   "rows": 59,
-   "columns": 24,
-   "bytes": 57798
+   "rows": 60,
+   "columns": 28,
+   "bytes": 59394
   },
   {
    "group": "Meta-QTL and hotspots",
@@ -187,7 +187,7 @@
    "description": "Independent studies, loci and traits in every 2-Mb window, with the permutation q-value.",
    "rows": 1155,
    "columns": 10,
-   "bytes": 11728
+   "bytes": 11902
   },
   {
    "group": "Meta-QTL and hotspots",
@@ -275,9 +275,9 @@
    "title": "Studies",
    "path": "downloads/studies.csv.gz",
    "description": "Studies contributing records, with sources and record counts.",
-   "rows": 549,
+   "rows": 550,
    "columns": 9,
-   "bytes": 48260
+   "bytes": 48331
   },
   {
    "group": "Traits, studies and literature",
@@ -286,7 +286,7 @@
    "description": "Cotton QTL / GWAS papers indexed, with study-type flags and links.",
    "rows": 1570,
    "columns": 10,
-   "bytes": 460693
+   "bytes": 460694
   },
   {
    "group": "Quality control",
@@ -302,45 +302,45 @@
    "title": "Pedigree: lines",
    "path": "pedigree_lines.csv",
    "description": "Every cultivar and breeding line with its parents, how the parents are known, year, species, originator, depth, descendants and top founder.",
-   "rows": 1531,
-   "columns": 18,
-   "bytes": 210809
+   "rows": 7707,
+   "columns": 21,
+   "bytes": 1437361
   },
   {
    "group": "Pedigree",
    "title": "Pedigree: parent links",
    "path": "pedigree_edges.csv",
    "description": "One row per line-to-parent link, with the role (parent1 or parent2) and how it was established.",
-   "rows": 1117,
+   "rows": 11202,
    "columns": 4,
-   "bytes": 62869
+   "bytes": 642938
   },
   {
    "group": "Pedigree",
    "title": "Pedigree: founders",
    "path": "pedigree_founders.csv",
    "description": "Lines with no recorded parent, with how many lines carry them and their summed and mean ancestry share.",
-   "rows": 920,
+   "rows": 1944,
    "columns": 6,
-   "bytes": 34196
+   "bytes": 70074
   },
   {
    "group": "Pedigree",
    "title": "Pedigree: founder composition",
    "path": "pedigree_contrib.csv",
    "description": "Each line's ancestry split among its founders by the halving rule (shares of 1% and above).",
-   "rows": 1782,
+   "rows": 24011,
    "columns": 3,
-   "bytes": 61266
+   "bytes": 985932
   },
   {
    "group": "Pedigree",
    "title": "Pedigree: founders by decade",
    "path": "pedigree_decades.csv",
    "description": "Mean share of the ten largest founders among the cultivars released in each decade.",
-   "rows": 30,
+   "rows": 9,
    "columns": 4,
-   "bytes": 804
+   "bytes": 295
   },
   {
    "group": "Pedigree",

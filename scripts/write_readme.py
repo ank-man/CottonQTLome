@@ -206,6 +206,9 @@ python3 scripts/validate_data.py            # writes analysis/tables/validation_
 python3 scripts/export_gene_index.py
 python3 analysis/expression_overlay.py && python3 scripts/export_expression.py   # organ expression (needs ../PolyploidQTLome quantifications)
 python3 scripts/export_downloads.py         # download bundles + manifest for the Downloads page
+# records added from data/curated/new_harvest (run after every export; W = scratch copy of data/processed, data/literature, analysis)
+python3 scripts/load_new_harvest.py --processed $W/data/processed/records_deduplicated.tsv --lifted $W/analysis/tables/coordinates_lifted.tsv
+python3 $W/analysis/hotspot_analysis.py $W && python3 scripts/refresh_after_harvest.py --work $W
 python3 scripts/write_readme.py
 cd website && npm run build
 ```

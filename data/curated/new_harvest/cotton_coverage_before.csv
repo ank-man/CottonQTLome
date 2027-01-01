@@ -1,0 +1,24 @@
+crop,trait_category,n_independent_studies_before,n_records_before,coverage_status,example_trait_labels
+cotton,grain_seed_quality,35,1802,well covered (30+ studies),QTL_FD; GP; OC; Phenology; OA; qtl for nine amino acids of cottonseed
+cotton,fibre_quality,209,33254,well covered (30+ studies),FL; LP; FS; FE; FU; FM
+cotton,nutrient_use_eff,2,14,very thin (1-2 studies),nitrate reductase activity; potassium to sodium concentration ratio; potassium concentration
+cotton,micronutrient,1,16,very thin (1-2 studies),boron concentration; zinc concentration; Zn; Iron concentration
+cotton,root_architecture,6,58,thin (3-9 studies),seedling root; Dry root weightDRW; Fresh root weightFRW; Dry root weight (RDW); Root; Root gall index
+cotton,heat_tolerance,1,8,very thin (1-2 studies),canopy temperature
+cotton,cold_tolerance,0,0,absent,
+cotton,salinity,2,34,very thin (1-2 studies),salt tolerance
+cotton,drought,4,170,thin (3-9 studies),physio-morphological drought related; osmotic potential; snps associated with drought tolerance
+cotton,waterlogging,0,0,absent,
+cotton,aluminium_acid,0,0,absent,
+cotton,seed_dormancy,0,0,absent,
+cotton,disease_resist,13,614,moderate (10-29 studies),Verticillium wilt; qtl for vw resistance mapped to gossypium hirsutum l; verticillium wilt di; verticillium wilt dinc; verticillium wilt disease incidence; verticillium wilt diseas
+cotton,insect_pest,1,1,very thin (1-2 studies),Spiny bollworm damage percentage
+cotton,herbicide,0,0,absent,
+cotton,shattering,0,0,absent,
+cotton,yield,122,13598,well covered (30+ studies),BW; SI; BN; seed cotton weight per boll; BW_SCA; QTL_LP
+cotton,phenology,12,267,moderate (10-29 studies),days of flowering stage; genomic regions associated with cotton senescence; Maturity ratio (unit); early maturity-related; ssr markers and photoperiod-related qtls; Maturity ratio
+cotton,morphology,75,1974,well covered (30+ studies),PH; plant height; upper half mean length; plant height by composite interval mapping; first fruit branch position by node; first fruit branch position
+cotton,physiology,4,73,thin (3-9 studies),Chlorophyll contentCC; SPAD10d_blup; SPAD0d_blup; SPAD20d_blup; Stomatal conductanceSC; SPAD/Chl
+cotton,sterility_fertility,0,0,absent,
+cotton,other_unclassified,139,6957,well covered (30+ studies),Unclassified; GI; all qtls for three; FBN; VI; EFBN
+cotton,TOTAL,335,58840,,source file: /Users/ankushsharma/Documents/projects/CottonQTLDb/website/public/data/qtl.csv; study counted as one distinct DOI or reference string
