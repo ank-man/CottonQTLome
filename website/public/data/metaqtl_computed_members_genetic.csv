@@ -7155,7 +7155,6 @@ MQ01073,MQTL-A10.1 plant biomass,CQ0062966,DM10.1(RV),plant biomass,A10,113.2-12
 MQ01074,MQTL-A01.1 plant height and stature,CQ0026998,qPH.c1-1,plant height and stature,A01,18.7-20.5,,Abdelraheem 2020,https://doi.org/10.1002/csc2.20153
 MQ01074,MQTL-A01.1 plant height and stature,CQ0408979,qPH-chr1-1,plant height and stature,A01,0.01,,Shang 2015,https://doi.org/10.1111/pbr.12316
 MQ01074,MQTL-A01.1 plant height and stature,CQ0408989,qPH-chr1-1,plant height and stature,A01,2.01,,Shang 2015,https://doi.org/10.1111/pbr.12316
-MQ01075,MQTL-A01.2 plant height and stature,CQ0118275,qPH-l1,plant height and stature,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
 MQ01075,MQTL-A01.2 plant height and stature,CQ0118901,qPH.SP.c1-10,plant height and stature,A01,44.32,,Abdelraheem 2015,https://doi.org/10.1007/s10681-015-1448-6
 MQ01075,MQTL-A01.2 plant height and stature,CQ0409338,,plant height and stature,A01,38,,Gore 2014,https://doi.org/10.3835/plantgenome2013.07.0023
 MQ01076,MQTL-A01.3 plant height and stature,CQ0140570,qPH-chr1-8,plant height and stature,A01,130.81,,Zhang 2019,https://doi.org/10.1007/s10681-019-2428-z
@@ -7430,7 +7429,7 @@ MQ01126,MQTL-A11.1 salt tolerance,CQ0124635,qLFW_A11_ck,salt tolerance,A11,17.41
 MQ01126,MQTL-A11.1 salt tolerance,CQ0408856,qRGR-11-1,salt tolerance,A11,27,,Wu 2026,https://doi.org/10.1016/j.stress.2026.101242
 MQ01127,MQTL-A11.2 salt tolerance,CQ0124637,qRWC_A11_110,salt tolerance,A11,69.01,,Diouf 2017,https://doi.org/10.3390/ijms18122622
 MQ01127,MQTL-A11.2 salt tolerance,CQ0408857,qRGR-11-2,salt tolerance,A11,46,,Wu 2026,https://doi.org/10.1016/j.stress.2026.101242
-MQ01128,MQTL-A01.1 seed cotton yield,CQ0002618,qSCY.c1-1,seed cotton yield,A01,2.4-5.8,,Abdelraheem 2020,https://doi.org/10.1002/csc2.20153
+MQ01128,MQTL-A01.1 seed cotton yield,CQ0056835,qSCY.c1-2,seed cotton yield,A01,22.5-24.8,,Abdelraheem 2020,https://doi.org/10.1002/csc2.20153
 MQ01128,MQTL-A01.1 seed cotton yield,CQ0127786,qFB-C01-1,seed cotton yield,A01,2.11,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
 MQ01128,MQTL-A01.1 seed cotton yield,CQ0127758,IMmeq-FB-1,seed cotton yield,A01,5,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
 MQ01128,MQTL-A01.1 seed cotton yield,CQ0127905,qSY-C01-1,seed cotton yield,A01,14.51,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
@@ -7440,32 +7439,10 @@ MQ01128,MQTL-A01.1 seed cotton yield,CQ0409303,qtlSC-1,seed cotton yield,A01,6.0
 MQ01129,MQTL-A01.2 seed cotton yield,CQ0033143,qSCY-07X-c1-1,seed cotton yield,A01,48.3-49.1,,Yu 2013,
 MQ01129,MQTL-A01.2 seed cotton yield,CQ0115351,qSY-LG01-1,seed cotton yield,A01,39.6,,Liu 2011,https://doi.org/10.1007/s00122-011-1597-5
 MQ01129,MQTL-A01.2 seed cotton yield,CQ0115384,qBP-LG01-1,seed cotton yield,A01,39.6,,Liu 2011,https://doi.org/10.1007/s00122-011-1597-5
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118266,qFC-l1,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118267,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118268,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118269,qFY-l1,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118270,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118271,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118273,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118274,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118276,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118283,qSBD-l1,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118284,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01129,MQTL-A01.2 seed cotton yield,CQ0118285,,seed cotton yield,A01,40.2,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
 MQ01129,MQTL-A01.2 seed cotton yield,CQ0133817,qSCY-07X-c1-1,seed cotton yield,A01,48.7,,Wang 2019,https://doi.org/10.3389/fgene.2019.00741
 MQ01130,MQTL-A02.1 seed cotton yield,CQ0051302,qSCY.SF-ch2,seed cotton yield,A02,14.4-27.7,,PCE-,
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118287,,seed cotton yield,A02,23.1,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118288,,seed cotton yield,A02,23.1,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118278,,seed cotton yield,A02,24,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118279,,seed cotton yield,A02,24,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118286,qSBD-l2-1,seed cotton yield,A02,24,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118281,,seed cotton yield,A02,26.9,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118282,,seed cotton yield,A02,26.9,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118289,qSBD-l2-2,seed cotton yield,A02,26.9,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118290,,seed cotton yield,A02,26.9,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0118291,,seed cotton yield,A02,26.9,,Kundu 2015,https://doi.org/10.1007/s11032-015-0249-x
-MQ01130,MQTL-A02.1 seed cotton yield,CQ0127907,qSY-C02-1,seed cotton yield,A02,26.31,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
 MQ01130,MQTL-A02.1 seed cotton yield,CQ0409302,qtlOP-2,seed cotton yield,A02,6.01,,Zhang 2011,https://doi.org/10.2225/vol14-issue3-fulltext-3
+MQ01131,MQTL-A02.2 seed cotton yield,CQ0116494,,seed cotton yield,A02,41.94,,Guo 2013,https://doi.org/10.1111/jipb.12054
 MQ01131,MQTL-A02.2 seed cotton yield,CQ0118714,qSCW-c9/23-3,seed cotton yield,A02,22.16,,Wang 2015,https://doi.org/10.1371/journal.pone.0130742
 MQ01131,MQTL-A02.2 seed cotton yield,CQ0118715,,seed cotton yield,A02,22.16,,Wang 2015,https://doi.org/10.1371/journal.pone.0130742
 MQ01131,MQTL-A02.2 seed cotton yield,CQ0118709,qSCW-c9/23-1,seed cotton yield,A02,29.24,,Wang 2015,https://doi.org/10.1371/journal.pone.0130742
@@ -7482,8 +7459,8 @@ MQ01131,MQTL-A02.2 seed cotton yield,CQ0118721,,seed cotton yield,A02,40.51,,Wan
 MQ01131,MQTL-A02.2 seed cotton yield,CQ0118722,qSCW-c9/23-7,seed cotton yield,A02,42.09,,Wang 2015,https://doi.org/10.1371/journal.pone.0130742
 MQ01131,MQTL-A02.2 seed cotton yield,CQ0120708,,seed cotton yield,A02,32,,Wang 2016,https://doi.org/10.1371/journal.pone.0166970
 MQ01131,MQTL-A02.2 seed cotton yield,CQ0120594,,seed cotton yield,A02,37,,Wang 2016,https://doi.org/10.1371/journal.pone.0166970
+MQ01131,MQTL-A02.2 seed cotton yield,CQ0127907,qSY-C02-1,seed cotton yield,A02,26.31,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
 MQ01132,MQTL-A02.3 seed cotton yield,CQ0115352,qSY-LG02-1,seed cotton yield,A02,44,,Liu 2011,https://doi.org/10.1007/s00122-011-1597-5
-MQ01132,MQTL-A02.3 seed cotton yield,CQ0116494,,seed cotton yield,A02,41.94,,Guo 2013,https://doi.org/10.1111/jipb.12054
 MQ01132,MQTL-A02.3 seed cotton yield,CQ0127909,qSY-C02-2,seed cotton yield,A02,42.81,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
 MQ01132,MQTL-A02.3 seed cotton yield,CQ0127789,qFB-C02-1,seed cotton yield,A02,47.31,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2
 MQ01132,MQTL-A02.3 seed cotton yield,CQ0127790,qFB-C02-2,seed cotton yield,A02,58.41,,Li 2018,https://doi.org/10.1186/s12864-018-5289-2

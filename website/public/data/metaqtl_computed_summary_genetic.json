@@ -7,10 +7,10 @@
  "n_meta_qtl": 1406,
  "n_trait_groups_tested": 1019,
  "n_trait_groups_with_meta_qtl": 36,
- "n_member_records": 8853,
+ "n_member_records": 8830,
  "records_excluded_not_on_assembly": 0,
  "position_provenance": {
-  "genetic position, projected no further than its own map": 11408
+  "genetic position, projected no further than its own map": 11382
  },
  "conversion_sd_bp": {
   "gene-anchor interpolation": 500000,

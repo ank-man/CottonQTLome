@@ -42,6 +42,15 @@ EXCLUDE_PMIDS = {
     "39879173": "Helicoverpa armigera (insect) study, not cotton",
     "26679476": "rapeseed heterosis study, not cotton",
 }
+# The same for papers without a PubMed id, and for papers that only gave primers or a map (also read by export_site_data.py).
+EXCLUDE_DOIS = {
+    "10.1007/s11032-015-0249-x": "jute (Corchorus) study, not cotton",
+    "10.1007/s10681-020-02757-w": "ramie (Boehmeria nivea) study, not cotton",
+    "10.1371/journal.pone.0128195": "jute (Corchorus) study, not cotton",
+    "10.1534/g3.117.1112": "Helicoverpa armigera (insect) study, not cotton",
+    "10.1111/pbi.13341": "kenaf (Hibiscus cannabinus) study, not cotton",
+    "10.3389/fpls.2023.1214907": "maize study (Aspergillus flavus resistance meta-analysis), not cotton",
+}
 # Tables whose columns were mapped wrongly by the extractor (checked against the source file).
 EXCLUDE_TABLES = {
     "PMC3256209|supplementary/pone.0030056.s004.xls|10DPA": "expression QTL (array probes), eQTL are out of scope",
@@ -571,7 +580,8 @@ def main(proj):
     # hand-checked exclusions: non-cotton papers and mis-extracted tables
     pm = df["pmid"].fillna("").astype(str)
     tbl = df["source_record_id"].fillna("").astype(str).str.rsplit("|", n=1).str[0]
-    why = pm.map(EXCLUDE_PMIDS).fillna(tbl.where(df["source_db"] == "Literature").map(EXCLUDE_TABLES))
+    doi = df["doi"].fillna("").astype(str).str.lower().str.replace(r"^https?://(dx\.)?doi\.org/", "", regex=True)
+    why = pm.map(EXCLUDE_PMIDS).fillna(doi.map(EXCLUDE_DOIS)).fillna(tbl.where(df["source_db"] == "Literature").map(EXCLUDE_TABLES))
     ex = why.notna()
     df.loc[ex, ["source_db", "source_record_id", "pmid", "citation"]].assign(reason=why[ex]).to_csv(
         f"{out_dir}/excluded_records.tsv", sep="\t", index=False)

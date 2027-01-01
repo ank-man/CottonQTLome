@@ -5,27 +5,27 @@
    "title": "Linkage QTL",
    "path": "qtl.csv",
    "description": "De-duplicated linkage-mapping QTL with trait, population, position, LOD, PVE, markers and source.",
-   "rows": 59416,
+   "rows": 59390,
    "columns": 30,
-   "bytes": 13839973
+   "bytes": 13844224
   },
   {
    "group": "Trait loci",
    "title": "GWAS loci",
    "path": "gwas.csv",
    "description": "GWAS associations grouped into loci (one row per locus), with lead SNP and strongest P.",
-   "rows": 25385,
+   "rows": 24626,
    "columns": 28,
-   "bytes": 6912541
+   "bytes": 6651609
   },
   {
    "group": "Trait loci",
    "title": "GWAS associations (all)",
    "path": "downloads/gwas_associations.csv.gz",
    "description": "Every de-duplicated GWAS association (SNP\u2013trait), with position, P, PVE, candidate genes and source.",
-   "rows": 151780,
+   "rows": 151021,
    "columns": 24,
-   "bytes": 3993080
+   "bytes": 3941331
   },
   {
    "group": "Trait loci",
@@ -50,18 +50,18 @@
    "title": "Multi-trait QTL within studies",
    "path": "multitrait_qtl.csv",
    "description": "Overlapping linkage QTL (Mb or cM) and shared GWAS signals (same SNP or within 100 kb) for two or more traits in one study.",
-   "rows": 7505,
+   "rows": 7503,
    "columns": 20,
-   "bytes": 2132711
+   "bytes": 2132130
   },
   {
    "group": "Trait loci",
    "title": "Multi-trait QTL members",
    "path": "downloads/multi_trait_qtl_members.csv.gz",
    "description": "Which records make up each within-study multi-trait QTL (mt_id, record_id, trait).",
-   "rows": 73677,
+   "rows": 73651,
    "columns": 3,
-   "bytes": 306413
+   "bytes": 306316
   },
   {
    "group": "Trait loci",
@@ -212,9 +212,9 @@
    "title": "Consensus map construction",
    "path": "downloads/consensus_map_construction.csv.gz",
    "description": "Every linkage group considered: shared markers, anchors used, markers added, or why it was left out.",
-   "rows": 3333,
+   "rows": 3326,
    "columns": 8,
-   "bytes": 27363
+   "bytes": 27277
   },
   {
    "group": "Genetic maps and markers",
@@ -230,36 +230,36 @@
    "title": "Linkage maps (index)",
    "path": "maps.csv",
    "description": "All genetic maps: population, parents, marker types, loci, length, source and reference.",
-   "rows": 157,
+   "rows": 156,
    "columns": 14,
-   "bytes": 52946
+   "bytes": 52560
   },
   {
    "group": "Genetic maps and markers",
    "title": "Linkage maps (all loci)",
    "path": "downloads/linkage_maps_all.csv.gz",
    "description": "Every marker of every linkage map in one file (map, marker, type, linkage group, chromosome, cM, primers).",
-   "rows": 224065,
+   "rows": 223562,
    "columns": 8,
-   "bytes": 2668810
+   "bytes": 2665045
   },
   {
    "group": "Genetic maps and markers",
    "title": "Trait-linked markers",
    "path": "markers.csv",
    "description": "Marker\u2013trait links graded by evidence, with primers where known.",
-   "rows": 7717,
+   "rows": 7605,
    "columns": 12,
-   "bytes": 1847125
+   "bytes": 1817250
   },
   {
    "group": "Genetic maps and markers",
    "title": "Marker primers",
    "path": "marker_primers.csv",
    "description": "Primer sequences collected from CottonGen and mapping papers, by marker.",
-   "rows": 453167,
+   "rows": 453008,
    "columns": 5,
-   "bytes": 39618795
+   "bytes": 39602021
   },
   {
    "group": "Traits, studies and literature",
@@ -268,25 +268,25 @@
    "description": "Original trait names and the harmonised trait and category assigned to each, by source.",
    "rows": 3150,
    "columns": 5,
-   "bytes": 23365
+   "bytes": 23389
   },
   {
    "group": "Traits, studies and literature",
    "title": "Studies",
    "path": "downloads/studies.csv.gz",
    "description": "Studies contributing records, with sources and record counts.",
-   "rows": 550,
+   "rows": 548,
    "columns": 9,
-   "bytes": 48331
+   "bytes": 48076
   },
   {
    "group": "Traits, studies and literature",
    "title": "Literature index",
    "path": "literature.csv",
    "description": "Cotton QTL / GWAS papers indexed, with study-type flags and links.",
-   "rows": 1570,
+   "rows": 1564,
    "columns": 10,
-   "bytes": 460694
+   "bytes": 458768
   },
   {
    "group": "Quality control",

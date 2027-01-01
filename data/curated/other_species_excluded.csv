@@ -1,0 +1,1058 @@
+table,id,name,trait,chromosome,position,doi,organism,reason
+qtl.csv,CQ0118266,qFC-l1,Fibre,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118267,,content,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118268,,content,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118269,qFY-l1,Fibre,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118270,,yield,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118271,,yield,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118272,qRW-l1,Root,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118273,,weight,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118274,,weight,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118275,qPH-l1,PH,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118276,,height,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118277,qPH-l2-1,PH,A02,24,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118278,,height,A02,24,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118279,,height,A02,24,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118280,qPH-l2-2,PH,A02,26.9,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118281,,height,A02,26.9,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118282,,height,A02,26.9,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118283,qSBD-l1,Stem-base,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118284,,diameter,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118285,,diameter,A01,40.2,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118286,qSBD-l2-1,SBD,A02,24,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118287,,diameter,A02,23.1,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118288,,diameter,A02,23.1,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118289,qSBD-l2-2,SBD,A02,26.9,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118290,,diameter,A02,26.9,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+qtl.csv,CQ0118291,,diameter,A02,26.9,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes
+gwas.csv,UL017410,,FP of the third season,,33357-37332,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017412,,FP of the third season,,73012-77882,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017405,,FP of the third season,,51514-53080,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017406,,FP of the third season,,105016-105213,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017411,,FP of the third season,,118708-119478,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017409,,FP of the third season,,106289-107147,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017407,,FP of the third season,,53676-70461,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017408,,FP of the third season,,48892-49140,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017404,,FP of the third season,,98892-101867,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017403,,FP of the third season,,113181-113363,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017413,,FP of the third season,,122965-128531,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017385,,FP of the third season,,53676-70461,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017384,,FP of the third season,,105016-105213,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017390,,FP of the third season,,73012-77882,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017387,,FP of the third season,,106289-107147,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017391,,FP of the third season,,122965-128531,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017389,,FP of the third season,,118708-119478,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017386,,FP of the third season,,48892-49140,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017388,,FP of the third season,,33357-37332,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017382,,FP of the third season,,98892-101867,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017383,,FP of the third season,,51514-53080,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017381,,FP of the third season,,113181-113363,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017398,,FP of the third season,,106289-107147,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017399,,FP of the third season,,33357-37332,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017396,,FP of the third season,,53676-70461,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017395,,FP of the third season,,105016-105213,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017400,,FP of the third season,,118708-119478,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017401,,FP of the third season,,73012-77882,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017394,,FP of the third season,,51514-53080,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017402,,FP of the third season,,122965-128531,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017392,,FP of the third season,,113181-113363,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017397,,FP of the third season,,48892-49140,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017393,,FP of the third season,,98892-101867,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017477,,FP of the third season,,235480-236343,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017480,,FP of the third season,,213532-215645,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017476,,FP of the third season,,298819-300393,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017482,,FP of the third season,,331567-334815,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017474,,FP of the third season,,248382-248582,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017481,,FP of the third season,,274462-280374,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017478,,FP of the third season,,178368-180507,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017483,,FP of the third season,,255108-257279,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017479,,FP of the third season,,297256-298222,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017475,,FP of the third season,,183020-183628,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017490,,FP of the third season,,369311-369713,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017484,,FP of the third season,,222973-225636,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017494,,FP of the third season,,313881-314747,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017493,,FP of the third season,,233293-233733,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017492,,FP of the third season,,284675-286990,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017485,,FP of the third season,,177178-185758,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017491,,FP of the third season,,237800-238389,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017486,,FP of the third season,,357512-358962,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017487,,FP of the third season,,208693-210775,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017488,,FP of the third season,,276138-278305,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017489,,FP of the third season,,226644-228149,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017496,,FP of the third season,,318467-322895,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017495,,FP of the third season,,186104-186497,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017638,,FP of the third season,,884087-893860,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017650,,FP of the third season,,908612-910340,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017645,,FP of the third season,,947044-950315,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017636,,FP of the third season,,952803-954032,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017637,,FP of the third season,,858793-860169,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017639,,FP of the third season,,1009289-1022891,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017640,,FP of the third season,,980586-981857,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017641,,FP of the third season,,870079-871217,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017642,,FP of the third season,,937676-940201,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017644,,FP of the third season,,997654-998341,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017646,,FP of the third season,,1024871-1028153,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017634,,FP of the third season,,927526-932044,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017647,,FP of the third season,,964326-965530,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017648,,FP of the third season,,895094-897820,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017649,,FP of the third season,,996515-996832,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017651,,FP of the third season,,848578-849029,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017652,,FP of the third season,,1004678-1008003,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017653,,FP of the third season,,913885-924678,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017654,,FP of the third season,,999503-1000174,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017655,,FP of the third season,,991299-991997,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017635,,FP of the third season,,833680-836860,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017643,,FP of the third season,,840615-844832,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017632,,FP of the third season,,955427-955870,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017633,,FP of the third season,,879826-881760,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017677,,FP of the third season,,913885-924678,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017676,,FP of the third season,,1004678-1008003,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017675,,FP of the third season,,848578-849029,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017674,,FP of the third season,,908612-910340,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017666,,FP of the third season,,840615-844832,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017672,,FP of the third season,,1034209-1035800,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017678,,FP of the third season,,999503-1000174,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017671,,FP of the third season,,895094-897820,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017670,,FP of the third season,,964326-965530,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017669,,FP of the third season,,1024871-1028153,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017668,,FP of the third season,,947044-950315,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017673,,FP of the third season,,996515-996832,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017667,,FP of the third season,,997654-998341,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017665,,FP of the third season,,937676-940201,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017661,,FP of the third season,,884087-893860,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017656,,FP of the third season,,955427-955870,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017657,,FP of the third season,,879826-881760,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017658,,FP of the third season,,927526-932044,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017659,,FP of the third season,,952803-954032,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017660,,FP of the third season,,858793-860169,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017679,,FP of the third season,,991299-991997,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017662,,FP of the third season,,1009289-1022891,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017663,,FP of the third season,,980586-981857,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017664,,FP of the third season,,870079-871217,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017612,,FP of the third season,,952803-954032,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017631,,FP of the third season,,991299-991997,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017630,,FP of the third season,,999503-1000174,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017629,,FP of the third season,,913885-924678,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017608,,FP of the third season,,955427-955870,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017627,,FP of the third season,,848578-849029,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017626,,FP of the third season,,908612-910340,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017609,,FP of the third season,,879826-881760,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017611,,FP of the third season,,833680-836860,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017628,,FP of the third season,,1004678-1008003,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017610,,FP of the third season,,927526-932044,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017623,,FP of the third season,,964326-965530,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017618,,FP of the third season,,937676-940201,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017622,,FP of the third season,,1024871-1028153,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017616,,FP of the third season,,980586-981857,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017619,,FP of the third season,,840615-844832,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017620,,FP of the third season,,997654-998341,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017614,,FP of the third season,,884087-893860,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017613,,FP of the third season,,858793-860169,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017615,,FP of the third season,,1009289-1022891,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017617,,FP of the third season,,870079-871217,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017625,,FP of the third season,,996515-996832,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017621,,FP of the third season,,947044-950315,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017624,,FP of the third season,,895094-897820,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017457,,FP of the third season,,285814-289585,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017460,,FP of the third season,,332913-335464,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017461,,FP of the third season,,284098-284900,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017462,,FP of the third season,,309331-319909,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017456,,FP of the third season,,320503-320901,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017459,,FP of the third season,,258378-261363,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017468,,FP of the third season,,270338-270730,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017458,,FP of the third season,,225431-227966,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017469,,FP of the third season,,174533-176809,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017463,,FP of the third season,,177716-179000,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017472,,FP of the third season,,229882-235565,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017470,,FP of the third season,,194658-196244,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017471,,FP of the third season,,206261-206740,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017465,,FP of the third season,,191784-192314,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017467,,FP of the third season,,349331-349726,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017466,,FP of the third season,,210879-212516,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017473,,FP of the third season,,171465-172293,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017464,,FP of the third season,,247785-250057,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017086,,trait6,,2702010-2705924,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017077,,trait6,,2717401-2719214,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017076,,trait6,,2733126-2737999,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017085,,trait6,,2692000-2697972,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017084,,trait6,,2747405-2747989,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017087,,trait6,,2615358-2617420,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017078,,trait6,,2688992-2689357,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017083,,trait6,,2804899-2806539,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017082,,trait6,,2642463-2646544,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017079,,trait6,,2799559-2800032,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017081,,trait6,,2770125-2771374,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017080,,trait6,,2608762-2609541,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017074,,trait6,,2636725-2637579,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017069,,trait6,,2801453-2801674,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017072,,trait6,,2752420-2753034,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017070,,trait6,,2647060-2647689,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017058,,trait6,,2783964-2786480,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017073,,trait6,,2610657-2611493,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017068,,trait6,,2674802-2675161,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017067,,trait6,,2720887-2727048,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017066,,trait6,,2765758-2768035,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017071,,trait6,,2652567-2653007,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017059,,trait6,,2698965-2699165,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017075,,trait6,,2791600-2796631,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017065,,trait6,,2613529-2614146,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017060,,trait6,,2667219-2668041,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017064,,trait6,,2622380-2623189,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017061,,trait6,,2605763-2606448,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017063,,trait6,,2759152-2759673,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017062,,trait6,,2771907-2775485,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017809,,FP of the third season,,5081766-5082914,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017810,,FP of the third season,,5101270-5101827,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017808,,FP of the third season,,5064616-5067109,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017807,,FP of the third season,,5159631-5163841,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017806,,FP of the third season,,5009014-5010639,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017805,,FP of the third season,,5096335-5097974,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017802,,FP of the third season,,5047788-5053110,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017804,,FP of the third season,,5027566-5029043,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017795,,FP of the third season,,5089301-5092406,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017801,,FP of the third season,,5151710-5155575,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017800,,FP of the third season,,4993172-4993689,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017799,,FP of the third season,,5099821-5100342,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017798,,FP of the third season,,5017188-5019579,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017797,,FP of the third season,,5129457-5130692,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017796,,FP of the third season,,5036045-5039927,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017812,,FP of the third season,,5003602-5004849,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017794,,FP of the third season,,4996570-4999320,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017793,,FP of the third season,,5083699-5085330,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017811,,FP of the third season,,5105349-5108007,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017803,,FP of the third season,,4990195-4992105,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017814,,FP of the third season,,5170249-5172497,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017815,,FP of the third season,,5071741-5074848,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017816,,FP of the third season,,5024526-5026361,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017813,,FP of the third season,,5032375-5033721,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017511,,FP of the third season,,356260-357086,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017516,,FP of the third season,,386531-386980,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017510,,FP of the third season,,264777-265001,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017520,,FP of the third season,,316682-317397,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017519,,FP of the third season,,301498-303898,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017512,,FP of the third season,,424558-427123,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017509,,FP of the third season,,290235-292915,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017518,,FP of the third season,,422386-423333,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017514,,FP of the third season,,229565-231714,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017515,,FP of the third season,,278510-279994,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017513,,FP of the third season,,364739-365614,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017517,,FP of the third season,,265521-267537,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017683,,FP of the third season,,973011-976416,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017684,,FP of the third season,,1072003-1075253,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017687,,FP of the third season,,959941-961518,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017686,,FP of the third season,,891577-892986,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017685,,FP of the third season,,955130-959403,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017681,,FP of the third season,,890222-891235,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017682,,FP of the third season,,1036184-1039113,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017689,,FP of the third season,,928047-933634,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017680,,FP of the third season,,942303-943861,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017688,,FP of the third season,,992039-993841,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017380,,FP of the third season,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017690,,FP of the third season,,872654-881242,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017693,,FP of the third season,,874234-875850,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017691,,FP of the third season,,961967-965371,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017692,,FP of the third season,,1040030-1042069,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017282,,Fiber percentage of third season,,296254-297543,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017276,,Fiber percentage of third season,,391056-392657,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017277,,Fiber percentage of third season,,290390-291477,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017278,,Fiber percentage of third season,,318549-319491,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017287,,Fiber percentage of third season,,441789-444730,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017279,,Fiber percentage of third season,,272062-276671,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017280,,Fiber percentage of third season,,368472-370164,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017281,,Fiber percentage of third season,,343052-344181,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017291,,Fiber percentage of third season,,346518-350098,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017265,,Fiber percentage of third season,,445398-446432,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017264,,Fiber percentage of third season,,330584-333896,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017263,,Fiber percentage of third season,,315538-316576,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017293,,Fiber percentage of third season,,371966-374401,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017283,,Fiber percentage of third season,,307110-308267,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017294,,Fiber percentage of third season,,356789-359452,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017286,,Fiber percentage of third season,,292489-292800,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017285,,Fiber percentage of third season,,396600-407071,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017292,,Fiber percentage of third season,,304042-305140,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017274,,Fiber percentage of third season,,311831-312882,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017288,,Fiber percentage of third season,,337241-339569,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017270,,Fiber percentage of third season,,281639-282917,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017271,,Fiber percentage of third season,,453851-460718,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017267,,Fiber percentage of third season,,323237-325272,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017272,,Fiber percentage of third season,,417550-418426,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017273,,Fiber percentage of third season,,364888-366545,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017284,,Fiber percentage of third season,,433935-439424,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017275,,Fiber percentage of third season,,257076-257351,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017289,,Fiber percentage of third season,,302431-303416,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017290,,Fiber percentage of third season,,267256-270559,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017266,,Fiber percentage of third season,,258112-258639,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017268,,Fiber percentage of third season,,422902-424518,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017269,,Fiber percentage of third season,,427666-429378,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017122,,Stem diameter of third season,,434182-439411,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017121,,Stem diameter of third season,,410141-413541,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017125,,Stem diameter of third season,,479596-482064,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017123,,Stem diameter of third season,,295018-297184,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017126,,Stem diameter of third season,,384892-387492,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017124,,Stem diameter of third season,,448983-451204,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017118,,Stem diameter of third season,,455814-457526,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017120,,Stem diameter of third season,,415681-416913,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017119,,Stem diameter of third season,,335586-338142,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017117,,Stem diameter of third season,,425909-432631,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017116,,Stem diameter of third season,,375574-377929,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017128,,Stem diameter of third season,,461803-462339,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017115,,Stem diameter of third season,,299993-302945,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017114,,Stem diameter of third season,,344444-345826,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017113,,Stem diameter of third season,,403077-405463,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017112,,Stem diameter of third season,,370865-373861,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017111,,Stem diameter of third season,,397677-397886,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017127,,Stem diameter of third season,,325907-328592,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017131,,Stem diameter of third season,,348015-349001,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017132,,Stem diameter of third season,,289158-291047,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017135,,Stem diameter of third season,,354348-361882,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017129,,Stem diameter of third season,,315906-317567,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017134,,Stem diameter of third season,,304888-309434,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017130,,Stem diameter of third season,,390874-391978,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017133,,Stem diameter of third season,,418355-423300,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017215,,Stem diameter of third season,,2589504-2592548,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017216,,Stem diameter of third season,,2497556-2499921,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017223,,Stem diameter of third season,,2577825-2578658,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017217,,Stem diameter of third season,,2523215-2529710,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017212,,Stem diameter of third season,,2470942-2472084,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017211,,Stem diameter of third season,,2655667-2656398,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017222,,Stem diameter of third season,,2639330-2640459,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017210,,Stem diameter of third season,,2567259-2567498,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017213,,Stem diameter of third season,,2546606-2551573,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017224,,Stem diameter of third season,,2494531-2496859,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017214,,Stem diameter of third season,,2476905-2489546,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017206,,Stem diameter of third season,,2493316-2493753,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017218,,Stem diameter of third season,,2561178-2561453,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017205,,Stem diameter of third season,,2544015-2544485,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017220,,Stem diameter of third season,,2554931-2555244,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017204,,Stem diameter of third season,,2474206-2475099,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017209,,Stem diameter of third season,,2506111-2508872,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017219,,Stem diameter of third season,,2599880-2604190,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017221,,Stem diameter of third season,,2641464-2645131,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017208,,Stem diameter of third season,,2664680-2665576,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017226,,Stem diameter of third season,,2572638-2574956,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017207,,Stem diameter of third season,,2579636-2582934,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017225,,Stem diameter of third season,,2615121-2616227,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017335,,Fiber percentage of third season,,669574-691857,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017332,,Fiber percentage of third season,,660227-662210,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017331,,Fiber percentage of third season,,851188-851655,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017336,,Fiber percentage of third season,,747013-748572,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017337,,Fiber percentage of third season,,852059-852487,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017330,,Fiber percentage of third season,,830228-831266,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017329,,Fiber percentage of third season,,793536-798660,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017338,,Fiber percentage of third season,,652205-657431,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017334,,Fiber percentage of third season,,844215-845268,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017333,,Fiber percentage of third season,,839180-840217,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017425,,FP of the third season,,135514-139426,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017426,,FP of the third season,,87600-93914,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017424,,FP of the third season,,107192-108658,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017427,,FP of the third season,,53241-55667,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017423,,FP of the third season,,88947,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017428,,FP of the third season,,161069-161533,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017422,,FP of the third season,,32288-35680,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017418,,FP of the third season,,27412-29849,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017416,,FP of the third season,,121143-122503,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017415,,FP of the third season,,67359-69068,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017417,,FP of the third season,,75870-78031,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017414,,FP of the third season,,133436-134287,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017419,,FP of the third season,,188782-188934,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017420,,FP of the third season,,140315-145288,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017421,,FP of the third season,,175497-180115,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017441,,FP of the third season,,229882-235565,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017436,,FP of the third season,,191784-192314,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017440,,FP of the third season,,206261-206740,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017442,,FP of the third season,,171465-172293,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017438,,FP of the third season,,174533-176809,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017437,,FP of the third season,,210879-212516,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017439,,FP of the third season,,194658-196244,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017430,,FP of the third season,,225431-227966,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017435,,FP of the third season,,247785-250057,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017429,,FP of the third season,,66999-72105,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017431,,FP of the third season,,110154-116009,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017433,,FP of the third season,,177716-179000,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017432,,FP of the third season,,96892-102368,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017434,,FP of the third season,,105073-109830,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017107,,Stem diameter of third season,,404586-408255,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017110,,Stem diameter of third season,,461141-465319,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017109,,Stem diameter of third season,,414543-419042,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017106,,Stem diameter of third season,,284145-295046,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017108,,Stem diameter of third season,,353398-361537,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017103,,Stem diameter of third season,,343550-348914,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017105,,Stem diameter of third season,,442644-449608,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017088,,Stem diameter of third season,,288567-288827,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017102,,Stem diameter of third season,,350334-350752,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017101,,Stem diameter of third season,,303968-307971,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017100,,Stem diameter of third season,,259192-272369,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017099,,Stem diameter of third season,,368354-368533,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017104,,Stem diameter of third season,,370623-372304,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017098,,Stem diameter of third season,,437682-437999,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017097,,Stem diameter of third season,,309817-312088,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017096,,Stem diameter of third season,,379453-385121,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017095,,Stem diameter of third season,,324991-327699,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017094,,Stem diameter of third season,,332289-335116,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017093,,Stem diameter of third season,,424845-426248,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017092,,Stem diameter of third season,,457615-459948,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017091,,Stem diameter of third season,,372808-376980,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017090,,Stem diameter of third season,,351213-352894,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017089,,Stem diameter of third season,,336137-336637,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017340,,Fiber percentage of third season,,918658-927227,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017339,,Fiber percentage of third season,,859432-860208,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017352,,Fiber percentage of third season,,905180-906196,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017342,,Fiber percentage of third season,,878647-879008,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017348,,Fiber percentage of third season,,885123-886160,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017343,,Fiber percentage of third season,,869975-872389,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017341,,Fiber percentage of third season,,954953-957214,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017351,,Fiber percentage of third season,,939052-941833,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017349,,Fiber percentage of third season,,779751-784870,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017350,,Fiber percentage of third season,,867337-867831,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017344,,Fiber percentage of third season,,890109-891151,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017346,,Fiber percentage of third season,,812940-817037,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017353,,Fiber percentage of third season,,931463-936947,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017347,,Fiber percentage of third season,,911587-912444,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017354,,Fiber percentage of third season,,881148-883157,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017345,,Fiber percentage of third season,,839437-843959,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017359,,Fiber percentage of third season,,899182-900219,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017358,,Fiber percentage of third season,,950547-951527,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017357,,Fiber percentage of third season,,962502-964884,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017356,,Fiber percentage of third season,,966036-968450,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017355,,Fiber percentage of third season,,902437-903027,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017542,,FP of the third season,,423836-425736,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017533,,FP of the third season,,514000-515070,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017522,,FP of the third season,,488279-491472,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017523,,FP of the third season,,437435-439085,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017524,,FP of the third season,,512249-513354,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017525,,FP of the third season,,372902-373216,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017526,,FP of the third season,,357798-358502,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017527,,FP of the third season,,479442-482039,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017528,,FP of the third season,,409586-410074,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017529,,FP of the third season,,388349-388591,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017530,,FP of the third season,,433149-434620,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017531,,FP of the third season,,498775-500830,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017532,,FP of the third season,,453479-458695,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017534,,FP of the third season,,417632-419473,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017548,,FP of the third season,,509573-510814,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017535,,FP of the third season,,395741-398475,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017536,,FP of the third season,,503493-507934,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017537,,FP of the third season,,415361-416386,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017538,,FP of the third season,,439568-440167,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017539,,FP of the third season,,461289-466146,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017540,,FP of the third season,,328701-329825,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017541,,FP of the third season,,442108-443871,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017544,,FP of the third season,,520336-522248,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017545,,FP of the third season,,398907-404496,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017546,,FP of the third season,,444942-449746,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017547,,FP of the third season,,473898-477268,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017521,,FP of the third season,,342869-346224,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017543,,FP of the third season,,517211-519472,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017792,,FP of the third season,,4705355-4707697,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017773,,FP of the third season,,4664729-4665001,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017772,,FP of the third season,,4675793-4679714,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017771,,FP of the third season,,4740546-4744621,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017770,,FP of the third season,,4597276-4599858,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017776,,FP of the third season,,4628713-4630618,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017768,,FP of the third season,,4714298-4715974,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017769,,FP of the third season,,4725015-4726751,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017774,,FP of the third season,,4720702-4722624,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017791,,FP of the third season,,4647468-4650177,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017790,,FP of the third season,,4746579-4747763,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017789,,FP of the third season,,4727511-4728295,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017788,,FP of the third season,,4606885-4608384,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017787,,FP of the third season,,4633226-4635008,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017786,,FP of the third season,,4624430-4626514,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017785,,FP of the third season,,4549633-4561897,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017784,,FP of the third season,,4643068-4646370,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017783,,FP of the third season,,4733268-4735151,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017782,,FP of the third season,,4690721-4694567,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017781,,FP of the third season,,4699046-4701262,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017780,,FP of the third season,,4651130-4653707,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017779,,FP of the third season,,4610783-4616921,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017775,,FP of the third season,,4735979-4737476,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017778,,FP of the third season,,4637096-4642206,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017777,,FP of the third season,,4571595-4573097,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017192,,Stem diameter of third season,,2266450-2267208,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017193,,Stem diameter of third season,,2132624-2134192,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017194,,Stem diameter of third season,,2229373-2232676,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017191,,Stem diameter of third season,,2224403-2226534,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017184,,Stem diameter of third season,,2182011-2182524,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017190,,Stem diameter of third season,,2149733-2151883,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017196,,Stem diameter of third season,,2279134-2282226,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017189,,Stem diameter of third season,,2124927-2127181,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017188,,Stem diameter of third season,,2196928-2198965,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017187,,Stem diameter of third season,,2247097-2251333,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017195,,Stem diameter of third season,,2290294-2295426,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017186,,Stem diameter of third season,,2220981-2222449,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017201,,Stem diameter of third season,,2234321-2236779,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017200,,Stem diameter of third season,,2284495-2290016,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017203,,Stem diameter of third season,,2238881-2244240,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017202,,Stem diameter of third season,,2161061-2163173,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017185,,Stem diameter of third season,,2115565-2117255,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017198,,Stem diameter of third season,,2214326-2214994,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017197,,Stem diameter of third season,,2136331-2137291,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017199,,Stem diameter of third season,,2206123-2208826,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017327,,Fiber percentage of third season,,690132-690344,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017320,,Fiber percentage of third season,,644247-646356,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017328,,Fiber percentage of third season,,640660-642037,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017326,,Fiber percentage of third season,,628143-629267,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017325,,Fiber percentage of third season,,703259-706053,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017324,,Fiber percentage of third season,,733938-736708,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017321,,Fiber percentage of third season,,795745-797209,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017322,,Fiber percentage of third season,,638140-639437,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017319,,Fiber percentage of third season,,694061-694327,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017323,,Fiber percentage of third season,,661477-668435,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017297,,Fiber percentage of third season,,736057-738376,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017304,,Fiber percentage of third season,,636788-637537,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017303,,Fiber percentage of third season,,680707-684176,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017302,,Fiber percentage of third season,,752201-754601,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017298,,Fiber percentage of third season,,647771-650786,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017299,,Fiber percentage of third season,,684977-689943,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017307,,Fiber percentage of third season,,580327-585170,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017315,,Fiber percentage of third season,,640722-646619,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017318,,Fiber percentage of third season,,696245-696892,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017306,,Fiber percentage of third season,,690982-693745,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017314,,Fiber percentage of third season,,591658-593934,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017308,,Fiber percentage of third season,,569512-577029,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017301,,Fiber percentage of third season,,723187-728592,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017296,,Fiber percentage of third season,,656542-668132,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017295,,Fiber percentage of third season,,597514-598709,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017317,,Fiber percentage of third season,,618493-619092,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017310,,Fiber percentage of third season,,671556-676353,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017300,,Fiber percentage of third season,,741089-748344,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017305,,Fiber percentage of third season,,714235-715982,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017311,,Fiber percentage of third season,,755959-758436,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017309,,Fiber percentage of third season,,622765-626551,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017312,,Fiber percentage of third season,,704013-706361,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017316,,Fiber percentage of third season,,605163-610503,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017313,,Fiber percentage of third season,,603737-604357,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017730,,FP of the third season,,2898817-2899326,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017743,,FP of the third season,,2823129-2825378,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017741,,FP of the third season,,2961689-2972815,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017739,,FP of the third season,,2821940-2822239,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017738,,FP of the third season,,2840803-2845922,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017737,,FP of the third season,,2910236-2910955,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017736,,FP of the third season,,2887185-2888573,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017735,,FP of the third season,,2774375-2781609,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017734,,FP of the third season,,2819384-2821096,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017733,,FP of the third season,,2846885-2849281,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017732,,FP of the third season,,2835258-2836995,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017731,,FP of the third season,,2891351-2892983,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017729,,FP of the third season,,2912930-2917313,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017728,,FP of the third season,,2811479-2812205,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017727,,FP of the third season,,2856214-2858010,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017726,,FP of the third season,,2894125-2894892,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017725,,FP of the third season,,2936362-2937009,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017724,,FP of the third season,,2829702-2831786,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017742,,FP of the third season,,2876941-2881411,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017740,,FP of the third season,,2903557-2904578,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017744,,FP of the third season,,2906863-2907639,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017745,,FP of the third season,,2869982-2871141,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017746,,FP of the third season,,2782857-2784351,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017182,,Stem diameter of third season,,1154082-1155104,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017176,,Stem diameter of third season,,1198550-1198909,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017181,,Stem diameter of third season,,1190710-1195769,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017180,,Stem diameter of third season,,1238498-1238881,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017179,,Stem diameter of third season,,1210948-1213789,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017175,,Stem diameter of third season,,1335622-1338009,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017174,,Stem diameter of third season,,1226072-1230480,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017172,,Stem diameter of third season,,1293517-1301848,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017166,,Stem diameter of third season,,1168090-1169219,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017161,,Stem diameter of third season,,1288150-1288662,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017164,,Stem diameter of third season,,1268028-1269048,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017183,,Stem diameter of third season,,1187120-1189320,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017163,,Stem diameter of third season,,1240928-1247979,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017168,,Stem diameter of third season,,1231309-1234206,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017177,,Stem diameter of third season,,1276605-1277231,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017167,,Stem diameter of third season,,1204287-1208072,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017165,,Stem diameter of third season,,1218889-1221319,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017162,,Stem diameter of third season,,1304050-1306634,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017170,,Stem diameter of third season,,1290244-1291914,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017169,,Stem diameter of third season,,1172292-1183456,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017171,,Stem diameter of third season,,1170110-1171116,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017178,,Stem diameter of third season,,1325847-1327340,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017173,,Stem diameter of third season,,1202129-1202670,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017361,,Fiber percentage of third season,,1240236-1257203,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017369,,Fiber percentage of third season,,1221266-1225606,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017375,,Fiber percentage of third season,,1080439-1082793,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017376,,Fiber percentage of third season,,1098093-1100403,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017372,,Fiber percentage of third season,,1086964-1089030,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017360,,Fiber percentage of third season,,1043352-1048406,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017377,,Fiber percentage of third season,,1054989-1056657,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017378,,Fiber percentage of third season,,1166225-1173627,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017370,,Fiber percentage of third season,,1143564-1145771,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017371,,Fiber percentage of third season,,1110130-1110462,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017368,,Fiber percentage of third season,,1155353-1159435,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017363,,Fiber percentage of third season,,1202155-1207526,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017379,,Fiber percentage of third season,,1198066-1199061,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017365,,Fiber percentage of third season,,1115254-1117596,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017364,,Fiber percentage of third season,,1209614-1212889,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017366,,Fiber percentage of third season,,1182035-1182235,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017367,,Fiber percentage of third season,,1232668-1233484,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017374,,Fiber percentage of third season,,1150380-1152940,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017362,,Fiber percentage of third season,,1160291-1162138,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017373,,Fiber percentage of third season,,1190452-1193612,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017143,,Stem diameter of third season,,702014-706323,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017159,,Stem diameter of third season,,572754-582144,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017160,,Stem diameter of third season,,656322-656573,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017144,,Stem diameter of third season,,708961-714199,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017145,,Stem diameter of third season,,758517-760212,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017146,,Stem diameter of third season,,609348-610339,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017158,,Stem diameter of third season,,658206-659325,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017150,,Stem diameter of third season,,753017-755109,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017157,,Stem diameter of third season,,751088-752413,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017148,,Stem diameter of third season,,586082-588744,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017136,,Stem diameter of third season,,717265-719119,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017149,,Stem diameter of third season,,725261-728417,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017151,,Stem diameter of third season,,625901-629593,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017137,,Stem diameter of third season,,597946-598236,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017138,,Stem diameter of third season,,692243-695052,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017152,,Stem diameter of third season,,561537-569797,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017139,,Stem diameter of third season,,687885-689816,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017153,,Stem diameter of third season,,740729-744729,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017140,,Stem diameter of third season,,601658-603532,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017141,,Stem diameter of third season,,748620-749622,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017142,,Stem diameter of third season,,665809-666909,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017147,,Stem diameter of third season,,683927-686394,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017154,,Stem diameter of third season,,669923-673442,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017156,,Stem diameter of third season,,696178-698732,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017155,,Stem diameter of third season,,589904-591055,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017753,,FP of the third season,,2959837-2960272,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017761,,FP of the third season,,2964214-2965053,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017765,,FP of the third season,,2922906-2924963,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017764,,FP of the third season,,3051311-3052110,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017759,,FP of the third season,,3009508-3014349,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017760,,FP of the third season,,2908975-2911245,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017749,,FP of the third season,,3034199-3038085,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017748,,FP of the third season,,2903857-2906148,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017758,,FP of the third season,,2999471-3001949,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017755,,FP of the third season,,2869875-2870138,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017757,,FP of the third season,,2949611-2949910,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017767,,FP of the third season,,2860396-2865099,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017766,,FP of the third season,,2893798-2895999,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017747,,FP of the third season,,2958645-2959028,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017756,,FP of the third season,,3023783-3025161,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017750,,FP of the third season,,2881241-2883538,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017762,,FP of the third season,,3039768-3041002,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017763,,FP of the third season,,2975636-2998106,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017754,,FP of the third season,,2934209-2935228,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017751,,FP of the third season,,3042092-3043582,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017752,,FP of the third season,,2857349-2859945,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017253,,Fiber percentage of third season,,116938-118509,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017255,,Fiber percentage of third season,,49993-52096,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017259,,Fiber percentage of third season,,11691-12498,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017252,,Fiber percentage of third season,,101808-105130,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017260,,Fiber percentage of third season,,31105-32382,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017258,,Fiber percentage of third season,,85507-86004,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017256,,Fiber percentage of third season,,134403-137596,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017257,,Fiber percentage of third season,,165086-169803,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017262,,Fiber percentage of third season,,89122-89595,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017254,,Fiber percentage of third season,,44741-48225,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017261,,Fiber percentage of third season,,146672-152241,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017549,,FP of the third season,,723234-723821,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017560,,FP of the third season,,826307-857548,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017559,,FP of the third season,,668627-670284,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017563,,FP of the third season,,680058-697117,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017694,,FP of the third season,,1086065-1090339,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017715,,FP of the third season,,1092612-1094818,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017561,,FP of the third season,,712738-716714,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017697,,FP of the third season,,1288336-1293508,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017558,,FP of the third season,,782001-785789,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017719,,FP of the third season,,1136949-1139431,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017718,,FP of the third season,,1279013-1285527,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017707,,FP of the third season,,1272207-1272570,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017709,,FP of the third season,,1131468-1136168,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017708,,FP of the third season,,1182816-1185044,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017721,,FP of the third season,,1174918-1175391,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017567,,FP of the third season,,811234-813480,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017550,,FP of the third season,,700333-700680,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017710,,FP of the third season,,1116750-1119083,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017704,,FP of the third season,,1198600-1208473,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017720,,FP of the third season,,1248475-1250552,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017711,,FP of the third season,,1260105-1264991,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017703,,FP of the third season,,1180990-1181904,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017716,,FP of the third season,,1275610-1275973,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017699,,FP of the third season,,1150782-1152595,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017557,,FP of the third season,,820909-823010,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017565,,FP of the third season,,752247-759087,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017556,,FP of the third season,,719133-722587,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017695,,FP of the third season,,1148066-1150111,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017553,,FP of the third season,,763426-766619,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017698,,FP of the third season,,1100299-1105945,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017702,,FP of the third season,,1266862-1268608,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017713,,FP of the third season,,1210038-1210754,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017705,,FP of the third season,,1128139-1131109,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017706,,FP of the third season,,1237684-1239501,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017551,,FP of the third season,,707078-709127,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017701,,FP of the third season,,1144637-1145332,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017717,,FP of the third season,,1166422-1172430,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017696,,FP of the third season,,1192763-1196232,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017564,,FP of the third season,,726361-727603,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017723,,FP of the third season,,1255894-1258664,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017555,,FP of the third season,,703357-705858,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017700,,FP of the third season,,1222282-1224153,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017554,,FP of the third season,,790093-797077,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017552,,FP of the third season,,814836-815888,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017562,,FP of the third season,,738622-739896,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017712,,FP of the third season,,1163643-1164500,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017566,,FP of the third season,,806697-809271,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017722,,FP of the third season,,1121338-1124113,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017714,,FP of the third season,,1213604-1215423,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017579,,FP of the third season,,668627-670284,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017576,,FP of the third season,,860616-870257,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017581,,FP of the third season,,712738-716714,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017570,,FP of the third season,,707078-709127,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017577,,FP of the third season,,820909-823010,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017569,,FP of the third season,,700333-700680,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017580,,FP of the third season,,826307-857548,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017578,,FP of the third season,,782001-785789,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017568,,FP of the third season,,723234-723821,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017585,,FP of the third season,,752247-759087,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017587,,FP of the third season,,811234-813480,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017582,,FP of the third season,,738622-739896,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017586,,FP of the third season,,806697-809271,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017572,,FP of the third season,,763426-766619,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017575,,FP of the third season,,719133-722587,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017573,,FP of the third season,,790093-797077,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017574,,FP of the third season,,703357-705858,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017584,,FP of the third season,,726361-727603,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017583,,FP of the third season,,680058-697117,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017571,,FP of the third season,,814836-815888,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017591,,FP of the third season,,814836-815888,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017593,,FP of the third season,,790093-797077,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017590,,FP of the third season,,707078-709127,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017605,,FP of the third season,,752247-759087,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017592,,FP of the third season,,763426-766619,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017601,,FP of the third season,,712738-716714,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017606,,FP of the third season,,806697-809271,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017594,,FP of the third season,,703357-705858,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017602,,FP of the third season,,738622-739896,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017589,,FP of the third season,,700333-700680,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017600,,FP of the third season,,826307-857548,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017596,,FP of the third season,,860616-870257,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017595,,FP of the third season,,719133-722587,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017597,,FP of the third season,,820909-823010,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017607,,FP of the third season,,811234-813480,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017603,,FP of the third season,,680058-697117,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017588,,FP of the third season,,723234-723821,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017598,,FP of the third season,,782001-785789,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017604,,FP of the third season,,726361-727603,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017599,,FP of the third season,,668627-670284,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017502,,FP of the third season,,296400-298596,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017504,,FP of the third season,,335869-338052,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017507,,FP of the third season,,199074-201661,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017503,,FP of the third season,,386666-389506,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017506,,FP of the third season,,392506-408910,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017501,,FP of the third season,,323154-323770,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017497,,FP of the third season,,244830-248453,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017508,,FP of the third season,,267087-268211,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017505,,FP of the third season,,228829-230994,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017499,,FP of the third season,,231696-239389,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017500,,FP of the third season,,277592-279108,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017498,,FP of the third season,,364902-369811,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017243,,SKT of third season,,1817827-1819017,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017230,,SKT of third season,,1946376-1947968,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017248,,SKT of third season,,2002495-2003172,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017249,,SKT of third season,,1856300-1859708,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017250,,SKT of third season,,1956024-1956284,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017227,,SKT of third season,,1948822-1950362,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017229,,SKT of third season,,1915231-1917637,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017251,,SKT of third season,,1810995-1812311,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017228,,SKT of third season,,1962280-1963398,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017244,,SKT of third season,,1983871-1986035,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017242,,SKT of third season,,1868120-1869958,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017235,,SKT of third season,,1877580-1880335,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017234,,SKT of third season,,1813186-1816255,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017241,,SKT of third season,,1934304-1935903,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017245,,SKT of third season,,1927419-1928900,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017240,,SKT of third season,,1896948-1898884,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017246,,SKT of third season,,1888019-1892079,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017239,,SKT of third season,,1993167-1994081,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017238,,SKT of third season,,1819704-1825133,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017237,,SKT of third season,,1967195-1968397,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017236,,SKT of third season,,1842215-1844632,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017232,,SKT of third season,,1871376-1874199,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017231,,SKT of third season,,1853541-1855845,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017233,,SKT of third season,,1920251-1925134,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017247,,SKT of third season,,1827146-1831949,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017450,,FP of the third season,,237800-238389,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017452,,FP of the third season,,233293-233733,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017453,,FP of the third season,,313881-314747,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017454,,FP of the third season,,186104-186497,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017449,,FP of the third season,,174950-175228,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017455,,FP of the third season,,318467-322895,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017448,,FP of the third season,,226644-228149,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017444,,FP of the third season,,177178-185758,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017443,,FP of the third season,,222973-225636,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017447,,FP of the third season,,276138-278305,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017446,,FP of the third season,,208693-210775,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017445,,FP of the third season,,357512-358962,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+gwas.csv,UL017451,,FP of the third season,,284675-286990,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,HaOG201543_ex2_1,HaOG201543_ex2_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG201543_ex2_2,HaOG201543_ex2_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG201543_ex3,HaOG201543_ex3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG201543_ex4,HaOG201543_ex4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG201543_ex5,HaOG201543_ex5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG201695_ex9_1,HaOG201695_ex9_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202339_ex2_1,HaOG202339_ex2_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202339_ex2_2,HaOG202339_ex2_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202339_ex2_3,HaOG202339_ex2_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202339_ex2_4,HaOG202339_ex2_4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202339_ex2_5,HaOG202339_ex2_5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202339_ex2_6,HaOG202339_ex2_6,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202350_ex1_1,HaOG202350_ex1_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202350_ex1_2,HaOG202350_ex1_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202350_ex1_3,HaOG202350_ex1_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG202350_ex1_4,HaOG202350_ex1_4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG203600_ex3,HaOG203600_ex3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG203600_ex4,HaOG203600_ex4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG203601_ex5,HaOG203601_ex5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_1,HaOG204139_ex4_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_2,HaOG204139_ex4_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_20,HaOG204139_ex4_20,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_3,HaOG204139_ex4_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_4,HaOG204139_ex4_4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_5,HaOG204139_ex4_5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_6,HaOG204139_ex4_6,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_7,HaOG204139_ex4_7,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_8,HaOG204139_ex4_8,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG204139_ex4_9,HaOG204139_ex4_9,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206659_ex4_1,HaOG206659_ex4_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206659_ex6_1,HaOG206659_ex6_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206659_ex6_2,HaOG206659_ex6_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206659_ex6_3,HaOG206659_ex6_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex10_1,HaOG206723_ex10_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex13,HaOG206723_ex13,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex19_1,HaOG206723_ex19_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex20,HaOG206723_ex20,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex22_1,HaOG206723_ex22_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex3_1,HaOG206723_ex3_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex4,HaOG206723_ex4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex5,HaOG206723_ex5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex6,HaOG206723_ex6,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206723_ex9,HaOG206723_ex9,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206745_ex3,HaOG206745_ex3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206745_ex4,HaOG206745_ex4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206745_ex5,HaOG206745_ex5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG206745_ex6,HaOG206745_ex6,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG207620_ex2,HaOG207620_ex2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG207620_ex3_1,HaOG207620_ex3_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208245_ex1_1,HaOG208245_ex1_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208245_ex2_1,HaOG208245_ex2_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208245_ex3_1,HaOG208245_ex3_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208245_ex4_1,HaOG208245_ex4_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208751_ex2_1,HaOG208751_ex2_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208751_ex2_2,HaOG208751_ex2_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG208751_ex4,HaOG208751_ex4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG210022_ex1_1,HaOG210022_ex1_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG210022_ex1_2,HaOG210022_ex1_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG210022_ex1_3,HaOG210022_ex1_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG210022_ex1_4,HaOG210022_ex1_4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG210022_ex1_5,HaOG210022_ex1_5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212457_ex2_1,HaOG212457_ex2_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_1,HaOG212852_ex1_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_10,HaOG212852_ex1_10,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_11,HaOG212852_ex1_11,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_12,HaOG212852_ex1_12,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_13,HaOG212852_ex1_13,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_2,HaOG212852_ex1_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_3,HaOG212852_ex1_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_4,HaOG212852_ex1_4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_5,HaOG212852_ex1_5,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_6,HaOG212852_ex1_6,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_7,HaOG212852_ex1_7,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_8,HaOG212852_ex1_8,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG212852_ex1_9,HaOG212852_ex1_9,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG215659_ex2,HaOG215659_ex2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG215955_ex1_1,HaOG215955_ex1_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG215955_ex1_2,HaOG215955_ex1_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG215955_ex1_3,HaOG215955_ex1_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG215955_ex2,HaOG215955_ex2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG216422_ex1_1,HaOG216422_ex1_1,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG216422_ex1_2,HaOG216422_ex1_2,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG216422_ex1_3,HaOG216422_ex1_3,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HaOG216422_ex1_4,HaOG216422_ex1_4,insect resistance,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+markers.csv,HcActin 4,HcActin 4,leaf morphology,,,https://doi.org/10.1111/pbi.13341,kenaf (Hibiscus cannabinus),primers for kenaf leaf shape genes
+markers.csv,HcLMI1,HcLMI1,leaf morphology,,,https://doi.org/10.1111/pbi.13341,kenaf (Hibiscus cannabinus),primers for kenaf leaf shape genes
+markers.csv,MQTL10.3,MQTL10.3,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL10.4,MQTL10.4,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL10.6,MQTL10.6,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL2.1,MQTL2.1,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL2.2,MQTL2.2,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL2.4,MQTL2.4,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL4.1,MQTL4.1,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL5.6,MQTL5.6,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL8.2,MQTL8.2,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,MQTL9.1,MQTL9.1,aspergillus flavus resistance,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+markers.csv,bast thicken of third season,bast thicken of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,bast thicken of third season,bast thicken of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,bast thicken of third season,bast thicken of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber fineness,fiber fineness,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber fineness,fiber fineness,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber percentage of second season,fiber percentage of second season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber percentage of second season,fiber percentage of second season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber percentage of second season,fiber percentage of second season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber percentage of second season,fiber percentage of second season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber percentage of second season,fiber percentage of second season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,fiber percentage of second season,fiber percentage of second season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,stem diameter of third season,stem diameter of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,stem diameter of third season,stem diameter of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,stem diameter of third season,stem diameter of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,stem diameter of third season,stem diameter of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+markers.csv,stem diameter of third season,stem diameter of third season,fiber fineness,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+marker_primers.csv,CcSSR001,CcSSR001,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR004,CcSSR004,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR007,CcSSR007,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR008,CcSSR008,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR011,CcSSR011,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR015,CcSSR015,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR019,CcSSR019,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR020,CcSSR020,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR024,CcSSR024,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR025,CcSSR025,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR030,CcSSR030,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR038,CcSSR038,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CcSSR045,CcSSR045,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR050,CoSSR050,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR052,CoSSR052,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR053,CoSSR053,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR054,CoSSR054,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR057,CoSSR057,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR058,CoSSR058,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR062,CoSSR062,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR065,CoSSR065,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR072,CoSSR072,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR086,CoSSR086,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR087,CoSSR087,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR094,CoSSR094,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR099,CoSSR099,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR105,CoSSR105,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR119,CoSSR119,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR122,CoSSR122,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR133,CoSSR133,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR136,CoSSR136,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR146,CoSSR146,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR168,CoSSR168,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR173,CoSSR173,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR174,CoSSR174,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR176,CoSSR176,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR177,CoSSR177,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR178,CoSSR178,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR179,CoSSR179,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR181,CoSSR181,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR184,CoSSR184,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR188,CoSSR188,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR191,CoSSR191,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR192,CoSSR192,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR194,CoSSR194,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR195,CoSSR195,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR196,CoSSR196,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR227,CoSSR227,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR228,CoSSR228,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR229,CoSSR229,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR231,CoSSR231,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR232,CoSSR232,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR238,CoSSR238,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR239,CoSSR239,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR241,CoSSR241,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR244,CoSSR244,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR263,CoSSR263,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR305,CoSSR305,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR362,CoSSR362,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR434,CoSSR434,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR438,CoSSR438,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,CoSSR452,CoSSR452,,,,https://doi.org/10.1371/journal.pone.0128195,jute (Corchorus spp.),SSR markers of a jute association population
+marker_primers.csv,HaOG201543_ex2_1,HaOG201543_ex2_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG201543_ex2_2,HaOG201543_ex2_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG201543_ex3,HaOG201543_ex3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG201543_ex4,HaOG201543_ex4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG201543_ex5,HaOG201543_ex5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG201695_ex9_1,HaOG201695_ex9_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202339_ex2_1,HaOG202339_ex2_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202339_ex2_2,HaOG202339_ex2_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202339_ex2_3,HaOG202339_ex2_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202339_ex2_4,HaOG202339_ex2_4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202339_ex2_5,HaOG202339_ex2_5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202339_ex2_6,HaOG202339_ex2_6,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202350_ex1_1,HaOG202350_ex1_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202350_ex1_2,HaOG202350_ex1_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202350_ex1_3,HaOG202350_ex1_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG202350_ex1_4,HaOG202350_ex1_4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG203600_ex3,HaOG203600_ex3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG203600_ex4,HaOG203600_ex4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG203601_ex5,HaOG203601_ex5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_1,HaOG204139_ex4_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_2,HaOG204139_ex4_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_20,HaOG204139_ex4_20,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_3,HaOG204139_ex4_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_4,HaOG204139_ex4_4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_5,HaOG204139_ex4_5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_6,HaOG204139_ex4_6,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_7,HaOG204139_ex4_7,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_8,HaOG204139_ex4_8,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG204139_ex4_9,HaOG204139_ex4_9,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206659_ex4_1,HaOG206659_ex4_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206659_ex6_1,HaOG206659_ex6_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206659_ex6_2,HaOG206659_ex6_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206659_ex6_3,HaOG206659_ex6_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex10_1,HaOG206723_ex10_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex13,HaOG206723_ex13,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex19_1,HaOG206723_ex19_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex20,HaOG206723_ex20,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex22_1,HaOG206723_ex22_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex3_1,HaOG206723_ex3_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex4,HaOG206723_ex4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex5,HaOG206723_ex5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex6,HaOG206723_ex6,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206723_ex9,HaOG206723_ex9,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206745_ex3,HaOG206745_ex3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206745_ex4,HaOG206745_ex4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206745_ex5,HaOG206745_ex5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG206745_ex6,HaOG206745_ex6,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG207620_ex2,HaOG207620_ex2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG207620_ex3_1,HaOG207620_ex3_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208245_ex1_1,HaOG208245_ex1_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208245_ex2_1,HaOG208245_ex2_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208245_ex3_1,HaOG208245_ex3_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208245_ex4_1,HaOG208245_ex4_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208751_ex2_1,HaOG208751_ex2_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208751_ex2_2,HaOG208751_ex2_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG208751_ex4,HaOG208751_ex4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG210022_ex1_1,HaOG210022_ex1_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG210022_ex1_2,HaOG210022_ex1_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG210022_ex1_3,HaOG210022_ex1_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG210022_ex1_4,HaOG210022_ex1_4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG210022_ex1_5,HaOG210022_ex1_5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212457_ex2_1,HaOG212457_ex2_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_1,HaOG212852_ex1_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_10,HaOG212852_ex1_10,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_11,HaOG212852_ex1_11,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_12,HaOG212852_ex1_12,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_13,HaOG212852_ex1_13,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_2,HaOG212852_ex1_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_3,HaOG212852_ex1_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_4,HaOG212852_ex1_4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_5,HaOG212852_ex1_5,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_6,HaOG212852_ex1_6,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_7,HaOG212852_ex1_7,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_8,HaOG212852_ex1_8,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG212852_ex1_9,HaOG212852_ex1_9,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG215659_ex2,HaOG215659_ex2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG215955_ex1_1,HaOG215955_ex1_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG215955_ex1_2,HaOG215955_ex1_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG215955_ex1_3,HaOG215955_ex1_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG215955_ex2,HaOG215955_ex2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG216422_ex1_1,HaOG216422_ex1_1,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG216422_ex1_2,HaOG216422_ex1_2,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG216422_ex1_3,HaOG216422_ex1_3,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HaOG216422_ex1_4,HaOG216422_ex1_4,,,,https://doi.org/10.1534/g3.117.1112,cotton bollworm (Helicoverpa armigera),primers for DNA methylation in the insect
+marker_primers.csv,HcLMI1,HcLMI1,,,,https://doi.org/10.1111/pbi.13341,kenaf (Hibiscus cannabinus),primers for kenaf leaf shape genes
+marker_primers.csv,HcActin 4,HcActin 4,,,,https://doi.org/10.1111/pbi.13341,kenaf (Hibiscus cannabinus),primers for kenaf leaf shape genes
+marker_primers.csv,fiber fineness,fiber fineness,,,,https://doi.org/10.1007/s10681-020-02757-w,ramie (Boehmeria nivea),genome-wide association of ramie fibre traits
+marker_primers.csv,MQTL2.1,MQTL2.1,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL2.2,MQTL2.2,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL2.4,MQTL2.4,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL4.1,MQTL4.1,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL5.6,MQTL5.6,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL8.2,MQTL8.2,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL9.1,MQTL9.1,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL10.3,MQTL10.3,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL10.4,MQTL10.4,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+marker_primers.csv,MQTL10.6,MQTL10.6,,,,https://doi.org/10.3389/fpls.2023.1214907,maize,primers of maize meta-QTL for Aspergillus flavus resistance
+maps.csv,LT005,Kundu 2015 — Online Resource 4,,,,https://doi.org/10.1007/s11032-015-0249-x,jute (Corchorus olitorius),linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes

@@ -1,9 +1,9 @@
 {
  "built": "2026-11-04",
  "counts": {
-  "qtl": 59416,
-  "gwas_loci": 25385,
-  "gwas_associations": 151780,
+  "qtl": 59390,
+  "gwas_loci": 24626,
+  "gwas_associations": 151021,
   "metaqtl": 5577,
   "mqtl": 4800,
   "mqtl_high": 1131,
@@ -15,36 +15,36 @@
   "epistatic": 10482,
   "clusters": 3434,
   "mtl": 208,
-  "multitrait_qtl": 7505,
+  "multitrait_qtl": 7503,
   "multitrait_mqtl_clusters": 861,
   "cloned_gene_rows": 207,
   "cloned_genes": 190,
   "hotspots": 60,
-  "papers_indexed": 1570,
-  "studies_with_data": 550,
-  "loci": 77771,
+  "papers_indexed": 1564,
+  "studies_with_data": 548,
+  "loci": 77007,
   "records_unresolved_trait": 6286,
-  "maps": 157,
-  "map_loci": 224065,
-  "markers": 7717,
-  "primer_catalog": 453167,
-  "markers_with_primers": 7166,
+  "maps": 156,
+  "map_loci": 223562,
+  "markers": 7605,
+  "primer_catalog": 453008,
+  "markers_with_primers": 7054,
   "epistatic_physical": 9260,
   "traits": 71,
   "species": 18,
   "trait_names": 3000,
   "categories": 12,
-  "papers_not_in_pmc": 762
+  "papers_not_in_pmc": 760
  },
  "by_source": {
   "CottonGVD": 24295,
   "CottonGen": 68410,
   "CottonMD": 217,
   "GWAS Atlas": 21955,
-  "Literature": 116808
+  "Literature": 116023
  },
  "by_species": {
-  "Gossypium hirsutum": 130633,
+  "Gossypium hirsutum": 129848,
   "Gossypium barbadense": 70014,
   "Gossypium hirsutum x barbadense": 7182,
   "Gossypium arboreum": 2747,
@@ -58,19 +58,19 @@
  "by_category": {
   "Fiber quality": {
    "qtl": 28119,
-   "gwas_loci": 8241
+   "gwas_loci": 8058
   },
   "Yield": {
-   "qtl": 18325,
+   "qtl": 18178,
    "gwas_loci": 4045
   },
   "Plant architecture": {
-   "qtl": 2503,
-   "gwas_loci": 1924
+   "qtl": 2499,
+   "gwas_loci": 1785
   },
   "Phenology": {
    "qtl": 1453,
-   "gwas_loci": 1583
+   "gwas_loci": 1146
   },
   "Morphology": {
    "qtl": 268,
@@ -81,7 +81,7 @@
    "gwas_loci": 1102
   },
   "Abiotic stress": {
-   "qtl": 750,
+   "qtl": 875,
    "gwas_loci": 1046
   },
   "Seed quality": {
@@ -108,18 +108,18 @@
  "top_traits": {
   "fiber strength": 6353,
   "fiber length": 6173,
-  "lint percentage": 5191,
+  "lint percentage": 5066,
   "micronaire": 4833,
   "boll weight": 4180,
   "fiber elongation": 3960,
   "fiber uniformity": 3319,
   "seed index": 2893,
   "plant biomass": 2598,
-  "plant height and stature": 1742,
-  "seed cotton yield": 1628,
+  "plant height and stature": 1601,
+  "seed cotton yield": 1626,
   "boll number": 1549,
   "unspecified": 1548,
-  "flowering time": 1322,
+  "flowering time": 885,
   "verticillium wilt resistance": 1313,
   "leaf morphology": 1206,
   "growth period and maturity": 1008,
@@ -131,22 +131,22 @@
   {
    "chromosome": "A01",
    "length_mb": 119.761559,
-   "loci": 2452,
-   "qtl_loci": 1848,
+   "loci": 2449,
+   "qtl_loci": 1845,
    "gwas_loci": 604,
-   "studies": 265,
+   "studies": 264,
    "traits": 88,
-   "loci_per_mb": 20.474015372495277
+   "loci_per_mb": 20.44896559838537
   },
   {
    "chromosome": "A02",
    "length_mb": 108.141443,
-   "loci": 1989,
-   "qtl_loci": 1350,
+   "loci": 1987,
+   "qtl_loci": 1348,
    "gwas_loci": 639,
-   "studies": 236,
+   "studies": 235,
    "traits": 78,
-   "loci_per_mb": 18.39257868974432
+   "loci_per_mb": 18.374084392419288
   },
   {
    "chromosome": "A03",

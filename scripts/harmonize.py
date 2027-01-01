@@ -9,6 +9,8 @@ CHR_NUM_TO_SUB = {**{i: f"A{i:02d}" for i in range(1, 14)},
 # (regex on normalised trait text, harmonised trait, category). First match wins; order matters.
 TRAIT_RULES = [
     # --- common abbreviations and wordings that other rules miss
+    # "LP" before a seedling trait is low phosphorus, not lint percentage
+    (r"^lp[- _]?(ph|sdw|rdw|rsr)\b|under low phosph", "nutrient and other abiotic stress", "abiotic stress"),
     (r"^fel$|^fiber elong", "fiber elongation", "fiber quality"),
     (r"^bwt$", "boll weight", "yield"),
     (r"^mi$|^mic$", "micronaire", "fiber quality"),

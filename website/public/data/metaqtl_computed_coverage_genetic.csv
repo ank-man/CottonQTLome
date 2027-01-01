@@ -1,6 +1,6 @@
 trait,trait_ontology,records,studies,observations_placed,meta_qtl,reason_if_none
 fiber length,,6935,154,835,162,
-lint percentage,,6166,109,625,140,
+lint percentage,,6041,109,625,140,
 fiber strength,,6032,151,882,167,
 micronaire,,5692,122,763,157,
 boll weight,,4853,89,480,118,
@@ -8,9 +8,9 @@ fiber elongation,,3791,112,384,99,
 fiber uniformity,,3061,101,358,96,
 seed index,,2567,59,284,81,
 unspecified,,1987,22,68,12,
-seed cotton yield,,1879,47,267,66,
+seed cotton yield,,1857,47,267,66,
 boll number,,1407,43,113,27,
-plant height and stature,,1257,52,200,52,
+plant height and stature,,1254,52,200,52,
 spinning consistency index,,1070,6,1,0,the studies do not map this trait to the same place
 verticillium wilt resistance,,1032,20,192,50,
 multiple traits (not specified),,932,7,63,4,
@@ -32,13 +32,13 @@ salt tolerance,,234,9,62,2,
 seed size and shape,,197,3,25,0,the studies do not map this trait to the same place
 lint weight per boll,,172,12,38,7,
 fusarium wilt resistance,,171,11,30,2,
-root system traits,,148,7,28,0,the studies do not map this trait to the same place
+root system traits,,147,7,28,0,the studies do not map this trait to the same place
 leaf morphology,,147,8,34,2,
 plant biomass,,119,7,6,1,
 ff,,116,2,0,0,no record of this trait has a physical position
 chlorophyll content,,100,7,27,1,
 mineral content,,88,6,18,0,the studies do not map this trait to the same place
-nutrient and other abiotic stress,,86,3,14,2,
+nutrient and other abiotic stress,,211,3,14,2,
 seed fuzz,,82,3,19,1,
 senescence and stay-green,,80,1,0,0,only 1 study has records for this trait
 flower morphology,,64,4,36,2,

@@ -12,6 +12,9 @@ import sys
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_database import EXCLUDE_DOIS  # noqa: E402
+
 CATEGORY_LABEL = {
     "fiber quality": "Fiber quality", "yield": "Yield", "plant architecture": "Plant architecture",
     "phenology": "Phenology", "morphology": "Morphology", "biotic stress": "Biotic stress",
@@ -97,6 +100,7 @@ def primer_catalog(proj, out):
         rows.append(pd.DataFrame({"marker": t["Marker Name"], "marker_type": t["Marker Type"], "primers": seqs,
                                   "source": "CottonGen", "reference": ""}))
     lp = pd.read_csv(f"{proj}/data/literature/extracted/literature_primers.tsv", sep="\t", dtype=str).fillna("")
+    lp = lp[~lp["doi"].str.lower().isin(EXCLUDE_DOIS)]          # papers on other species
     lp = lp[lp["marker"].str.len() > 1]
     # KASP assays span several rows under one marker name: join their oligos
     g = lp.groupby(["paper_id", "marker"], sort=False)
@@ -239,6 +243,7 @@ def export_maps_and_markers(proj, out, d, lit):
                      "evidence": "replicated QTL marker", "context": r.qtl, "species": r.species, "reference": r.reference, "doi": ""})
     # (c) targeted primer tables from papers (genome-wide primer catalogues are left in data/literature)
     pr = pd.read_csv(f"{proj}/data/literature/extracted/literature_primers.tsv", sep="\t", dtype=str).fillna("")
+    pr = pr[~pr["doi"].str.lower().isin(EXCLUDE_DOIS)]          # papers on other species
     pr["tbl"] = pr["table_id"].str.rsplit("|", n=1).str[0]
     size = pr.groupby("tbl")["marker"].transform("size")
     pr = pr[(size <= 400) & (pr["marker"].str.len() > 1)]

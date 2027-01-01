@@ -2832,9 +2832,9 @@ yield	lint percentage	LP, BN	Literature	1
 yield	lint percentage	LP,SI	Literature	7
 yield	lint percentage	LP-BLUP	Literature	113
 yield	lint percentage	LP-QEI	Literature	16
-yield	lint percentage	LP-RDW	Literature	40
-yield	lint percentage	LP-RSR	Literature	42
-yield	lint percentage	LP-SDW	Literature	43
+abiotic stress	nutrient and other abiotic stress	LP-RDW	Literature	40
+abiotic stress	nutrient and other abiotic stress	LP-RSR	Literature	42
+abiotic stress	nutrient and other abiotic stress	LP-SDW	Literature	43
 yield	lint percentage	LP07an	Literature	19
 yield	lint percentage	LP07ku	Literature	10
 yield	lint percentage	LP07nan	Literature	17

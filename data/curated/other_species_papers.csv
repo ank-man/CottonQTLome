@@ -1,0 +1,7 @@
+doi,pmcid,organism,scope,reason,removed
+10.1007/s11032-015-0249-x,,jute (Corchorus olitorius),all,linkage map and QTL of jute fibre content; linkage groups 1-7 had been read as cotton chromosomes,26 qtl.csv; 1 maps.csv
+10.1007/s10681-020-02757-w,,ramie (Boehmeria nivea),all,genome-wide association of ramie fibre traits,759 gwas.csv; 16 markers.csv; 1 marker_primers.csv
+10.1371/journal.pone.0128195,PMC4452778,jute (Corchorus spp.),all,SSR markers of a jute association population,62 marker_primers.csv
+10.1534/g3.117.1112,,cotton bollworm (Helicoverpa armigera),all,primers for DNA methylation in the insect,84 markers.csv; 84 marker_primers.csv
+10.1111/pbi.13341,PMC7336286,kenaf (Hibiscus cannabinus),all,primers for kenaf leaf shape genes,2 markers.csv; 2 marker_primers.csv
+10.3389/fpls.2023.1214907,PMC10392829,maize,all,primers of maize meta-QTL for Aspergillus flavus resistance,10 markers.csv; 10 marker_primers.csv
